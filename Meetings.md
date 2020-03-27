@@ -1,1 +1,1 @@
-* [Teleconference 30 March 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-30-March-2020)
+* [Teleconference 30 March 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-30.3.2020)
