@@ -16,11 +16,11 @@ The work of the team will be based on the project board on the three repositorie
 * [Common Code Tables project board](https://github.com/wmo-im/CCT/projects/1)
 
 In each project board the following lanes are defined:
-* Submitted. This is the stage of a proposal that has been submitted and not yet examined by the team. From this stage the proposal can go to: In progress or In validation.
-* In progress. Some team members are working on an acceptable solution. External domain experts can contribute at this stage, mainly to support the work of the member in the subject area.
-* In validation. In this stage, an acceptable solution has been provided and at least two Centres with independent decoders have to encode and decode sample messages and validate the proposal. At this stage, a branch has to be produced to allow other team members to validate the solution.
-* In review. The proposal has been sent to Focal Points or PRs or to the Technical Commission for review, before being endorsed for adoption.
-* Operational. The proposal is fully operational an is released on the community.wmo.int web site.
+* **Submitted**. This is the stage of a proposal that has been submitted and not yet examined by the team. From this stage the proposal can go to: In progress or In validation.
+* **In progress**. Some team members are working on an acceptable solution. External domain experts can contribute at this stage, mainly to support the work of the member in the subject area.
+* **In validation**. In this stage, an acceptable solution has been provided and at least two Centres with independent decoders have to encode and decode sample messages and validate the proposal. At this stage, a branch has to be produced to allow other team members to validate the solution.
+* **In review**. The proposal has been sent to Focal Points or PRs or to the Technical Commission for review, before being endorsed for adoption.
+* **Operational**. The proposal is fully operational an is released on the community.wmo.int web site.
 
 The team discussed the opportunity to work in asynchronously (experts to work independently from each other at their how time and exchanging ideas in gitHub) or synchronously with a teleconference or a meeting to have a discussion on an issue or topic and take moderated decisions. The tool provides the option to use both modality and teleconferences or face to face meetings will be preceded by asynchronous work to prepare the proposals to be mature enough to be discussed for decision by the team.
 
