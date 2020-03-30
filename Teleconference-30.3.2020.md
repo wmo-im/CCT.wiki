@@ -14,6 +14,7 @@ The work of the team will be based on the project board on the three repositorie
 * [GRIB-2 project board](https://github.com/wmo-im/GRIB2/projects/1) 
 * [BUFR-4 project board](https://github.com/wmo-im/BUFR4/projects/1) 
 * [Common Code Tables project board](https://github.com/wmo-im/CCT/projects/1)
+
 In each project board the following lanes are defined:
 * Submitted. This is the stage of a proposal that has been submitted and not yet examined by the team. From this stage the proposal can go to: In progress or In validation.
 * In progress. Some team members are working on an acceptable solution. External domain experts can contribute at this stage, mainly to support the work of the member in the subject area.
