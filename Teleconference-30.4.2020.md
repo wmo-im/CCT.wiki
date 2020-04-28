@@ -39,7 +39,6 @@ The team reviewed the following issues.
 - [New Sequence and descriptors for GNSS Slant Total Delay BUFR](https://github.com/wmo-im/BUFR4/issues/18)
 - [new entries in BUFR flag table 0-33-066](https://github.com/wmo-im/BUFR4/issues/7)
 - [New BUFR Table B and D descriptors for scatterometer data](https://github.com/wmo-im/BUFR4/issues/20)
-### In progress
 ### In validation
 - [Additional bio-geochemical sequences for data from Argo profiling floats](https://github.com/wmo-im/BUFR4/issues/5)
 - [Table D sequence for reporting marine observations from autonomous surface vehicles](https://github.com/wmo-im/BUFR4/issues/6)
@@ -52,5 +51,3 @@ The team reviewed the following issues.
 - [new CCT C-1/11, C-5 and C-8 entries for commercial providers of radio occultation data](https://github.com/wmo-im/CCT/issues/10)
 - [Amendment to Common Code table C-3 by Japan](https://github.com/wmo-im/CCT/issues/6)
 - [New sub-category for Mode-S in C-13](https://github.com/wmo-im/CCT/issues/9)
-### In progress
-### In validation
