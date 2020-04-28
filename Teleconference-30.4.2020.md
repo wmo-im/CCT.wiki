@@ -5,3 +5,8 @@
 1. AOB
 
 # Summary
+The team reviewed the following issues.
+## [GRIB2(https://github.com/wmo-im/GRIB2/projects/1)
+1. [Composite local time in GRIB message](https://github.com/wmo-im/GRIB2/issues/6)
+1. [Representing gnomonic grids](https://github.com/wmo-im/GRIB2/issues/10)
+1. [A product definition template for statistics over an ensemble](https://github.com/wmo-im/GRIB2/issues/11)
