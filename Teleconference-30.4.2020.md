@@ -7,7 +7,7 @@
 # Summary
 The team reviewed the following issues.
 ## [GRIB2](https://github.com/wmo-im/GRIB2/projects/1)
--[] [Composite local time in GRIB message](https://github.com/wmo-im/GRIB2/issues/6)
+- [ ] [Composite local time in GRIB message](https://github.com/wmo-im/GRIB2/issues/6)
 -[] [Representing gnomonic grids](https://github.com/wmo-im/GRIB2/issues/10)
 -[] [A product definition template for statistics over an ensemble](https://github.com/wmo-im/GRIB2/issues/11)
 ## [BUFR4](https://github.com/wmo-im/BUFR4/projects/1)
