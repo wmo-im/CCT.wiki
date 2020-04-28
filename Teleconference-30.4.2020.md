@@ -41,11 +41,10 @@ The team reviewed the following issues.
 1. [New BUFR Table B and D descriptors for scatterometer data](https://github.com/wmo-im/BUFR4/issues/20)
 1. [Proposal for new BUFR table entries for Sentinel-6 Michael Freilich](https://github.com/wmo-im/BUFR4/issues/15)
 1. [Table D sequence for reporting scatterometer data from CFOSAT](https://github.com/wmo-im/BUFR4/issues/12)
-1. [Proposal for new entries in Common Code Tables C5 and C8](https://github.com/wmo-im/BUFR4/issues/11)
 1. [New BUFR sequences for encoding IKFS2 products](https://github.com/wmo-im/BUFR4/issues/10)
 1. [Correct clerical error in BUFR Table B entry 0-40-063](https://github.com/wmo-im/BUFR4/issues/9)
 ### In validation
-14. [Additional bio-geochemical sequences for data from Argo profiling floats](https://github.com/wmo-im/BUFR4/issues/5)
+13. [Additional bio-geochemical sequences for data from Argo profiling floats](https://github.com/wmo-im/BUFR4/issues/5)
 1. [Table D sequence for reporting marine observations from unmanned surface vehicles](https://github.com/wmo-im/BUFR4/issues/8)
 ## [Common Code Tables](https://github.com/wmo-im/CCT/projects/1)
 ### Submitted
@@ -55,3 +54,5 @@ The team reviewed the following issues.
 1. [new CCT C-1/11, C-5 and C-8 entries for commercial providers of radio occultation data](https://github.com/wmo-im/CCT/issues/10)
 1. [Amendment to Common Code table C-3 by Japan](https://github.com/wmo-im/CCT/issues/6)
 1. [New sub-category for Mode-S in C-13](https://github.com/wmo-im/CCT/issues/9)
+1. [Proposal for new entries in Common Code Tables C5 and C8](https://github.com/wmo-im/BUFR4/issues/11)
+1. [Proposal for new entry in Common Code Tables C5](https://github.com/wmo-im/CCT/issues/8)
