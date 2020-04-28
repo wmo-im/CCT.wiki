@@ -48,7 +48,6 @@ The team reviewed the following issues.
 1. [Correct clerical error in BUFR Table B entry 0-40-063](https://github.com/wmo-im/BUFR4/issues/9)
 ### In validation
 16. [Additional bio-geochemical sequences for data from Argo profiling floats](https://github.com/wmo-im/BUFR4/issues/5)
-1. [Table D sequence for reporting marine observations from autonomous surface vehicles](https://github.com/wmo-im/BUFR4/issues/6)
 1. [Table D sequence for reporting marine observations from unmanned surface vehicles](https://github.com/wmo-im/BUFR4/issues/8)
 ## [Common Code Tables](https://github.com/wmo-im/CCT/projects/1)
 ### Submitted
