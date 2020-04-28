@@ -22,9 +22,9 @@ The team reviewed the following issues.
 1. [convective rain and snow specific water content in Code Table 4.2](https://github.com/wmo-im/GRIB2/issues/24)
 1. [New entries in Code Table 4.238](https://github.com/wmo-im/GRIB2/issues/28)
 ### In progress
-1. [A product definition template for statistics over an ensemble](https://github.com/wmo-im/GRIB2/issues/11)
+12. [A product definition template for statistics over an ensemble](https://github.com/wmo-im/GRIB2/issues/11)
 ### In validation
-1. [Representing gnomonic grids](https://github.com/wmo-im/GRIB2/issues/10)
+13. [Representing gnomonic grids](https://github.com/wmo-im/GRIB2/issues/10)
 1. [New Table 4.2 entries proposed by Canada](https://github.com/wmo-im/GRIB2/issues/17)
 1. [New templates for spatio-temporal changing tiles](https://github.com/wmo-im/GRIB2/issues/18)
 1. [Space Weather in GRIB2](https://github.com/wmo-im/GRIB2/issues/19)
