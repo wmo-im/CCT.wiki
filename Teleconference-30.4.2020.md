@@ -46,5 +46,11 @@ The team reviewed the following issues.
 - [Table D sequence for reporting marine observations from unmanned surface vehicles](https://github.com/wmo-im/BUFR4/issues/8)
 ## [Common Code Tables](https://github.com/wmo-im/CCT/projects/1)
 ### Submitted
+- [Add 3 new entries to C-2 for radiosondes of China](https://github.com/wmo-im/CCT/issues/11)
+- [Add a new entry to Common Code Tables C-11 to identify IAP](https://github.com/wmo-im/CCT/issues/7)
+- [New sub-category for TC tracks from deterministic](https://github.com/wmo-im/CCT/issues/4)
+- [new CCT C-1/11, C-5 and C-8 entries for commercial providers of radio occultation data](https://github.com/wmo-im/CCT/issues/10)
+- [Amendment to Common Code table C-3 by Japan](https://github.com/wmo-im/CCT/issues/6)
+- [New sub-category for Mode-S in C-13](https://github.com/wmo-im/CCT/issues/9)
 ### In progress
 ### In validation
