@@ -40,7 +40,7 @@ The team reviewed the following issues.
 1. [new entries in BUFR flag table 0-33-066](https://github.com/wmo-im/BUFR4/issues/7)
 1. [New BUFR Table B and D descriptors for scatterometer data](https://github.com/wmo-im/BUFR4/issues/20)
 ### In validation
-1. [Additional bio-geochemical sequences for data from Argo profiling floats](https://github.com/wmo-im/BUFR4/issues/5)
+9. [Additional bio-geochemical sequences for data from Argo profiling floats](https://github.com/wmo-im/BUFR4/issues/5)
 1. [Table D sequence for reporting marine observations from autonomous surface vehicles](https://github.com/wmo-im/BUFR4/issues/6)
 1. [Table D sequence for reporting marine observations from unmanned surface vehicles](https://github.com/wmo-im/BUFR4/issues/8)
 ## [Common Code Tables](https://github.com/wmo-im/CCT/projects/1)
