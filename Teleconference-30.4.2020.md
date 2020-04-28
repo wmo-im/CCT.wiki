@@ -29,8 +29,19 @@ The team reviewed the following issues.
 - [New GRIB2 code Table 4.2 entries requested by Norway](https://github.com/wmo-im/GRIB2/issues/20)
 ## [BUFR4](https://github.com/wmo-im/BUFR4/projects/1)
 ### Submitted
+- [Add perturbed forecast in table 0-01-092](https://github.com/wmo-im/BUFR4/issues/3)
+- [New BUFR sequence for tropical cyclone tracks](https://github.com/wmo-im/BUFR4/issues/4)
+- [Table D sequence for reporting trajectory profile data from marine animal tags](https://github.com/wmo-im/BUFR4/issues/17)
+- [New Table D sequence for reporting observations from ocean gliders](https://github.com/wmo-im/BUFR4/issues/16)
+- [New table B descriptor for a sensor identifier](https://github.com/wmo-im/BUFR4/issues/19)
+- [New Sequence and descriptors for GNSS Slant Total Delay BUFR](https://github.com/wmo-im/BUFR4/issues/18)
+- [new entries in BUFR flag table 0-33-066](https://github.com/wmo-im/BUFR4/issues/7)
+- [New BUFR Table B and D descriptors for scatterometer data](https://github.com/wmo-im/BUFR4/issues/20)
 ### In progress
 ### In validation
+- [Additional bio-geochemical sequences for data from Argo profiling floats](https://github.com/wmo-im/BUFR4/issues/5)
+- [Table D sequence for reporting marine observations from autonomous surface vehicles](https://github.com/wmo-im/BUFR4/issues/6)
+- [Table D sequence for reporting marine observations from unmanned surface vehicles](https://github.com/wmo-im/BUFR4/issues/8)
 ## [Common Code Tables](https://github.com/wmo-im/CCT/projects/1)
 ### Submitted
 ### In progress
