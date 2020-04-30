@@ -15,11 +15,11 @@ Introduction by Sebastien explaining that the purpose is to initiate the discuss
 1. [New type of Level: departure level of a most unstable parcel of air](https://github.com/wmo-im/GRIB2/issues/16)
 Introduction by Sebastien. There are several comments and there is interest for the proposed new level. In validation. 
 1. [GRIB2 template 4.82 in v25.0.0](https://github.com/wmo-im/GRIB2/issues/14)
-Agreed the proposal by Jeff Ator as reported in the issue. Using the status column in the tables to communicate that the template is “recommended to use ... instead”. We should also try to communicate this to the users. We should do the same for other templates in similar situations. It is going to in validation".
+Agreed the proposal by Jeff Ator as reported in the issue. Using the status column in the tables to communicate that the template is “recommended to use ... instead”. We should also try to communicate this to the users. We should do the same for other templates in similar situations. It is going to "in validation".
 1. [GRIB2 code/flag tables in v25.0.0](https://github.com/wmo-im/GRIB2/issues/13)
 Just an editorial change going in review.
 1. [incorrect units of "Potential evaporation rate" in Code Table 4.2](https://github.com/wmo-im/GRIB2/issues/15)
-Similar as #14 . Possible conflict of 122 with another proposal. Go to "In validation".
+Similar as #14 . Possible conflict of 122 with another proposal. Go to "in validation".
 1. [clarify 4.2 Direction of Combined Wind Waves and Swell](https://github.com/wmo-im/GRIB2/issues/22)
 Agreement on the proposed change and this is going to "in validation".
 1. [New GRIB table entry for describing probability](https://github.com/wmo-im/GRIB2/issues/26)
