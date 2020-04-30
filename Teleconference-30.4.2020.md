@@ -41,10 +41,15 @@ Approve the proposal deleting the notes. In validation without samples.
 ## [BUFR4](https://github.com/wmo-im/BUFR4/projects/1)
 ### Submitted
 1. [Add perturbed forecast in table 0-01-092](https://github.com/wmo-im/BUFR4/issues/3)
+Proposal approved for validation without any change. No need of samples.
 1. [New BUFR sequence for tropical cyclone tracks](https://github.com/wmo-im/BUFR4/issues/4)
+Proposal approved for validation. A table D descriptor has to be allocated to the sequence. The sequence will go in validation. ECMWF will start distributing the product with the explicit sequence and in parallel a validation of the sequence with a table D descriptor will proceed with the aim to validate by end of the year.
 1. [Table D sequence for reporting trajectory profile data from marine animal tags](https://github.com/wmo-im/BUFR4/issues/17)
+Presented by David Berry. Accepted for validation. Some more work needed with the community. Sample data and validation is expected.
 1. [New Table D sequence for reporting observations from ocean gliders](https://github.com/wmo-im/BUFR4/issues/16)
+Introduced by David Berry. Accepted for validation. Samples to be provided.
 1. [New table B descriptor for a sensor identifier](https://github.com/wmo-im/BUFR4/issues/19)
+The team discussed the possible use of “platform transmitter id number”, but the consensus was that a new table B element is a better solution. Approved for validation as proposed.
 1. [New Sequence and descriptors for GNSS Slant Total Delay BUFR](https://github.com/wmo-im/BUFR4/issues/18)
 1. [new entries in BUFR flag table 0-33-066](https://github.com/wmo-im/BUFR4/issues/7)
 1. [New BUFR Table B and D descriptors for scatterometer data](https://github.com/wmo-im/BUFR4/issues/20)
