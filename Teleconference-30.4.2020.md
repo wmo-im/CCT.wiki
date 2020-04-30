@@ -65,3 +65,4 @@ Approve the proposal deleting the notes. In validation without samples.
 1. [New sub-category for Mode-S in C-13](https://github.com/wmo-im/CCT/issues/9)
 1. [Proposal for new entries in Common Code Tables C5 and C8](https://github.com/wmo-im/BUFR4/issues/11)
 1. [Proposal for new entry in Common Code Tables C5](https://github.com/wmo-im/CCT/issues/8)
+1. [add new chemical species, aerosols and pollen in Common Code Table 14](https://github.com/wmo-im/CCT/issues/12)
