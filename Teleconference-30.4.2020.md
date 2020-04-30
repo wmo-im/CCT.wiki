@@ -25,13 +25,13 @@ Agreement on the proposed change and this is going to "in validation".
 1. [New GRIB table entry for describing probability](https://github.com/wmo-im/GRIB2/issues/26)
 Consider this to be validated. No need to produced samples. It is using a known template with an extra entry in the table already used. Going to "in validation" to finalise the proposal.
 1. [New GRIB2 Code Table 4.2 entries for the physical atmospheric properties of seeing and sky transparency](https://github.com/wmo-im/GRIB2/issues/25)
-The proposal is approved for validation. There are notes describing the parameters. For the moment they will be reported as notes, but in the future we are going to include the description. Action on Secretariat to analyse the possibility of adding a description column. "In validation" only to check that the codes are available.
+The proposal is approved for validation. There are notes describing the parameters. For the moment they will be reported as notes, but in the future, we are going to include the description. Action on Secretariat to analyse the possibility of adding a description column. "In validation" only to check that the codes are available.
 1. [New parameters in Code Table 4.2 for Fire weather Forecasting](https://github.com/wmo-im/GRIB2/issues/27)
-Approved for validation. Descriptions are proposed. It is desirable that parameters are described, but there is also the conflicting need to avoid to have too much information in the pdf files. The second parameter proposed is also expressing the valid range for the variable that is not an optional information, but a mandatory description needed to properly encode and decode the parameter. 
+Approved for validation. Descriptions are proposed. It is desirable that parameters are described, but there is also the conflicting need to avoid to have too much information in the pdf files. The second parameter proposed is also expressing the valid range for the variable that is not optional information, but a mandatory description needed to properly encode and decode the parameter. 
 1. [convective rain and snow specific water content in Code Table 4.2](https://github.com/wmo-im/GRIB2/issues/24)
 Parameter names accepted as proposed. "In validation". No need to provide samples, need to check the code numbers.
 1. [New entries in Code Table 4.238](https://github.com/wmo-im/GRIB2/issues/28)
-Approve the proposal deleting the notes. "In validation" without samples.
+Approved the proposal deleting the notes. "In validation" without samples.
 ### In progress
 12. [A product definition template for statistics over an ensemble](https://github.com/wmo-im/GRIB2/issues/11)
 ### In validation
@@ -41,11 +41,11 @@ Approve the proposal deleting the notes. "In validation" without samples.
 ## [BUFR4](https://github.com/wmo-im/BUFR4/projects/1)
 ### Submitted
 1. [Add perturbed forecast in table 0-01-092](https://github.com/wmo-im/BUFR4/issues/3)
-Proposal approved for validation without any change. No need of samples.
+Proposal approved for validation without any change. No need for samples.
 1. [New BUFR sequence for tropical cyclone tracks](https://github.com/wmo-im/BUFR4/issues/4)
-Proposal approved for validation. A table D descriptor has to be allocated to the sequence. The sequence will go in validation. ECMWF will start distributing the product with the explicit sequence and in parallel a validation of the sequence with a table D descriptor will proceed with the aim to validate by end of the year.
+Proposal approved for validation. A table D descriptor has to be allocated to the sequence. The sequence will go in validation. ECMWF will start distributing the product with the explicit sequence and in parallel, a validation of the sequence with a table D descriptor will proceed with the aim to validate by end of the year.
 1. [Table D sequence for reporting trajectory profile data from marine animal tags](https://github.com/wmo-im/BUFR4/issues/17)
-Presented by David Berry. Accepted for validation. Some more work needed with the community. Sample data and validation is expected.
+Presented by David Berry. Accepted for validation. Some more work is needed with the community. Sample data and validation is expected.
 1. [New Table D sequence for reporting observations from ocean gliders](https://github.com/wmo-im/BUFR4/issues/16)
 Introduced by David Berry. Accepted for validation. Samples to be provided.
 1. [New table B descriptor for a sensor identifier](https://github.com/wmo-im/BUFR4/issues/19)
