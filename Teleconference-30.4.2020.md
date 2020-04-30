@@ -1,4 +1,5 @@
 # Agenda
+1. Short communication regarding GitHub
 1. Review of GRIB proposals.
 1. Review of BUFR proposals.
 1. Review of Common Code Tables proposals.
