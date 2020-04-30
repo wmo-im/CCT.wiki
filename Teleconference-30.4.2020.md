@@ -31,6 +31,7 @@ Approved for validation. Descriptions are proposed. It is desirable that paramet
 1. [convective rain and snow specific water content in Code Table 4.2](https://github.com/wmo-im/GRIB2/issues/24)
 Parameter names accepted as proposed. In validation. No need to provide samples, need to check the code numbers.
 1. [New entries in Code Table 4.238](https://github.com/wmo-im/GRIB2/issues/28)
+Approve the proposal deleting the notes. In validation without samples.
 ### In progress
 12. [A product definition template for statistics over an ensemble](https://github.com/wmo-im/GRIB2/issues/11)
 ### In validation
