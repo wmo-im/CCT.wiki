@@ -27,6 +27,7 @@ Consider this to be validated. No need to produced samples. It is using a known 
 1. [New GRIB2 Code Table 4.2 entries for the physical atmospheric properties of seeing and sky transparency](https://github.com/wmo-im/GRIB2/issues/25)
 The proposal is approved for validation. There are notes describing the parameters. For the moment they will be reported as notes, but in the future we are going to include the description. Action on Secretariat to analyse the possibility of adding a description column. In validation only to check that the codes are available.
 1. [New parameters in Code Table 4.2 for Fire weather Forecasting](https://github.com/wmo-im/GRIB2/issues/27)
+Approved for validation. Descriptions are proposed. It is desirable that parameters are described, but there is also the conflicting need to avoid to have too much information in the pdf files. The second parameter proposed is also expressing the valid range for the variable that is not an optional information, but a mandatory description needed to properly encode and decode the parameter. 
 1. [convective rain and snow specific water content in Code Table 4.2](https://github.com/wmo-im/GRIB2/issues/24)
 1. [New entries in Code Table 4.238](https://github.com/wmo-im/GRIB2/issues/28)
 ### In progress
