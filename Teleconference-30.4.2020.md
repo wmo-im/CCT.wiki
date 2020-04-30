@@ -25,6 +25,7 @@ Agreement on the proposed change and in validation.
 1. [New GRIB table entry for describing probability](https://github.com/wmo-im/GRIB2/issues/26)
 Consider this to be validated. No need to produced samples. It is using a known template with an extra entry in the table already used. Going in validation to finalise the proposal.
 1. [New GRIB2 Code Table 4.2 entries for the physical atmospheric properties of seeing and sky transparency](https://github.com/wmo-im/GRIB2/issues/25)
+The proposal is approved for validation. There are notes describing the parameters. For the moment they will be reported as notes, but in the future we are going to include the description. Action on Secretariat to analyse the possibility of adding a description column. In validation only to check that the codes are available.
 1. [New parameters in Code Table 4.2 for Fire weather Forecasting](https://github.com/wmo-im/GRIB2/issues/27)
 1. [convective rain and snow specific water content in Code Table 4.2](https://github.com/wmo-im/GRIB2/issues/24)
 1. [New entries in Code Table 4.238](https://github.com/wmo-im/GRIB2/issues/28)
