@@ -11,11 +11,17 @@ The team reviewed the following issues.
 ## [GRIB2](https://github.com/wmo-im/GRIB2/projects/1)
 ### Submitted
 1. [Composite local time in GRIB message](https://github.com/wmo-im/GRIB2/issues/6)
+Introduction by Sebastien explaining that the purpose is to initiate the discussion and to seek consensus on proceeding and agreement that there is interest for it. Opinion of the team is that it is worth to explore. This is going to In progress.
 1. [New type of Level: departure level of most unstable parcel of air](https://github.com/wmo-im/GRIB2/issues/16)
+Introduction by Sebastien. There are several comments and there is interest for the proposed new level. In validation. 
 1. [GRIB2 template 4.82 in v25.0.0](https://github.com/wmo-im/GRIB2/issues/14)
+Agreed the proposal by Jeff Ator as reported in the issue. Using the status column in the tables to communicate that the template is “raccomended to use ... instead”. We should also try to communicate this to the users. We should do the same for other templates in similar situations. It is going in validation.
 1. [GRIB2 code/flag tables in v25.0.0](https://github.com/wmo-im/GRIB2/issues/13)
+Just an editorial change going in review.
 1. [incorrect units of "Potential evaporation rate" in Code Table 4.2](https://github.com/wmo-im/GRIB2/issues/15)
+Similar as #14 . Possible conflict of 122 with another proposal. In validation.
 1. [clarify 4.2 Direction of Combined Wind Waves and Swell](https://github.com/wmo-im/GRIB2/issues/22)
+Agreement on the proposed change and in validation.
 1. [New GRIB table entry for describing probability](https://github.com/wmo-im/GRIB2/issues/26)
 1. [New GRIB2 Code Table 4.2 entries for the physical atmospheric properties of seeing and sky transparency](https://github.com/wmo-im/GRIB2/issues/25)
 1. [New parameters in Code Table 4.2 for Fire weather Forecasting](https://github.com/wmo-im/GRIB2/issues/27)
