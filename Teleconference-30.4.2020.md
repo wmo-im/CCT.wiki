@@ -7,6 +7,16 @@
 1. AOBS
 
 # Summary
+The meeting started at 2pm UTC with the list of participants reported at the end of this summary.
+
+Ms. Asegawa opened the meeting welcoming all the participants.
+
+Mr. Shi, Director of WIS branch in WMO Secretariat, commended the team for the dedication and quality of the work to be discussed in this teleconference and highlighted the importance of having such a well functioning team for WMO Members operations.
+
+Ms. Asegawa introduced the agenda saying that the objective of the meeting is to review the issues on GitHub in preparation of the second fast track 2020. The work of the team proceeded according to the agenda reported at the beginning of this report.
+
+Enrico Fucile reminded the members of the team to update their GitHub profile with their name and surname to facilitate communication. 
+
 The team reviewed the following issues.
 ## [GRIB2](https://github.com/wmo-im/GRIB2/projects/1)
 ### Submitted
@@ -79,3 +89,7 @@ The team decided to review the following issues during the next teleconference o
 1. [Proposal for new entries in Common Code Tables C5 and C8](https://github.com/wmo-im/BUFR4/issues/11)
 1. [Proposal for new entry in Common Code Tables C5](https://github.com/wmo-im/CCT/issues/8)
 1. [add new chemical species, aerosols and pollen in Common Code Table 14](https://github.com/wmo-im/CCT/issues/12)
+
+#List of participants
+
+
