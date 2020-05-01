@@ -91,5 +91,5 @@ The team decided to review the following issues during the next teleconference o
 1. [add new chemical species, aerosols and pollen in Common Code Table 14](https://github.com/wmo-im/CCT/issues/12)
 
 # List of participants
-Jitsuko Hasegawa
+Jitsuko Hasegawa 
 
