@@ -112,8 +112,8 @@ The team decided to review the following issues during the next teleconference o
 | 17  | Richard WEEDON  | Met office  |
 | 18  | Jeffrey ATOR  | NOAA  |
 | 19  | Markus HEENE  |DWD   |
-| 20  | Tom KRALIDIS  |   |
-| 21  | Daniel Lee  |   |
+| 20  | Tom KRALIDIS  |  Environment and Climate Change Canada   |
+| 21  | Daniel Lee  | EUMETSAT   |
 | 22  | Peiliang SHI  | WMO Secretariat  |
 | 23  |Igor Zahumensky   | WMO Secretariat  |
 | 24  | Xiaoxia CHEN  | WMO Secretariat  |
