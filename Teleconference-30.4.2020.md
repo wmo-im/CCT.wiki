@@ -96,3 +96,24 @@ The team decided to review the following issues during the next teleconference o
 | 1  | Jitsuko HASEGAWA  |  JMA |
 | 2  | Enrico FUCILE  | WMO Secretariat  |
 | 3  | Marijana CREPULJA  | ECMWF  |
+| 4 |Simon Stuart ELLIOTT   |  EUMETSAT |
+| 5  |  Sébastien VILLAUME |  ECMWF |
+| 6  |   Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |
+| 7  |   José Mauro DE REZENDE | Instituto Nacional de Meteorología (INMET)   |
+| 8 |  Yves PELLETIER |  Environment and Climate Change Canada |
+| 9  |  Fang ZHAO | CMA  |
+| 10  | Yann GENIN   | Météo France  |
+| 11  |Dirk ZINKHAN  | DWD  |
+| 12   | Sibylle KREBBER  |  DWD |
+| 13  | Chik-kin PAN  | Hongkong Observatory  |
+| 14  | Kentaro TSUBOI  | JMA  |
+|15   |   Abderrazak LEMKHENTER| Météo Maroc  |
+| 16  |   David BERRY| National Oceanography Centre  |
+| 17  | Richard WEEDON  | Met office  |
+| 18  | Jeffrey ATOR  | NOAA  |
+| 19  | Markus HEENE  |DWD   |
+| 20  | Tom KRALIDIS  |   |
+| 21  | Daniel Lee  |   |
+| 22  | Peiliang SHI  | WMO Secretariat  |
+| 23  |Igor Zahumensky   | WMO Secretariat  |
+| 24  | Xiaoxia CHEN  | WMO Secretariat  |
