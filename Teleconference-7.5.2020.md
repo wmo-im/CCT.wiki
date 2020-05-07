@@ -4,7 +4,7 @@ Teleconference 07.5.2020
 1. Review of BUFR proposals.
 1. Review of Common Code Tables proposals.
 1. Next teleconference.
-1. AOBS
+1. AOB
 # Issues to be reviewed
 ## [GRIB2](https://github.com/wmo-im/GRIB2/projects/1)
 ### In progress
