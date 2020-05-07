@@ -62,3 +62,26 @@ Some members of the team are requested to validate the xml and txt format.
 Discussed GRIB3 and the team decided to review the content of the repository to verify that reflects the latest version agreed by the team.
 
 ## Next teleconference 22.6.2020 12 UTC
+
+# List of participants
+|No.   |  Name |  Agency |
+|---|---|---|
+| 1  | Jitsuko HASEGAWA  |  JMA |
+| 2  | Enrico FUCILE  | WMO Secretariat  |
+| 3  | Marijana CREPULJA  | ECMWF  |
+| 4 |Simon Stuart ELLIOTT   |  EUMETSAT |
+| 5  |  Sébastien VILLAUME |  ECMWF |
+| 6  |   Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |
+| 7 |  Yves PELLETIER |  Environment and Climate Change Canada |
+| 8  |  Fang ZHAO | CMA  |
+| 9  | Yann GENIN   | Météo France  |
+| 10   | Sibylle KREBBER  |  DWD |
+| 11  | Chik-kin PAN  | Hongkong Observatory  |
+| 12  | Kentaro TSUBOI  | JMA  |
+| 13  |   David BERRY| National Oceanography Centre  |
+| 14  | Richard WEEDON  | Met office  |
+| 15  | Jeffrey ATOR  | NOAA  |
+| 16  | Tom KRALIDIS  |  Environment and Climate Change Canada   |
+| 17  | Daniel LEE | EUMETSAT   |
+| 18  | Anna MILAN | WMO Secretariat   |
+| 19  | Xiaoxia CHEN  | WMO Secretariat  |
