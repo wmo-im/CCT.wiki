@@ -58,6 +58,8 @@ All following proposals approved for the next fast track by the team.
 Some members of the team are requested to validate the xml and txt format. 
 1. [machine-readable format for CCT] (https://github.com/wmo-im/CCT/issues/20)
 
-##AOB
+## AOB
 
 Discussed GRIB3 and the team decided to review the content of the repository to verify that reflects the latest version agreed by the team.
+
+## Next teleconference 21.6.2020 12 UTC
