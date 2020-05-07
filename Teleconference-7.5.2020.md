@@ -63,4 +63,4 @@ Some members of the team are requested to validate the xml and txt format.
 
 Discussed GRIB3 and the team decided to review the content of the repository to verify that reflects the latest version agreed by the team.
 
-## Next teleconference 21.6.2020 12 UTC
+## Next teleconference 22.6.2020 12 UTC
