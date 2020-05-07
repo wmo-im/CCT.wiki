@@ -3,6 +3,7 @@ Teleconference 07.5.2020
 1. Review of GRIB proposals.
 1. Review of BUFR proposals.
 1. Review of Common Code Tables proposals.
+1. Legacy machine-readable format.
 1. Next teleconference.
 1. AOB
 # Issues to be reviewed
