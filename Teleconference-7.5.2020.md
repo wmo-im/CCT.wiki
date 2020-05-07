@@ -27,16 +27,19 @@ Mr. Ator introduced the proposal and requested the have the proposal approved fo
 1. [Proposal for new BUFR table entries for Sentinel-6 Michael Freilich](https://github.com/wmo-im/BUFR4/issues/15)
 Introduced by Mr. Elliott. New satellite to be launched with a new altimiter sensor. Proposal approved for validation with the aim to include it in FT-2020-2.
 1. [Table D sequence for reporting scatterometer data from CFOSAT](https://github.com/wmo-im/BUFR4/issues/12)
-Mr. Elliott introduced the proposal and discussed it in comparison with the previous proposal. Approved for validation with the aim to finalise by FT-2020-2.
+Mr. Elliott introduced the proposal and discussed it in comparison with the previous proposal . (https://github.com/wmo-im/BUFR4/issues/20)  Approved for validation with the aim to finalise by FT-2020-2.
 1. [New BUFR sequences for encoding IKFS2 products](https://github.com/wmo-im/BUFR4/issues/10)
 Presented by Mr. Lee. Comment by Ms Krebber regarding the specificity of the flags name and requested to make them more generic to be reusable for other instruments.
 1. [Correct clerical error in BUFR Table B entry 0-40-063](https://github.com/wmo-im/BUFR4/issues/9)
+Accepted to be corrected in the next fast track.
 ### In validation
-8. [Additional bio-geochemical sequences for data from Argo profiling floats](https://github.com/wmo-im/BUFR4/issues/5)
+8. [Additional bio-geochemical sequences for data from Argo profiling floats](https://github.com/wmo-im/BUFR4/issues/5). Plan to be validated shortly for the next fast track.
 1. [Table D sequence for reporting marine observations from unmanned surface vehicles](https://github.com/wmo-im/BUFR4/issues/8)
+Plan to validate in the next two weeks and to include in the next fast track.
 
 ## [Common Code Tables](https://github.com/wmo-im/CCT/projects/1)
 ### Submitted
+All following proposals approved for the next fast track by the team.
 1. [Add 3 new entries to C-2 for radiosondes of China](https://github.com/wmo-im/CCT/issues/11)
 1. [Amendment to Common Code table C-3 by Japan](https://github.com/wmo-im/CCT/issues/6)
 1. [Add a new entry to Common Code Tables C-11 to identify IAP](https://github.com/wmo-im/CCT/issues/7)
