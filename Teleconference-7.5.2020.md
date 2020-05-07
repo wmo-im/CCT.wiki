@@ -25,9 +25,7 @@ Ms Krebber presented the sequence and requested the team to accept for validatio
 1. [new entries in BUFR flag table 0-33-066](https://github.com/wmo-im/BUFR4/issues/7)
 Mr. Ator will provide samples for validation as requested.  Approved for validation with the aim to finalise by FT-2020-2.
 1. [New BUFR Table B and D descriptors for scatterometer data](https://github.com/wmo-im/BUFR4/issues/20) 
-
 Mr. Ator introduced the proposal and requested the have the proposal approved for validation with the aim for FT-2020-2. Approved for validation. A request to the Secretariat to provide a validation template to be used as a comment in the gitHub issue. The team discussed the fact that there are other sequences for scatterometer data and in Europe KNMI is sending most of the scatteromenter data in another sequence. Another sequence for scattermometer has been proposed in another issue for CFOSAT (https://github.com/wmo-im/BUFR4/issues/20). The team decided to consider the two proposal indipendently and avoid to merge the two. Approved for validation with the aim to finalise by FT-2020-2.
-
 1. [Proposal for new BUFR table entries for Sentinel-6 Michael Freilich](https://github.com/wmo-im/BUFR4/issues/15)
 Introduced by Mr. Elliott. New satellite to be launched with a new altimiter sensor. Proposal approved for validation with the aim to include it in FT-2020-2.
 1. [Table D sequence for reporting scatterometer data from CFOSAT](https://github.com/wmo-im/BUFR4/issues/12)
