@@ -39,3 +39,7 @@ Teleconference 07.5.2020
 1. [New sub-category for TC tracks from deterministic in C-13](https://github.com/wmo-im/CCT/issues/4)
 1. [New sub-category for Mode-S in C-13](https://github.com/wmo-im/CCT/issues/9)
 1. [add new chemical species, aerosols and pollen in Common Code Table 14](https://github.com/wmo-im/CCT/issues/12)
+
+## Machine-readable legacy format
+1. [machine-readable format for BUFR] (https://github.com/wmo-im/BUFR4/issues/23)
+1. [machine-readable format for CCT] (https://github.com/wmo-im/CCT/issues/20)
