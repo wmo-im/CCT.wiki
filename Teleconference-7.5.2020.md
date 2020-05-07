@@ -10,11 +10,14 @@ Teleconference 07.5.2020
 ## [GRIB2](https://github.com/wmo-im/GRIB2/projects/1)
 ### In progress
 1. [A product definition template for statistics over an ensemble](https://github.com/wmo-im/GRIB2/issues/11)
+Presented by Mr. Pelletier. Approved for validation.
 ### In validation
 2. [Representing gnomonic grids](https://github.com/wmo-im/GRIB2/issues/10)
+Mr. Ator presented the proposal.
 1. [New Table 4.2 entries proposed by Canada](https://github.com/wmo-im/GRIB2/issues/17)
+Mr Kralidis presented the proposal and said that some changes suggested by other members. Proposed for next ft.
 1. [New GRIB2 code Table 4.2 entries requested by Norway](https://github.com/wmo-im/GRIB2/issues/20)
-
+Approved for next fast track. 
 ## [BUFR4](https://github.com/wmo-im/BUFR4/projects/1)
 ### Submitted
 1. [New Sequence and descriptors for GNSS Slant Total Delay BUFR](https://github.com/wmo-im/BUFR4/issues/18)
@@ -52,4 +55,9 @@ All following proposals approved for the next fast track by the team.
 
 ## Machine-readable legacy format
 1. [machine-readable format for BUFR] (https://github.com/wmo-im/BUFR4/issues/23)
+Some members of the team are requested to validate the xml and txt format. 
 1. [machine-readable format for CCT] (https://github.com/wmo-im/CCT/issues/20)
+
+##AOB
+
+Discussed GRIB3 and the team decided to review the content of the repository to verify that reflects the latest version agreed by the team.
