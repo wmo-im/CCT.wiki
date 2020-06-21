@@ -22,7 +22,7 @@
 
 2. Review of BUFR proposals.
 
-|            |     BUFR4       |     Issue                                                                                  |     Branch                                            |     Assignee              |     Status     |
+|            |     BUFR4       |     Issue                                                                                  |     Link                                           |     Assignee              |     Status     |
 |------------|-----------------|--------------------------------------------------------------------------------------------|-------------------------------------------------------|---------------------------|----------------|
 |     1.     |     Issue 3     |     Add perturbed forecast   in table 0-01-092                                             |     https://github.com/wmo-im/BUFR4/issues/3      |     Marijana Crepulja     |                |
 |     2.     |     Issue 7     |     new entries in   BUFR flag table 0-33-066                                              |     https://github.com/wmo-im/BUFR4/issues/7      |     Jeff Ator             |     Checked    |
