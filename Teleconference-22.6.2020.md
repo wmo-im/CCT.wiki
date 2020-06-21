@@ -5,7 +5,7 @@
 # Agenda
 1. Review of GRIB proposals.
 |No.|	GRIB2|	Issue|	Branch|	Assignee|	Status
-|--|--|--|--|--|--|
+|--|--|--|--|--|--
 |1.|Issue 11|A product definition template for statistics over an ensemble |https://github.com/wmo-im/GRIB2/issues/11|Tom Kralidis|	
 |2.|Issue 14|GRIB2 template 4.83 in v25.0.0|https://github.com/wmo-im/GRIB2/tree/issue-14|Sebastien	
 |3.|Issue 15|incorrect units of "Potential evaporation rate" in Code Table 4.2|https://github.com/wmo-im/GRIB2/tree/issue-15|Jeff Ator|Checked
