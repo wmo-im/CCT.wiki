@@ -20,19 +20,19 @@
 |     11.    |     Issue 27    |     New   parameters in Code Table 4.2 for Fire weather Forecasting                                                |     https://github.com/wmo-im/GRIB2/issues/27    |     Sebastien                 |                                                                                |
 |     12.    |     Issue 28    |     New   entries in Code Table 4.238                                                                              |     https://github.com/wmo-im/GRIB2/issues/28    |     Sebastien                 |                                                                                |
 
-1. Review of BUFR proposals.
+2. Review of BUFR proposals.
 
 |            |     BUFR4       |     Issue                                                                                  |     Branch                                            |     Assignee              |     Status     |
 |------------|-----------------|--------------------------------------------------------------------------------------------|-------------------------------------------------------|---------------------------|----------------|
-|     1.     |     Issue 3     |     Add perturbed forecast   in table 0-01-092                                             |     https://github.com/wmo-im/BUFR4/tree/issue-3      |     Marijana Crepulja     |                |
-|     2.     |     Issue 7     |     new entries in   BUFR flag table 0-33-066                                              |     https://github.com/wmo-im/BUFR4/tree/issue-7      |     Jeff Ator             |     Checked    |
-|     3.     |     Issue 8     |     Table D sequence   for reporting marine observations from unmanned surface vehicles    |     https://github.com/wmo-im/BUFR4/tree/issue-8      |     David Berry           |     Checked    |
-|     4.     |     Issue 9     |     Correct clerical error in BUFR   Table B entry 0-40-063                                |     https://github.com/wmo-im/BUFR4/tree/issue-9      |     Daniel Lee            |                |
-|     5.     |     Issue 10    |     New BUFR   sequences for encoding IKFS2 products                                       |     https://github.com/wmo-im/BUFR4/tree/issue-10     |     Daniel Lee            |                |
-|     6.     |     Issue 12    |     Table D sequence   for reporting scatterometer data from CFOSAT                        |     https://github.com/wmo-im/BUFR4/tree/issue-12     |     Daniel Lee            |                |
-|     7.     |     Issue 15    |     Proposal for new   BUFR table entries for Sentinel-6 Michael Freilich                  |     https://github.com/wmo-im/BUFR4/tree/issue-15     |     Daniel Lee            |                |
-|     8.     |     Issue 16    |     New Table D   sequence for reporting observations from ocean gliders                   |     https://github.com/wmo-im/BUFR4/tree/issune-16    |     David Berry           |                |
-|     9.     |     Issue 19    |     New table B   descriptor for a sensor identifier                                       |     https://github.com/wmo-im/BUFR4/tree/issue-19     |        Sibylle Krebber    |                |
-|     10.    |     Issue 20    |     New BUFR Table B   and D descriptors for scatterometer data                            |     https://github.com/wmo-im/BUFR4/tree/issue-20     |     Jeff Ator             |     Checked    |
-1. Review of Common Code Tables proposals.
-1. AOB
+|     1.     |     Issue 3     |     Add perturbed forecast   in table 0-01-092                                             |     https://github.com/wmo-im/BUFR4/issues/3      |     Marijana Crepulja     |                |
+|     2.     |     Issue 7     |     new entries in   BUFR flag table 0-33-066                                              |     https://github.com/wmo-im/BUFR4/issues/7      |     Jeff Ator             |     Checked    |
+|     3.     |     Issue 8     |     Table D sequence   for reporting marine observations from unmanned surface vehicles    |     https://github.com/wmo-im/BUFR4/issues/8      |     David Berry           |     Checked    |
+|     4.     |     Issue 9     |     Correct clerical error in BUFR   Table B entry 0-40-063                                |     https://github.com/wmo-im/BUFR4/issues/9      |     Daniel Lee            |                |
+|     5.     |     Issue 10    |     New BUFR   sequences for encoding IKFS2 products                                       |     https://github.com/wmo-im/BUFR4/issues/10     |     Daniel Lee            |                |
+|     6.     |     Issue 12    |     Table D sequence   for reporting scatterometer data from CFOSAT                        |     https://github.com/wmo-im/BUFR4/issues/12     |     Daniel Lee            |                |
+|     7.     |     Issue 15    |     Proposal for new   BUFR table entries for Sentinel-6 Michael Freilich                  |     https://github.com/wmo-im/BUFR4/issues/15     |     Daniel Lee            |                |
+|     8.     |     Issue 16    |     New Table D   sequence for reporting observations from ocean gliders                   |     https://github.com/wmo-im/BUFR4/issues/16    |     David Berry           |                |
+|     9.     |     Issue 19    |     New table B   descriptor for a sensor identifier                                       |     https://github.com/wmo-im/BUFR4/issues/19     |        Sibylle Krebber    |                |
+|     10.    |     Issue 20    |     New BUFR Table B   and D descriptors for scatterometer data                            |     https://github.com/wmo-im/BUFR4/issues/20     |     Jeff Ator             |     Checked    |
+3. Review of Common Code Tables proposals.
+4. AOB
