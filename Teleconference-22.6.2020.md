@@ -44,7 +44,7 @@
 |     3.    |     Issue 7     |     Add   a new entry to Common Code Tables C-11 to identify IAP                                  |     https://github.com/wmo-im/CCT/issues/7     |     ZHAO Fang         |     branch created           |
 |     4.    |     Issue 8     |     Proposal   for new entry in Common Code Tables C5                                             |     https://github.com/wmo-im/CCT/issues/8     |     Daniel Lee        |     branch created            |
 |     5.    |     Issue 9     |     New   sub-category for Mode-S in C-13                                                         |     https://github.com/wmo-im/CCT/issues/9     |     Marijana          |    branch created             |
-|     6.    |     Issue 10    |     new   CCT C-1/11, C-5 and C-8 entries for commercial providers of radio occultation   data    |     https://github.com/wmo-im/CCT/issues/10    |     Jeff Ator         |    branch created              |
+|     6.    |     Issue 10    |     new   CCT C-1/11, C-5 and C-8 entries for commercial providers of radio occultation   data    |     https://github.com/wmo-im/CCT/issues/10    |     Jeff Ator         |    branch checked     |
 |     7.    |     Issue 12    |     add   new chemical species, aerosols and pollen in Common Code Table 14                       |     https://github.com/wmo-im/CCT/issues/12    |     Sebastien         |   branch created              |
 |     8.    |     Issue 13    |     Proposal   for new entries in Common Code Tables C5 and C8                                    |     https://github.com/wmo-im/CCT/issues/13    |     Daniel Lee        |   branch created              |
 4. AOB
