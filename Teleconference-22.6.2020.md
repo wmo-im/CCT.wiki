@@ -33,7 +33,7 @@
 |     7.     |     Issue 15    |     Proposal for new   BUFR table entries for Sentinel-6 Michael Freilich                  |     https://github.com/wmo-im/BUFR4/issues/15     |     Daniel Lee            |  branch checked, samples provided   |
 |     8.     |     Issue 16    |     New Table D   sequence for reporting observations from ocean gliders                   |     https://github.com/wmo-im/BUFR4/issues/16    |     David Berry           |  branch checked, samples provided    |
 |     9.     |     Issue 19    |     New table B   descriptor for a sensor identifier                                       |     https://github.com/wmo-im/BUFR4/issues/19     |        Sibylle Krebber    |  branch checked, samples validated  |
-|     10.    |     Issue 20    |     New BUFR Table B   and D descriptors for scatterometer data                            |     https://github.com/wmo-im/BUFR4/issues/20     |     Jeff Ator             |     Checked    |
+|     10.    |     Issue 20    |     New BUFR Table B   and D descriptors for scatterometer data                            |     https://github.com/wmo-im/BUFR4/issues/20     |     Jeff Ator             |  branch checked, samples validated   |
 3. Review of Common Code Tables proposals.
 
 |           |     CCT         |     Issue                                                                                         |     Link                                       |     Assignee          |     Status    |
