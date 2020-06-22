@@ -48,3 +48,6 @@
 |     7.    |     Issue 12    |     add   new chemical species, aerosols and pollen in Common Code Table 14                       |     https://github.com/wmo-im/CCT/issues/12    |     Sebastien         |   branch created              |
 |     8.    |     Issue 13    |     Proposal   for new entries in Common Code Tables C5 and C8                                    |     https://github.com/wmo-im/CCT/issues/13    |     Daniel Lee        |   branch created              |
 4. AOB
+
+Issue #17 ready for FT
+Check CCT entries by thursday 
