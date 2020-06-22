@@ -17,7 +17,7 @@
 |     8.     |     Issue 24    |     convective   rain and snow specific water content in Code Table 4.2                                            |     https://github.com/wmo-im/GRIB2/issues/24    |     Sebastien                 |  codes changed                                                                              
 |     9.     |     Issue 25    |     New GRIB2 Code Table 4.2   entries for the physical atmospheric properties of seeing and sky   transparency    |     https://github.com/wmo-im/GRIB2/issues/25    |     Tom Kralidis              |    branch checked                                                                    |
 |     10.    |     Issue 26    |     New   GRIB table entry for describing probability                                                              |     https://github.com/wmo-im/GRIB2/issues/26    |     Daniel Lee                |  branch checked    |                                                                      
-|     11.    |     Issue 27    |     New   parameters in Code Table 4.2 for Fire weather Forecasting                                                |     https://github.com/wmo-im/GRIB2/issues/27    |     Sebastien                 |  branch checked, samples validated |                                                              
+|     11.    |     Issue 27    |     New   parameters in Code Table 4.2 for Fire weather Forecasting                                                |     https://github.com/wmo-im/GRIB2/issues/27    |     Sebastien                 |   |                                                              
 |     12.    |     Issue 28    |     New   entries in Code Table 4.238                                                                              |     https://github.com/wmo-im/GRIB2/issues/28    |     Sebastien                 |                 |                                                               
 
 2. Review of BUFR proposals.
@@ -32,7 +32,7 @@
 |     6.     |     Issue 12    |     Table D sequence   for reporting scatterometer data from CFOSAT                        |     https://github.com/wmo-im/BUFR4/issues/12     |     Daniel Lee            | branch checked, samples validated   |
 |     7.     |     Issue 15    |     Proposal for new   BUFR table entries for Sentinel-6 Michael Freilich                  |     https://github.com/wmo-im/BUFR4/issues/15     |     Daniel Lee            |  branch checked, samples provided   |
 |     8.     |     Issue 16    |     New Table D   sequence for reporting observations from ocean gliders                   |     https://github.com/wmo-im/BUFR4/issues/16    |     David Berry           |  branch checked, samples provided    |
-|     9.     |     Issue 19    |     New table B   descriptor for a sensor identifier                                       |     https://github.com/wmo-im/BUFR4/issues/19     |        Sibylle Krebber    |                |
+|     9.     |     Issue 19    |     New table B   descriptor for a sensor identifier                                       |     https://github.com/wmo-im/BUFR4/issues/19     |        Sibylle Krebber    |  branch checked, samples validated  |
 |     10.    |     Issue 20    |     New BUFR Table B   and D descriptors for scatterometer data                            |     https://github.com/wmo-im/BUFR4/issues/20     |     Jeff Ator             |     Checked    |
 3. Review of Common Code Tables proposals.
 
