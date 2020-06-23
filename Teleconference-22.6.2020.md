@@ -68,5 +68,6 @@ Check CCT entries by thursday
 | 11  | Tom KRALIDIS  |  Environment and Climate Change Canada   |
 | 12  | Daniel LEE | EUMETSAT   |
 | 13  | Raul Romeo | ICAO  |
-| 14  | Anna MILAN | WMO Secretariat   |
-| 15 | Xiaoxia CHEN  | WMO Secretariat  |
+| 14 | Yann GENIN   | Météo France  |
+| 15  | Anna MILAN | WMO Secretariat   |
+| 16 | Xiaoxia CHEN  | WMO Secretariat  |
