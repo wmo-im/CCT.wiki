@@ -51,3 +51,22 @@
 
 Issue #17 ready for FT
 Check CCT entries by thursday 
+
+# List of participants
+|No.   |  Name |  Agency |
+|---|---|---|
+| 1  | Jitsuko HASEGAWA  |  JMA |
+| 2  | Enrico FUCILE  | WMO Secretariat  |
+| 3  | Marijana CREPULJA  | ECMWF  |
+| 4 |Simon Stuart ELLIOTT   |  EUMETSAT |
+| 5  |  Sébastien VILLAUME |  ECMWF |
+| 6  |  Fang ZHAO | CMA  |
+| 7  | Kentaro TSUBOI  | JMA  |
+| 8  |   David BERRY| National Oceanography Centre  |
+| 9  | Richard WEEDON  | Met office  |
+| 10  | Jeffrey ATOR  | NOAA  |
+| 11  | Tom KRALIDIS  |  Environment and Climate Change Canada   |
+| 12  | Daniel LEE | EUMETSAT   |
+| 13  | Raul Romeo | ICAO  |
+| 14  | Anna MILAN | WMO Secretariat   |
+| 15 | Xiaoxia CHEN  | WMO Secretariat  |
