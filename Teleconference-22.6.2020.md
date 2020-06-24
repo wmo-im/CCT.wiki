@@ -41,11 +41,11 @@
 |-----------|-----------------|---------------------------------------------------------------------------------------------------|------------------------------------------------|-----------------------|---------------|
 |     1.    |     Issue 4     |     New   sub-category for TC tracks from deterministic                                           |     https://github.com/wmo-im/CCT/issues/4     |     Marijana          |    branch checked, ready for FT         |
 |     2.    |     Issue 6     |     Amendment   to Common Code table C-3 by Japan                                                 |     https://github.com/wmo-im/CCT/issues/6     |     Kentaro Tsuboi    |    branch created           |
-|     3.    |     Issue 7     |     Add   a new entry to Common Code Tables C-11 to identify IAP                                  |     https://github.com/wmo-im/CCT/issues/7     |     ZHAO Fang         |     branch created           |
+|     3.    |     Issue 7     |     Add   a new entry to Common Code Tables C-11 to identify IAP                                  |     https://github.com/wmo-im/CCT/issues/7     |     ZHAO Fang         |    branch checked, ready for FT         |
 |     4.    |     Issue 8     |     Proposal   for new entry in Common Code Tables C5                                             |     https://github.com/wmo-im/CCT/issues/8     |     Daniel Lee        |     branch created            |
 |     5.    |     Issue 9     |     New   sub-category for Mode-S in C-13                                                         |     https://github.com/wmo-im/CCT/issues/9     |     Marijana          |    branch created             |
 |     6.    |     Issue 10    |     new   CCT C-1/11, C-5 and C-8 entries for commercial providers of radio occultation   data    |     https://github.com/wmo-im/CCT/issues/10    |     Jeff Ator         |    branch checked     |
-|     7.    |     Issue 11    |    Add 3 new entries to C-2 for radiosondes of China |     https://github.com/wmo-im/CCT/issues/11    |    ZHAO Fang        |    branch created    |
+|     7.    |     Issue 11    |    Add 3 new entries to C-2 for radiosondes of China |     https://github.com/wmo-im/CCT/issues/11    |    ZHAO Fang        |    branch checked, ready for FT    |
 |     8.    |     Issue 12    |     add   new chemical species, aerosols and pollen in Common Code Table 14                       |     https://github.com/wmo-im/CCT/issues/12    |     Sebastien         |   branch created              |
 |     9.    |     Issue 13    |     Proposal   for new entries in Common Code Tables C5 and C8                                    |     https://github.com/wmo-im/CCT/issues/13    |     Daniel Lee        |   branch created              |
 4. AOB
