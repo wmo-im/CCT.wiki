@@ -32,8 +32,8 @@
 |     6.     |     Issue 12    |     Table D sequence   for reporting scatterometer data from CFOSAT                        |     https://github.com/wmo-im/BUFR4/issues/12     |     Daniel Lee            | branch checked, samples validated, ready for FT (Marijana will make extra validation), merged |
 |     7.     |     Issue 15    |     Proposal for new   BUFR table entries for Sentinel-6 Michael Freilich                  |     https://github.com/wmo-im/BUFR4/issues/15     |     Daniel Lee            |  branch checked, samples provided, codes conflict needs to be resolved and samples validated, merged |
 |     8.     |     Issue 16    |     New Table D   sequence for reporting observations from ocean gliders                   |     https://github.com/wmo-im/BUFR4/issues/16    |     David Berry           |  branch checked, samples provided    ongoing, deferred to next FT|
-|     9.     |     Issue 19    |     New table B   descriptor for a sensor identifier                                       |     https://github.com/wmo-im/BUFR4/issues/19     |        Sibylle Krebber    |  branch checked, samples validated, ready for FT |
-|     10.    |     Issue 20    |     New BUFR Table B   and D descriptors for scatterometer data                            |     https://github.com/wmo-im/BUFR4/issues/20     |     Jeff Ator             |  branch checked, samples validated, ready for FT |
+|     9.     |     Issue 19    |     New table B   descriptor for a sensor identifier                                       |     https://github.com/wmo-im/BUFR4/issues/19     |        Sibylle Krebber    |  branch checked, samples validated, ready for FT, merged |
+|     10.    |     Issue 20    |     New BUFR Table B   and D descriptors for scatterometer data                            |     https://github.com/wmo-im/BUFR4/issues/20     |     Jeff Ator             |  branch checked, samples validated, ready for FT, merged |
 |     11.    |     Issue 4    |  New BUFR sequence for tropical cyclone tracks |https://github.com/wmo-im/BUFR4/issues/4 |    Marijana          | branch created, samples validated, ready for FT  |
 3. Review of Common Code Tables proposals.
 
