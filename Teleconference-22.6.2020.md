@@ -19,7 +19,7 @@
 |     10.    |     Issue 26    |     New   GRIB table entry for describing probability                                                              |     https://github.com/wmo-im/GRIB2/issues/26    |     Daniel Lee                |  branch checked, ready for FT, merged  |                                                                      
 |     11.    |     Issue 27    |     New   parameters in Code Table 4.2 for Fire weather Forecasting                                                |     https://github.com/wmo-im/GRIB2/issues/27    |     Sebastien                 |  some problems to be fixed in the branch, then ready for FT, merged|                                                              
 |     12.    |     Issue 28    |     New   entries in Code Table 4.238                                                                              |     https://github.com/wmo-im/GRIB2/issues/28    |     Sebastien                 |     some extra changes in the branch need to be reverted, then ready for FT, merged    |                                                               
-
+|     13.    |     Issue 13    |     GRIB2 code/flag tables in v25.0.0                                                                              |     https://github.com/wmo-im/GRIB2/issues/13    |     Sebastien                 |     branch created and checked, merged    |    
 2. Review of BUFR proposals.
 
 |            |     BUFR4       |     Issue                                                                                  |     Link                                           |     Assignee              |     Status     |
