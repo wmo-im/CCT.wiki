@@ -1,5 +1,6 @@
 * [Home](https://github.com/wmo-im/cct/wiki/Home)
 * [Meetings](https://github.com/wmo-im/cct/wiki/Meetings)
+  * [8.7.2020](https://github.com/wmo-im/CCT/wiki/Teleconference-8.7.2020)
   * [22.6.2020](https://github.com/wmo-im/CCT/wiki/Teleconference-22.6.2020)
   * [7.5.2020](https://github.com/wmo-im/CCT/wiki/Teleconference-7.5.2020)
   * [30.4.2020](https://github.com/wmo-im/CCT/wiki/Teleconference-30.4.2020)
