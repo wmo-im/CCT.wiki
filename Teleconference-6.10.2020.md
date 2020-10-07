@@ -27,7 +27,7 @@
 
 ## GRIB2/BUFR4 tables on code registry (codes.wmo.int)
 * Chair provided the situation of outdated GRIB2/BUFR4 tables on code registry without official status of WMO, including the fact that IWXXM is making reference to a number of tables, some of them are BUFR Tables defined for BUFR versions of METAR/SPECI and TAF and a potential solution would be to move these entries/tables to No.306 Vol. I.3 and codes.wmo.int/49-2 to be maintained by TT-AvData to resolve dependencies.
-* The Secretariat updated the team about the agreement between the WMO Secretariat and UK Met Office over the code registry and indicated that there were no option to delete anything on the registry but the Team could decide to freeze GRIB2/BUFR4 tables saying that they are no longer part of WMO's official resource if it is appropriate; to note, there is no table version control in the code registry.
+* The Secretariat updated the team about the agreement between the WMO Secretariat and UK Met Office over the code registry and indicated that there was no option to delete anything on the registry but the Team could decide to freeze GRIB2/BUFR4 tables saying that they are no longer part of WMO's official resource if it is appropriate; to note, there is no table version control in the code registry.
 * The first step is to find other use cases of GRIB2/BUFR4 tables on codes.wmo.int.
 * Marian and Tom are requested to give some more information about potential use by WCS.
 * Team members are invited to inform if they identify any other use cases.
