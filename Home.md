@@ -17,7 +17,6 @@ This is the working area for the development and maintenance of WMO Table Driven
 | 10 |  Sébastien VILLAUME |  ECMWF |
 | 11 | Marijana CREPULJA  | ECMWF  |
 | 12 | Simon Stuart ELLIOTT   |  EUMETSAT |
-| 13 | Denis STUBER | Météo France, ET-DRC  |
-| 14 | Christina  LIEF | ?, ET-DRC |
-| 15 | Anna MILAN  | WMO Secretariat  |
-| 16 | Xiaoxia CHEN  | WMO Secretariat  |
+| 13 | Marian MAJAN   | HMEI |
+| 14 | Anna MILAN  | WMO Secretariat  |
+| 15 | Xiaoxia CHEN  | WMO Secretariat  |
