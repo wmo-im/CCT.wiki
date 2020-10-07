@@ -59,23 +59,23 @@
 1. Provide the proposals for FT2021-1 by **27 October** (everyone)
 
 # List of participants
-|No.   |  Name |  Agency |
+|No.   |  Name |  Member/Organization |
 |---|---|---|
-| 1 | Jitsuko HASEGAWA  |  JMA |
+| 1 | Jitsuko HASEGAWA  |  Japan |
 | 2 | Enrico FUCILE  | WMO Secretariat  |
-| 3 |   Abderrazak LEMKHENTER| Météo Maroc  |
-| 4 |  Fang ZHAO | CMA  |
-| 5 |   Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |
-| 6 |  Tom KRALIDIS |  Environment and Climate Change Canada |
-| 7 | Jeffrey ATOR  | NOAA  |
-| 8 | Sibylle KREBBER  |  DWD |
-| 9 | Richard WEEDON  | Met office  |
+| 3 |   Abderrazak LEMKHENTER| Morocco  |
+| 4 |  Fang ZHAO | China  |
+| 5 |   Sergio Henrique Soares FERREIRA | Brazil  |
+| 6 |  Tom KRALIDIS | Canada |
+| 7 | Jeffrey ATOR  | USA  |
+| 8 | Sibylle KREBBER  |  Germany |
+| 9 | Richard WEEDON  | UK  |
 | 10 |  Sébastien VILLAUME |  ECMWF |
 | 11 | Marijana CREPULJA  | ECMWF  |
 | 12 | Simon Stuart ELLIOTT   |  EUMETSAT |
 | 13 | Marian MAJAN   | HMEI |
-| 14 | Denis STUBER | Météo France, ET-DRC  |
-| 15 | Christina  LIEF | ?, ET-DRC |
+| 14 | Denis STUBER | France, ET-DRC  |
+| 15 | Christina  LIEF | USA, ET-DRC |
 | 16 | Anna MILAN  | WMO Secretariat  |
 | 17 | Xiaoxia CHEN  | WMO Secretariat  |
 | 18 | Peer HECHLER  | WMO Secretariat  |
