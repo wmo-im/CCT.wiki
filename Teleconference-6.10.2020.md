@@ -58,6 +58,6 @@
 | 12 | Simon Stuart ELLIOTT   |  EUMETSAT |
 | 13 | Denis STUBER | Météo France, ET-DRC  |
 | 14 | Christina  LIEF | ?, ET-DRC |
-| 15 | Anna Milan  | WMO Secretariat  |
+| 15 | Anna MILAN  | WMO Secretariat  |
 | 16 | Xiaoxia CHEN  | WMO Secretariat  |
-| 17 | Peer Hechler  | WMO Secretariat  |
+| 17 | Peer HECHLER  | WMO Secretariat  |
