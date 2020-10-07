@@ -1,8 +1,8 @@
 # Agenda
-1.  New BUFR sequence for daily CLIMAT (targeting FT2021-1) if there is any information from ET-DRC
+1.  New BUFR sequence for daily CLIMAT
 2.  Way forward of GRIB/BUFR tables on [codes.wmo.int](http://codes.wmo.int)
-3.  Update of E-PROFILE sequences ([issue #21](https://github.com/wmo-im/BUFR4/issues/21), go to FT2021-1)
-4.  Regulation for reporting WIGOS Station Identifier (WSI), with the target of submitting to INFCOM-2, planned in February 2021
+3.  Update of E-PROFILE sequences
+4.  Regulation for reporting WIGOS Station Identifier (WSI)
 5.  Proposed schedule for FT2021-1
 
 # Summary of discussion
