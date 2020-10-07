@@ -14,6 +14,8 @@
 1. Study codes.wmo.int logs to provide information on the users of the codes registry [CCT issue 23](https://github.com/wmo-im/CCT/issues/23) (Richard Weedon, Mark Hedley)
 1. Provide a draft for the use of WSI in the Manual on Codes starting from the circular letter sent in 2017 [BUFR4 issue 50](https://github.com/wmo-im/BUFR4/issues/50) Enrico Fucile, Simon Elliott, Jistuko Hasegawa + all others to comment)
 1. Provide the proposals for FT2021-1 by **27 October** (everyone)
+1. Make a branch for [BUFR4 issue 21](https://github.com/wmo-im/BUFR4/issues/21)
+1. Test machine-readable formats for FT2020-2. Enrico and Anna to contact some members of the team before publication. [validate machine-readable formats](https://github.com/wmo-im/CCT/issues/20) 
 
 # Summary of discussion
 
