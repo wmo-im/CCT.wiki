@@ -56,8 +56,9 @@
 | 10 |  Sébastien VILLAUME |  ECMWF |
 | 11 | Marijana CREPULJA  | ECMWF  |
 | 12 | Simon Stuart ELLIOTT   |  EUMETSAT |
-| 13 | Denis STUBER | Météo France, ET-DRC  |
-| 14 | Christina  LIEF | ?, ET-DRC |
-| 15 | Anna MILAN  | WMO Secretariat  |
-| 16 | Xiaoxia CHEN  | WMO Secretariat  |
-| 17 | Peer HECHLER  | WMO Secretariat  |
+| 13 | Marian MAJAN   | HMEI |
+| 14 | Denis STUBER | Météo France, ET-DRC  |
+| 15 | Christina  LIEF | ?, ET-DRC |
+| 16 | Anna MILAN  | WMO Secretariat  |
+| 17 | Xiaoxia CHEN  | WMO Secretariat  |
+| 18 | Peer HECHLER  | WMO Secretariat  |
