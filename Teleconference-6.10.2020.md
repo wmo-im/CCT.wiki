@@ -9,10 +9,10 @@
 5.  Proposed schedule for FT2021-1
 
 # Actions
-1. ET-DRC experts will provide the first draft of the new BUFR sequence (start from the existing sequence 3 07 074 and add new elements as required through the review of the trial phase). (Denis Stuber by 27-10-2020)
-1. Provide some more information about the potential use of codes.wmo.int by OGC and in particular WCS. (Tom Kralidis, Marian Majan)
-1. Study codes.wmo.int logs to provide information on the users of the codes registry (Richard Weedon, Mark Hedley)
-1. Provide a draft for the use of WSI in the Manual on Codes starting from the circular letter sent in 2017 (Enrico Fucile, Simon Elliott, Jistuko Hasegawa + all others to comment)
+1. ET-DRC experts will provide the first draft of the new BUFR sequence (start from the existing sequence 3 07 074 and add new elements as required through the review of the trial phase). [BUFR4 issue 51](https://github.com/wmo-im/BUFR4/issues/51) (Denis Stuber by 27-10-2020)
+1. Provide some more information about the potential use of codes.wmo.int by OGC and in particular WCS. [CCT issue 23](https://github.com/wmo-im/CCT/issues/23) (Tom Kralidis, Marian Majan)
+1. Study codes.wmo.int logs to provide information on the users of the codes registry [CCT issue 23](https://github.com/wmo-im/CCT/issues/23) (Richard Weedon, Mark Hedley)
+1. Provide a draft for the use of WSI in the Manual on Codes starting from the circular letter sent in 2017 [BUFR4 issue 50](https://github.com/wmo-im/BUFR4/issues/50) Enrico Fucile, Simon Elliott, Jistuko Hasegawa + all others to comment)
 1. Provide the proposals for FT2021-1 by **27 October** (everyone)
 
 # Summary of discussion
