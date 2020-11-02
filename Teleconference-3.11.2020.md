@@ -51,6 +51,7 @@ The team will review the following issues.
 ## Issues related to publication of Manuals
 1. [Validate machine-readable legacy format](https://github.com/wmo-im/BUFR4/issues/23)
 1. [add description column in the tables](https://github.com/wmo-im/GRIB2/issues/31)
+1. [use of GRIB and BUFR registers in codes.wmo.int](https://github.com/wmo-im/CCT/issues/23)
 
 # List of participants
 |No.   |  Name |  Agency |
