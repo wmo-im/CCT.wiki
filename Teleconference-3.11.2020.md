@@ -3,6 +3,7 @@
 ## Teleconference 3.11.2020
 
 # Agenda
+1. Opening and schedule
 1. Review of GRIB proposals.
 1. Review of BUFR proposals.
 1. Review of Common Code Tables proposals.
