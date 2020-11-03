@@ -27,7 +27,6 @@ The team will review the following issues.
 
 ### In validation
 1. [Representing gnomonic grids](https://github.com/wmo-im/GRIB2/issues/10)
-1. [New Table 4.2 entries proposed by Canada](https://github.com/wmo-im/GRIB2/issues/17)
 
 ## [BUFR4](https://github.com/wmo-im/BUFR4/projects/1)
 ### Submitted
