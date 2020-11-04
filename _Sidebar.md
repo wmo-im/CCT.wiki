@@ -1,6 +1,6 @@
 * [Home](https://github.com/wmo-im/cct/wiki/Home)
 * [Meetings of ET-Data/TT-TDCF](https://github.com/wmo-im/cct/wiki/Meetings)
-  * [3.11.2020](https://github.com/wmo-im/CCT/wiki/Teleconference-3.11.2020)
+  * [3 & 4.11.2020](https://github.com/wmo-im/CCT/wiki/Teleconference-3-and-4.11.2020)
   * [6.10.2020](https://github.com/wmo-im/CCT/wiki/Teleconference-6.10.2020)
 * [Meetings of IPET-CM](https://github.com/wmo-im/cct/wiki/Meetings)
   * [8.7.2020](https://github.com/wmo-im/CCT/wiki/Teleconference-8.7.2020)
