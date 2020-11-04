@@ -4,14 +4,15 @@
 
 # Meeting minutes
 ## Opening and Schedule
-* The team will meet 10:30-12:00 UTC (shortened if possible), Nov. 4.
+* The team met 12-14 UTC, Nov. 3 and 10:30-11:45 UTC, Nov. 4.
 * The team will meet 12-14 UTC, Dec. 9 and 10 to finalize proposals for FT2021-1 and discuss outstanding issues.
 
 ## Change in procedure to manage tables on Github through amendment process
 * When proposals are put in validation status, the Secretariat makes a new branch for each proposal (issue).
 * Team members who make proposals are responsible for changing the branch to reflect the proposals and for making necessary updates through the validation process.
 * The team does not use "pull request."
-* (To be confirmed) The Secretariat will merge all the branches of proposals that are ready for FT2021-1 by November 26 into one branch, so that team members can use it for validation of multiple proposals.
+* The team decided to test a "validation branch" in FT2021-1 and see if it works. The Secretariat will merge all the branches of proposals that are ready for validation and adoption by FT2021-1 by November 26 into one branch (a "validation branch"), so that team members can use it for validation of multiple proposals.
+* The team will review the process using a "validation branch" and modify/discontinue as necessary; the team needs to pay attention to the cases where validation takes long time and does not go to the next Fast Track. 
 
 ## Review of GRIB proposals
 
@@ -23,8 +24,8 @@
 |     4.     |     Issue 57    |     Add new parameters for ocean modelling in Code table 4.2 Discipline 10a                                                                       |     https://github.com/wmo-im/GRIB2/issues/57    |     Sébastien    |     in validation, branch will be created, entry numbers should be shifted down by 2 in Code table 4.2 Discipline 10, category 4                                                              |
 |     5.     |     Issue 58    |     Add new temperatures in Code table 4.2                                                         |     https://github.com/wmo-im/GRIB2/issues/58    |     Sébastien                 |     in validation, branch will be created  |
 |     6.     |     Issue 59    |     Add new entries in Code Table 4.2, product discipline 0, category 1 (moisture)                                                       |     https://github.com/wmo-im/GRIB2/issues/59    |     Sibylle              |     in validation, discuss with ECMWF about the definition of "cloud ice precipitation," branch will be created   |                                                                           
-|     7.     |     Issue 11    |     A product definition template for statistics over an ensemble                                                       |     https://github.com/wmo-im/GRIB2/issues/11    |     Tom              |     status will be confirmed by Tom   |  
-|     8.     |     Issue 32    |     Ocean Wave Table 4.2 additions                                                       |     https://github.com/wmo-im/GRIB2/issues/32    |     Tom              |     status will be confirmed by Tom   |  
+|     7.     |     Issue 11    |     A product definition template for statistics over an ensemble                                                       |     https://github.com/wmo-im/GRIB2/issues/11    |     Tom              |     kept in validation status, not going to FT2021-1   |  
+|     8.     |     Issue 32    |     Ocean Wave Table 4.2 additions                                                       |     https://github.com/wmo-im/GRIB2/issues/32    |     Tom              |     in validation, branch will be created   |  
 |     9.     |     Issue 10    |     Representing gnomonic grids                                                       |     https://github.com/wmo-im/GRIB2/issues/10    |     Jeff              |     kept in validation status, not going to FT2021-1   |  
 |     10.     |     Issue 6    |     Composite local time in GRIB message                                                       |     https://github.com/wmo-im/GRIB2/issues/6    |         Sébastien          |    proposal will be submitted, will try to make it to FT2021-1   | 
 
@@ -32,12 +33,20 @@
 
 |     No.    |     BUFR4       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |     Issue 51    |     BUFR sequence for DAYCLI  |     https://github.com/wmo-im/BUFR4/issues/51    |     ET-DRC                 |  ---   |
+|     1.     |     Issue 51    |     BUFR sequence for DAYCLI  |     https://github.com/wmo-im/BUFR4/issues/51    |     Denis (ET-DRC)                 |  target FT2021-2, discussion summarized below   |
 |     2.     |     Issue 21    |     Revision of E-Profile Sequences  |     https://github.com/wmo-im/BUFR4/issues/21    |     Richard                 |  in validation, branch created and updated, Marijana will confirm the validation result  |
 |     3.     |     Issue 16    |     New Table D sequence for reporting observations from ocean gliders  |     https://github.com/wmo-im/BUFR4/issues/16    |     David        |  in validation, samples provided, Marijana and Marian will support validation  |
 |     4.     |     Issue 17    |     Table D sequence for reporting trajectory profile data from marine animal tags  |     https://github.com/wmo-im/BUFR4/issues/17    |     David        |  validation completed, will be in FT2021-1, seek pre-operational status  |
 |     5.     |     Issue 18    |     New Sequence and descriptors for GNSS Slant Total Delay BUFR  |     https://github.com/wmo-im/BUFR4/issues/18    |     Sibylle        |  in validation, samples provided, Jeff, Marijana and Sergio will support validation  |
 |     6.     |     Issue 5    |     Additional bio-geochemical sequences for data from Argo profiling floats  |     https://github.com/wmo-im/BUFR4/issues/5    |     David        |  in validation, samples required |
+
+### BUFR sequence for DAYCLI ([Issue 51](https://github.com/wmo-im/BUFR4/issues/51))
+* Denis presented issues of existing DAYCLI sequence (3 07 074) identified by ET-DRC (posted to Github).
+* Among the issues, Assisting will be taken care of by the Secretariat and Monitoring by ET-OM/TT-WDQMS, and TT-TDCF focuses on BUFR format.
+* Sergio will assist Denis to resolve BUFR questions and make initial suggestions for a new BUFR sequence, which will be developed based on the existing DAYCLI sequence (3 07 074).
+* The Secretariat will assist Denis to identify relevant experts in climate community to consult on DAYCLI requirements, including those of NCEI, USA.
+* Denis and the team agreed that the realistic schedule would be the adoption by FT2021-2 (the sequence will be operational in November 2021) to secure the time for discussion within ET-DRC and for consultation with a broader climate community.
+* Denis shared the workflow chart to clarify responsibilities of relevant teams (ET-DRC, ET-OM, TT-WDQMS, TT-TDCF, etc.). 
 
 ### WIGOS Station Identifier ([Issue 50](https://github.com/wmo-im/BUFR4/issues/50))
 * A kick-off meeting was held on October 28 among SC-IMT/ET-OM/TT-WSI, SC-IMT/ET-Data/TT-TDCF and SC-ON/ET-WT.
@@ -45,6 +54,7 @@
 * Regarding the communication channel with satellite operators, CGMS Task Force can be used but it takes a while because its meeting is planned May-June 2021.
 * A concern was expressed around the use of WSI for satellites, because there are multiple existing satellite identifiers and WSI could introduce complication if WSI is used before NWP centers are ready.
 * The requirement of the use of WSI for satellites comes from users, not from satellite operators, to enable to integrate satellites into a broader WIGOS context.
+* The team will continue discussion on Github.
 
 ## Review of Common Code Tables proposals
 
@@ -118,20 +128,20 @@ The team will review the following issues.
 # List of participants
 |No.   |  Name |  Agency | Nov. 3 | Nov. 4 |
 |---|---|---|---|---|
-| 1 | Jitsuko HASEGAWA  |  JMA | x |  |
-| 2 | Enrico FUCILE  | WMO Secretariat  |  |  |
+| 1 | Jitsuko HASEGAWA  |  JMA | x | x |
+| 2 | Enrico FUCILE  | WMO Secretariat  |  | x |
 | 3 |   Abderrazak LEMKHENTER| Météo Maroc  | x |  |
-| 4 |  Fang ZHAO | CMA  | x |  |
-| 5 |   Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | x |  |
+| 4 |  Fang ZHAO | CMA  | x | x |
+| 5 |   Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | x | x |
 | 6 |  Tom KRALIDIS |  Environment and Climate Change Canada |  |  |
-| 7 | Jeffrey ATOR  | NOAA  | x |  |
-| 8 | Sibylle KREBBER  |  DWD | x |  |
-| 9 | Richard WEEDON  | Met office  | x |  |
-| 10 |  Sébastien VILLAUME |  ECMWF | x |  |
-| 11 | Marijana CREPULJA  | ECMWF  | x |  |
-| 12 | Simon Stuart ELLIOTT   |  EUMETSAT | x |  |
-| 13 | Marian MAJAN   | HMEI | x |  |
-| 14 | Denis STUBER | France, ET-DRC  |  |  |
-| 15 | Christina  LIEF | USA, ET-DRC |  |  |
-| 16 | Anna MILAN  | WMO Secretariat  | x |  |
-| 17 | Xiaoxia CHEN  | WMO Secretariat  |  |  |
+| 7 | Jeffrey ATOR  | NOAA  | x | x |
+| 8 | Sibylle KREBBER  |  DWD | x | x |
+| 9 | Richard WEEDON  | Met office  |  |  |
+| 10 |  Sébastien VILLAUME |  ECMWF | x | x |
+| 11 | Marijana CREPULJA  | ECMWF  | x | x |
+| 12 | Simon Stuart ELLIOTT   |  EUMETSAT | x | x |
+| 13 | Marian MAJAN   | HMEI | x | x |
+| 14 | B. L. CHOY | HKO  | x |  |
+| 15 | Denis STUBER | France, ET-DRC  |  | x |
+| 16 | Anna MILAN  | WMO Secretariat  | x | x |
+| 17 | Xiaoxia CHEN  | WMO Secretariat  |  | x |
