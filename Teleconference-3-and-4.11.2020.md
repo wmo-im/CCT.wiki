@@ -13,6 +13,7 @@
 * The team does not use "pull request."
 * The team decided to test a "validation branch" in FT2021-1 and see if it works. The Secretariat will merge all the branches of proposals that are ready for validation and adoption by FT2021-1 by November 26 into one branch (a "validation branch"), so that team members can use it for validation of multiple proposals.
 * The team will review the process using a "validation branch" and modify/discontinue as necessary; the team needs to pay attention to the cases where validation takes long time and does not go to the next Fast Track. 
+* See wiki page on [WIS-IM Workflow](https://github.com/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance)
 
 ## Review of GRIB proposals
 
