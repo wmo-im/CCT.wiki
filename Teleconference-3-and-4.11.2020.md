@@ -44,6 +44,7 @@
 * Denis presented issues of existing DAYCLI sequence (3 07 074) identified by ET-DRC (posted to Github).
 * Among the issues, Assisting will be taken care of by the Secretariat and Monitoring by ET-OM/TT-WDQMS, and TT-TDCF focuses on BUFR format.
 * Sergio will assist Denis to resolve BUFR questions and make initial suggestions for a new BUFR sequence, which will be developed based on the existing DAYCLI sequence (3 07 074).
+* The team advised Denis to include WIGOS Station Identifiers and to research existing entries for snow definitions.
 * The Secretariat will assist Denis to identify relevant experts in climate community to consult on DAYCLI requirements, including those of NCEI, USA.
 * Denis and the team agreed that the realistic schedule would be the adoption by FT2021-2 (the sequence will be operational in November 2021) to secure the time for discussion within ET-DRC and for consultation with a broader climate community.
 * Denis shared the workflow chart to clarify responsibilities of relevant teams (ET-DRC, ET-OM, TT-WDQMS, TT-TDCF, etc.). 
