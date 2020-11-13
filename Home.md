@@ -7,13 +7,13 @@ This is the working area for the development and maintenance of WMO Table Driven
 |---|---|---|
 | 1 | Jitsuko HASEGAWA  |  JMA |
 | 2 |  Abderrazak LEMKHENTER| Météo Maroc  |
-| 4 |  Fang ZHAO | CMA  |
-| 5 |   Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |
-| 6 |  Tom KRALIDIS |  Environment and Climate Change Canada |
-| 7 | Jeffrey ATOR  | NOAA  |
-| 8 | Sibylle KREBBER  |  DWD |
-| 9 | Richard WEEDON  | Met office  |
-| 10 |  Sébastien VILLAUME |  ECMWF |
-| 11 | Marijana CREPULJA  | ECMWF  |
-| 12 | Simon Stuart ELLIOTT   |  EUMETSAT |
-| 13 | Marian MAJAN   | HMEI |
+| 3 |  Fang ZHAO | CMA  |
+| 4 |   Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |
+| 5 |  Tom KRALIDIS |  Environment and Climate Change Canada |
+| 6 | Jeffrey ATOR  | NOAA  |
+| 7 | Sibylle KREBBER  |  DWD |
+| 8 | Richard WEEDON  | Met office  |
+| 9 |  Sébastien VILLAUME |  ECMWF |
+| 10 | Marijana CREPULJA  | ECMWF  |
+| 11 | Simon Stuart ELLIOTT   |  EUMETSAT |
+| 12 | Marian MAJAN   | HMEI |
