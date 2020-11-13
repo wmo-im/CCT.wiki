@@ -6,8 +6,7 @@ This is the working area for the development and maintenance of WMO Table Driven
 |No.   |  Name |  Agency |
 |---|---|---|
 | 1 | Jitsuko HASEGAWA  |  JMA |
-| 2 | Enrico FUCILE  | WMO Secretariat  |
-| 3 |   Abderrazak LEMKHENTER| Météo Maroc  |
+| 2 |  Abderrazak LEMKHENTER| Météo Maroc  |
 | 4 |  Fang ZHAO | CMA  |
 | 5 |   Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |
 | 6 |  Tom KRALIDIS |  Environment and Climate Change Canada |
@@ -18,5 +17,3 @@ This is the working area for the development and maintenance of WMO Table Driven
 | 11 | Marijana CREPULJA  | ECMWF  |
 | 12 | Simon Stuart ELLIOTT   |  EUMETSAT |
 | 13 | Marian MAJAN   | HMEI |
-| 14 | Anna MILAN  | WMO Secretariat  |
-| 15 | Xiaoxia CHEN  | WMO Secretariat  |
