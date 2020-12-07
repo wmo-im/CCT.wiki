@@ -83,7 +83,7 @@ The team will review the following issues.
 | 12 | Simon Stuart ELLIOTT   |  EUMETSAT |  |  |
 | 13 | Marian MAJAN   | HMEI |  |  |
 | 14 | David Berry | NOC  |  |  |
-| 15 | B. L. CHOY | HKO  |  |  |
-| 16 | Denis STUBER | France, ET-DRC  |  |  |
+| 15 | B. L. CHOY, TBD | HKO  |  |  |
+| 16 | Denis STUBER, TBD | France, ET-DRC  |  |  |
 | 17 | Anna MILAN  | WMO Secretariat  |  |  |
 | 18 | Xiaoxia CHEN  | WMO Secretariat  |  |  |
