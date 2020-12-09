@@ -42,7 +42,8 @@ The team will review the following issues.
 
 ### WIGOS Station Identifier ([Issue 50](https://github.com/wmo-im/BUFR4/issues/50))
 * Update from Chair and the Secretariat
-* Decision on what the team will submit to INFCOM in February
+* Proposal to add a new not to the WSI sequence (3 01 150), see [Issue 50](https://github.com/wmo-im/BUFR4/issues/50): FT2021-1 or submit to INFCOM in February
+* Other actions that TT-TDCF should take at this stage
 
 ## [Common Code Tables](https://github.com/wmo-im/CCT/projects/1)
 
@@ -81,10 +82,11 @@ The team will review the following issues.
 | 10 | Sébastien VILLAUME |  ECMWF |  |  |
 | 11 | Marijana CREPULJA  | ECMWF  |  |  |
 | 12 | Simon Stuart ELLIOTT   |  EUMETSAT |  |  |
-| 13 | Marian MAJAN   | HMEI |  |  |
-| 14 | David Berry | NOC  |  |  |
-| 15 | B. L. CHOY | HKO  |  | X |
-| 16 | Denis STUBER | France, ET-DRC  |  | X |
-| 17 | Christina Lief | USA, ET-DRC  |  | X |
-| 18 | Anna MILAN  | WMO Secretariat  |  |  |
-| 19 | Xiaoxia CHEN  | WMO Secretariat  |  |  |
+| 13 | Daniel LEE   |  EUMETSAT |  | X |
+| 14 | Marian MAJAN   | HMEI |  |  |
+| 15 | David Berry | NOC  |  |  |
+| 16 | B. L. CHOY | HKO  |  | X |
+| 17 | Denis STUBER | France, ET-DRC  |  | X |
+| 18 | Christina Lief | USA, ET-DRC  |  | X |
+| 19 | Anna MILAN  | WMO Secretariat  |  |  |
+| 20 | Xiaoxia CHEN  | WMO Secretariat  |  |  |
