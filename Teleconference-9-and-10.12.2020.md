@@ -66,6 +66,8 @@ The team will review the following issues.
 * Remove experimental - rely on GitHub instead
 ### [Use of GRIB and BUFR tables in codes.wmo.int](https://github.com/wmo-im/CCT/issues/23)
 * Updates since last meeting
+* Use case of TT-AvData
+* Use case by hydrological community
 
 # List of participants
 |No.   |  Name |  Agency | Dec. 9 | Dec. 10 |
@@ -90,3 +92,4 @@ The team will review the following issues.
 | 18 | Christina Lief | USA, ET-DRC  |  | X |
 | 19 | Anna MILAN  | WMO Secretariat  |  |  |
 | 20 | Xiaoxia CHEN  | WMO Secretariat  |  |  |
+| 21 | Igor CHERNOV  | WMO Secretariat  |  | X |
