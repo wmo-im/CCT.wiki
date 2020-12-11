@@ -47,7 +47,7 @@ The team reviewed the following issues.
 
 ## Issues related to publication of Manuals
 ### Review of the change in procedure to manage tables on Github through amendment process
-* The team reviewed the process using a "validation branch" and so far 
+* The team reviewed the process using a "validation branch." There were no specific comment and the process will be reviewed once again after the completion of FT2021-1.
 ### [Revise Publication to "Latest Version" Page on Community](https://github.com/wmo-im/CCT/issues/29)
 * note to be completed.
 ### [Use of GRIB and BUFR tables in codes.wmo.int](https://github.com/wmo-im/CCT/issues/23)
