@@ -16,7 +16,7 @@ The team reviewed the following issues.
 |     5.     |     Issue 58    |     Add new temperatures in Code table 4.2                                                         |     https://github.com/wmo-im/GRIB2/issues/58    |     Sébastien                 |     validated  |
 |     6.     |     Issue 59    |     Add new entries in Code Table 4.2, product discipline 0, category 1 (moisture)                                                       |     https://github.com/wmo-im/GRIB2/issues/59    |     Sibylle              |     validated   |                                                                           
 |     7.     |     Issue 32    |     Ocean Wave Table 4.2 additions                                                       |     https://github.com/wmo-im/GRIB2/issues/32    |     Tom              |     validated   |  
-|     8.     |     Issue 6    |     Composite local time in GRIB message                                                       |     https://github.com/wmo-im/GRIB2/issues/6    |         Sébastien          |    in validation, sample to be provided, the same issue with Issue 54   | 
+|     8.     |     Issue 6    |     Composite local time in GRIB message                                                       |     https://github.com/wmo-im/GRIB2/issues/6    |         Sébastien          |    in validation, sample to be provided, the same issue with Issue 53   | 
 
 ## [BUFR4](https://github.com/wmo-im/BUFR4/projects/1)
 
