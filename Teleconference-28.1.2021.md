@@ -1,0 +1,95 @@
+# Task Team on Table Driven Code Forms (TT-TDCF)
+
+## Teleconference 28.1.2021
+
+# Agenda
+1. Opening and approval of agenda
+1. Status report on the development of updated DAYCLI sequence 
+1. Conclusion of remaining issues for FT2021-1 and summary
+1. Editorial changes submitted to FT2021-1
+1. Discussion on Github status management
+1. Tentative schedule for FT2021-2
+1. AOB
+
+## Status report on the development of updated DAYCLI sequence ([Issue 51](https://github.com/wmo-im/BUFR4/issues/51))
+* The team will review the draft new sequence of DAYCLI.
+
+## Conclusion of remaining issues for FT2021-1 and summary
+The team will review and conclude the following issues of GRIB2.
+
+|     No.    |     GRIB2       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     1.     |     Issue 53    |     New Product Definition Templates to generalize the percentiles (100-quantiles) forecast Templates to any q-quantiles  |     https://github.com/wmo-im/GRIB2/issues/53    |     Sébastien                 |  in validation, sample to be provided   |
+|     2.     |     Issue 6    |     Composite local time in GRIB message                                                       |     https://github.com/wmo-im/GRIB2/issues/6    |         Sébastien          |    in validation, sample to be provided   | 
+
+For summary, following issues were concluded as validated at the previous meeting in December and they will be submitted for the approval process, if there are no further discussion.
+### [GRIB2](https://github.com/wmo-im/GRIB2/projects/1)
+
+|     No.    |     GRIB2       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     1.     |     Issue 54    |     Add potential evapotranspiration rate in Code Table 4.2, product discipline 2, category 0                                           |     https://github.com/wmo-im/GRIB2/issues/54    |     Sébastien                 |     validated                                                                 |
+|     2.     |     Issue 56    |     Add "first guess" and "difference between First guess and Analysis"                                            |     https://github.com/wmo-im/GRIB2/issues/56    |     Sébastien                 |     validated                                                             |
+|     3.     |     Issue 57    |     Add new parameters for ocean modelling in Code table 4.2 Discipline 10a                                                                       |     https://github.com/wmo-im/GRIB2/issues/57    |     Sébastien    |     validated                                                           |
+|     4.     |     Issue 58    |     Add new temperatures in Code table 4.2                                                         |     https://github.com/wmo-im/GRIB2/issues/58    |     Sébastien                 |     validated  |
+|     5.     |     Issue 59    |     Add new entries in Code Table 4.2, product discipline 0, category 1 (moisture)                                                       |     https://github.com/wmo-im/GRIB2/issues/59    |     Sibylle              |     validated   |                                                                           
+|     6.     |     Issue 32    |     Ocean Wave Table 4.2 additions                                                       |     https://github.com/wmo-im/GRIB2/issues/32    |     Tom              |     validated   |  
+
+### [BUFR4](https://github.com/wmo-im/BUFR4/projects/1)
+
+|     No.    |     BUFR4       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     1.     |     Issue 21    |     Revision of E-Profile Sequences  |     https://github.com/wmo-im/BUFR4/issues/21    |     Richard                 |  validated, Jitsuko will update E-Profile team  |
+|     2.     |     Issue 17    |     Table D sequence for reporting trajectory profile data from marine animal tags  |     https://github.com/wmo-im/BUFR4/issues/17    |     David        |  validated, pre-operational status under discussion  |
+|     3.     |     Issue 18    |     New Sequence and descriptors for GNSS Slant Total Delay BUFR  |     https://github.com/wmo-im/BUFR4/issues/18    |     Sibylle        |  validated  |
+
+### [Common Code Tables](https://github.com/wmo-im/CCT/projects/1)
+
+|     No.    |     CCT       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     1.     |     Issue 22    |     Maupuia is misspelled in Table C-12  |     https://github.com/wmo-im/CCT/issues/22    |     Anna                 |  validated   |
+|     2.     |     Issue 24    |     Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements  |     https://github.com/wmo-im/CCT/issues/24    |    David                 |  validated   |
+|     3.     |     Issue 26    |     Add new entry to Common Code Table C-5 to identify HY-2C satellite of China  |     https://github.com/wmo-im/CCT/issues/26    |    Fang                 |  validated   |
+
+## Editorial changes submitted to FT2021-1
+* The Secretariat will present editorial changes that were identified by the copyeditor during the publication process and will be submitted to FT2021-1 for approval as editorial changes. 
+* This procedure will keep consistency between contents of the official Manual (PDF version) and tables on Github.
+
+## Discussion on Github status management
+### Proposal for Managing Status for BUFR, GRIB and CCT
+* The Secretariat will present the proposal for managing status relying on Github workflow and for managing Github branch.
+* The team will discuss the proposal.
+* The team will discuss the future of "non-operational", "experimental", and "pre-operational" status. (Points will be added.)
+
+## Tentative schedule for FT2021-2
+* One 1-1.5 hour meeting to confirm schedule: April 20
+* Deadline for submission of proposals: April 30
+* Two 2-hour meetings to review new proposals: May 11-12
+* Two 2-hour meetings to conclude the proposals: June 8-9/15-16
+* Deadline for validation (if not completed by the meeting above): July 9
+* One additional meeting to finalize remaining issues if necessary: July 13
+
+## AOB
+
+# List of participants
+|No.   |  Name |  Agency | Jan. 28 |
+|---|---|---|---|
+| 1 | Jitsuko HASEGAWA  |  JMA |  | 
+| 2 | Enrico FUCILE  | WMO Secretariat  |  | 
+| 3 | Abderrazak LEMKHENTER| Météo Maroc  |  | 
+| 4 | Fang ZHAO | CMA  |  |  |
+| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  |
+| 6 | Tom KRALIDIS |  Environment and Climate Change Canada |  |
+| 7 | Jeffrey ATOR  | NOAA  |  |
+| 8 | Sibylle KREBBER  |  DWD |  |
+| 9 | Richard WEEDON  | Met office  |  |
+| 10 | Sébastien VILLAUME |  ECMWF |  |
+| 11 | Marijana CREPULJA  | ECMWF  |  |
+| 12 | Simon Stuart ELLIOTT   |  EUMETSAT |  |
+| 13 | Daniel LEE   |  EUMETSAT |  |
+| 14 | Marian MAJAN   | HMEI |  |
+| 15 | David Berry | NOC  |  |
+| 16 | B. L. CHOY | HKO  |  |
+| 17 | Denis STUBER | France, ET-DRC  |  |
+| 18 | Christina Lief | USA, ET-DRC  |  |
+| 19 | Anna MILAN  | WMO Secretariat  |  |
+| 20 | Xiaoxia CHEN  | WMO Secretariat  |  |
