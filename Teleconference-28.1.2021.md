@@ -43,6 +43,7 @@ For summary, following issues were concluded as validated at the previous meetin
 |     3.     |     Issue 18    |     New Sequence and descriptors for GNSS Slant Total Delay BUFR  |     https://github.com/wmo-im/BUFR4/issues/18    |     Sibylle        |  validated  |
 
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/1)
+Consolidated branch: https://github.com/wmo-im/CCT/tree/FT21-1-validation
 
 |     No.    |     CCT       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
