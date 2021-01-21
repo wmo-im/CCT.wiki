@@ -53,6 +53,7 @@ Consolidated branch: https://github.com/wmo-im/CCT/tree/FT21-1-validation
 
 ## Editorial changes submitted to FT2021-1
 * The Secretariat will present editorial changes that were identified by the copyeditor during the publication process and will be submitted to FT2021-1 for approval as editorial changes. 
+  * https://github.com/wmo-im/CCT/issues/40
 * This procedure will keep consistency between contents of the official Manual (PDF version) and tables on Github.
 
 ## Discussion on Github status management
