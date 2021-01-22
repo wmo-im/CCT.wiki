@@ -24,6 +24,7 @@ The team will review and conclude the following issues of GRIB2.
 
 For summary, following issues were concluded as validated at the previous meeting in December and they will be submitted for the approval process, if there are no further discussion.
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
+* Consolidated branch: https://github.com/wmo-im/GRIB2/tree/FT-21-1-validation
 
 |     No.    |     GRIB2       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
