@@ -23,7 +23,7 @@ The team will review and conclude the following issues of GRIB2.
 |     2.     |     Issue 6    |     Composite local time in GRIB message                                                       |     https://github.com/wmo-im/GRIB2/issues/6    |         Sébastien          |    in validation, sample to be provided   | 
 
 For summary, following issues were concluded as validated at the previous meeting in December and they will be submitted for the approval process, if there are no further discussion.
-### [GRIB2](https://github.com/wmo-im/GRIB2/projects/1)
+### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 
 |     No.    |     GRIB2       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
