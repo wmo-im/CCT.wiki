@@ -34,7 +34,7 @@ For summary, following issues were concluded as validated at the previous meetin
 |     5.     |     Issue 59    |     Add new entries in Code Table 4.2, product discipline 0, category 1 (moisture)                                                       |     https://github.com/wmo-im/GRIB2/issues/59    |     Sibylle              |     validated   |                                                                           
 |     6.     |     Issue 32    |     Ocean Wave Table 4.2 additions                                                       |     https://github.com/wmo-im/GRIB2/issues/32    |     Tom              |     validated   |  
 
-### [BUFR4](https://github.com/wmo-im/BUFR4/projects/1)
+### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 
 |     No.    |     BUFR4       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
