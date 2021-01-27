@@ -61,9 +61,11 @@ Consolidated branch: https://github.com/wmo-im/CCT/tree/FT21-1-validation
 
 ## Discussion on Github status management
 ### Proposal for Managing Status for BUFR, GRIB and CCT
-* The Secretariat will present the proposal for managing status relying on Github workflow and for managing Github branch.
-* The team will discuss the proposal.
-* The team will discuss the future of "non-operational", "experimental", and "pre-operational" status. (Points will be added.)
+* The Secretariat will present [the proposal](https://wmoomm-my.sharepoint.com/:w:/g/personal/amilan_wmo_int/ESSNINra1G9GqpAX3jmASD4BaX1zZKIeT_Z8MoNl8QNVxw?e=4KZriF) for managing status relying on Github workflow and for managing Github branch.
+* The team will discuss
+  * the Secretariat proposal.
+  * the possibility of removal of the "status" column of the tables, especially if we can discontinue to keep the "experimental" flag for 16 GRIB2 templates that were added without validation.
+  * the use of "pre-operational" status and how to handle this status on Github.
 
 ## Tentative schedule for FT2021-2
 * One 1-1.5 hour meeting to confirm schedule: April 20
