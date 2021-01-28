@@ -82,23 +82,23 @@ Consolidated branch: https://github.com/wmo-im/CCT/tree/FT21-1-validation
 # List of participants
 |No.   |  Name |  Agency | Jan. 28 |
 |---|---|---|---|
-| 1 | Jitsuko HASEGAWA  |  JMA |  | 
-| 2 | Enrico FUCILE  | WMO Secretariat  |  | 
-| 3 | Abderrazak LEMKHENTER| Météo Maroc  |  | 
-| 4 | Fang ZHAO | CMA  |  |  |
-| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  |
-| 6 | Tom KRALIDIS |  Environment and Climate Change Canada |  |
-| 7 | Jeffrey ATOR  | NOAA  |  |
-| 8 | Sibylle KREBBER  |  DWD |  |
-| 9 | Richard WEEDON  | Met office  |  |
-| 10 | Sébastien VILLAUME |  ECMWF |  |
-| 11 | Marijana CREPULJA  | ECMWF  |  |
-| 12 | Simon Stuart ELLIOTT   |  EUMETSAT |  |
-| 13 | Daniel LEE   |  EUMETSAT |  |
-| 14 | Marian MAJAN   | HMEI |  |
-| 15 | David Berry | NOC  |  |
-| 16 | B. L. CHOY | HKO  |  |
-| 17 | Denis STUBER | France, ET-DRC  |  |
-| 18 | Christina Lief | USA, ET-DRC  |  |
-| 19 | Anna MILAN  | WMO Secretariat  |  |
-| 20 | Xiaoxia CHEN  | WMO Secretariat  |  |
+| 1 | Jitsuko HASEGAWA  |  JMA | Y | 
+| 2 | Enrico FUCILE  | WMO Secretariat  | Y | 
+| 3 | Abderrazak LEMKHENTER| Météo Maroc  | N | 
+| 4 | Fang ZHAO | CMA  |  | Y |
+| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | Y |
+| 6 | Tom KRALIDIS |  Environment and Climate Change Canada | Y |
+| 7 | Jeffrey ATOR  | NOAA  | Y |
+| 8 | Sibylle KREBBER  |  DWD | Y |
+| 9 | Richard WEEDON  | Met office  | N |
+| 10 | Sébastien VILLAUME |  ECMWF | Y |
+| 11 | Marijana CREPULJA  | ECMWF  | Y |
+| 12 | Simon Stuart ELLIOTT   |  EUMETSAT | N |
+| 13 | Daniel LEE   |  EUMETSAT | N |
+| 14 | Marian MAJAN   | HMEI | Y |
+| 15 | David Berry | NOC  | Y |
+| 16 | B. L. CHOY | HKO  | N |
+| 17 | Denis STUBER | France, ET-DRC  | Y |
+| 18 | Christina Lief | USA, ET-DRC  | N |
+| 19 | Anna MILAN  | WMO Secretariat  | Y |
+| 20 | Xiaoxia CHEN  | WMO Secretariat  | N |
