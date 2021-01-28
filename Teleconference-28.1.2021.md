@@ -12,7 +12,7 @@
 1. AOB
 
 ## Status report on the development of updated DAYCLI sequence ([Issue 51](https://github.com/wmo-im/BUFR4/issues/51))
-* The team will review the draft new sequence of DAYCLI.
+Denis presented on the different definitions of climatological day in Luxembourg, France and Brazil to demonstrate that there is no homogeneity across the world. Sergio presented the first idea on how to encode a DAYCLI sequence. 
 
 ## Conclusion of remaining issues for FT2021-1 and summary
 The team will review and conclude the following issues of GRIB2.
@@ -85,7 +85,7 @@ Consolidated branch: https://github.com/wmo-im/CCT/tree/FT21-1-validation
 | 1 | Jitsuko HASEGAWA  |  JMA | Y | 
 | 2 | Enrico FUCILE  | WMO Secretariat  | Y | 
 | 3 | Abderrazak LEMKHENTER| Météo Maroc  | N | 
-| 4 | Fang ZHAO | CMA  |  | Y |
+| 4 | Fang ZHAO | CMA  | Y |
 | 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | Y |
 | 6 | Tom KRALIDIS |  Environment and Climate Change Canada | Y |
 | 7 | Jeffrey ATOR  | NOAA  | Y |
