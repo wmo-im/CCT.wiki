@@ -12,7 +12,10 @@
 1. AOB
 
 ## Status report on the development of updated DAYCLI sequence ([Issue 51](https://github.com/wmo-im/BUFR4/issues/51))
-Denis presented on the different definitions of climatological day in Luxembourg, France and Brazil to demonstrate that there is no homogeneity across the world. Sergio presented the first idea on how to encode a DAYCLI sequence. 
+Denis presented on the different definitions of climatological day in Luxembourg, France and Brazil to demonstrate that there is no homogeneity across the world. Sergio presented the first idea on how to encode a DAYCLI sequence. It was suggested to simplify the approach. 
+There was a discussion about how to describe snow details. Discussion on looping versus subsets...
+Action: Marijana post suggestion on dates to GitHub issue. 
+Action: Sergio will provide some samples for testing. 
 
 ## Conclusion of remaining issues for FT2021-1 and summary
 The team will review and conclude the following issues of GRIB2.
@@ -102,3 +105,5 @@ Consolidated branch: https://github.com/wmo-im/CCT/tree/FT21-1-validation
 | 18 | Christina Lief | USA, ET-DRC  | N |
 | 19 | Anna MILAN  | WMO Secretariat  | Y |
 | 20 | Xiaoxia CHEN  | WMO Secretariat  | N |
+| 21 | Mathieu Belbeoch | OceanOPs | Y |
+| 22 | Rodica Nitu | WMO Secretariat | Y |
