@@ -36,7 +36,7 @@ Consolidated branch: https://github.com/wmo-im/GRIB2/tree/FT-21-1-validation
 |     6.     |     Issue 32    |     Ocean Wave Table 4.2 additions                                                       |     https://github.com/wmo-im/GRIB2/issues/32    |     Tom              |     validated   |  
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
-
+https://github.com/wmo-im/BUFR4/tree/FT21-1-validation
 |     No.    |     BUFR4       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
 |     1.     |     Issue 21    |     Revision of E-Profile Sequences  |     https://github.com/wmo-im/BUFR4/issues/21    |     Richard                 |  validated, Jitsuko will update E-Profile team  |
