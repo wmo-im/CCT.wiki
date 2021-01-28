@@ -22,6 +22,8 @@ The team will review and conclude the following issues of GRIB2.
 |     1.     |     Issue 53    |     New Product Definition Templates to generalize the percentiles (100-quantiles) forecast Templates to any q-quantiles  |     https://github.com/wmo-im/GRIB2/issues/53    |     Sébastien                 |  in validation, sample to be provided   |
 |     2.     |     Issue 6    |     Composite local time in GRIB message                                                       |     https://github.com/wmo-im/GRIB2/issues/6    |         Sébastien          |    in validation, sample to be provided   | 
 
+* C.f. 7.3 Testing with relevant applications: For changes that have an impact on automated processing systems, the extent of the testing required before validation should be decided by the designated committee on a case-by-case basis, depending on the nature of the change. Changes involving a relatively high risk and/or impact on the systems should be tested by the use of at least two independently developed tool sets and two independent centres. In that case, results should be made available to the designated committee with a view to verifying the technical specifications. 
+
 For summary, following issues were concluded as validated at the previous meeting in December and they will be submitted for the approval process, if there are no further discussion.
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 Consolidated branch: https://github.com/wmo-im/GRIB2/tree/FT-21-1-validation
