@@ -1,6 +1,38 @@
 # Task Team on Table Driven Code Forms (TT-TDCF)
 
 ## Teleconference 28.1.2021
+# Meeting summary
+## Status report on the development of updated DAYCLI sequence ([Issue 51](https://github.com/wmo-im/BUFR4/issues/51))
+Denis presented on the different definitions of climatological day in Luxembourg, France and Brazil to demonstrate that there is no homogeneity across the world. Sergio presented the first idea on how to encode a DAYCLI sequence. It was suggested to simplify the approach. 
+There was a discussion about how to describe snow details. Discussion on looping versus subsets...
+Action: Marijana post suggestion on dates to GitHub issue. 
+Action: Sergio will provide some samples for testing. 
+
+## Conclusion of remaining issues for FT2021-1 and summary
+The team reviewed the following issues of GRIB2 and concluded as validated. For both issues, decoding of sample dataa was tested only by ECcodes but the team agreed to approve them considering the fact that main users of the products would be ECcodes users.
+
+|     No.    |     GRIB2       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     1.     |     Issue 53    |     New Product Definition Templates to generalize the percentiles (100-quantiles) forecast Templates to any q-quantiles  |     https://github.com/wmo-im/GRIB2/issues/53    |     Sébastien                 |  validated   |
+|     2.     |     Issue 6    |     Composite local time in GRIB message                                                       |     https://github.com/wmo-im/GRIB2/issues/6    |         Sébastien          |   validated  | 
+
+## Editorial changes submitted to FT2021-1
+* The Secretariat presented editorial changes that were identified by the copyeditor during the publication process and the team agreed that these changes would be submitted to FT2021-1 for approval as editorial changes. 
+
+### Proposal for Managing Status for BUFR, GRIB and CCT
+* The Secretariat presented [the proposal](https://wmoomm-my.sharepoint.com/:w:/g/personal/amilan_wmo_int/ESSNINra1G9GqpAX3jmASD4BaX1zZKIeT_Z8MoNl8QNVxw?e=4KZriF) for managing status relying on Github workflow and for managing Github branch.
+* The team agreed
+  * to remove the "status" column of the tables.
+  * to discourage the use of "pre-operational" status, by speeding up the publication of the tables.
+
+## Updated schedule for FT2021-2
+After the meeting, the schedule was updated through the discussion between Chair and the Secretariat.
+* One 1-1.5 hour meeting to confirm schedule: March 16
+* Deadline for submission of proposals: April 2
+* Two 2-hour meetings to review new proposals: April 20-21
+* Two 2-hour meetings to conclude the proposals: May 18-19
+* Deadline for validation (if not completed by the meeting above): June 18
+* One additional meeting to finalize remaining issues if necessary: June 22
 
 # Agenda
 1. Opening and approval of agenda
@@ -12,18 +44,14 @@
 1. AOB
 
 ## Status report on the development of updated DAYCLI sequence ([Issue 51](https://github.com/wmo-im/BUFR4/issues/51))
-Denis presented on the different definitions of climatological day in Luxembourg, France and Brazil to demonstrate that there is no homogeneity across the world. Sergio presented the first idea on how to encode a DAYCLI sequence. It was suggested to simplify the approach. 
-There was a discussion about how to describe snow details. Discussion on looping versus subsets...
-Action: Marijana post suggestion on dates to GitHub issue. 
-Action: Sergio will provide some samples for testing. 
 
 ## Conclusion of remaining issues for FT2021-1 and summary
 The team will review and conclude the following issues of GRIB2.
 
 |     No.    |     GRIB2       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |     Issue 53    |     New Product Definition Templates to generalize the percentiles (100-quantiles) forecast Templates to any q-quantiles  |     https://github.com/wmo-im/GRIB2/issues/53    |     Sébastien                 |  valid, samples are provided   |
-|     2.     |     Issue 6    |     Composite local time in GRIB message                                                       |     https://github.com/wmo-im/GRIB2/issues/6    |         Sébastien          |   valid, samples  are provided  | 
+|     1.     |     Issue 53    |     New Product Definition Templates to generalize the percentiles (100-quantiles) forecast Templates to any q-quantiles  |     https://github.com/wmo-im/GRIB2/issues/53    |     Sébastien                 |  in validation, samples are provided   |
+|     2.     |     Issue 6    |     Composite local time in GRIB message                                                       |     https://github.com/wmo-im/GRIB2/issues/6    |         Sébastien          |   in validation, samples  are provided  | 
 
 * C.f. 7.3 Testing with relevant applications: For changes that have an impact on automated processing systems, the extent of the testing required before validation should be decided by the designated committee on a case-by-case basis, depending on the nature of the change. Changes involving a relatively high risk and/or impact on the systems should be tested by the use of at least two independently developed tool sets and two independent centres. In that case, results should be made available to the designated committee with a view to verifying the technical specifications. 
 
@@ -73,12 +101,7 @@ Consolidated branch: https://github.com/wmo-im/CCT/tree/FT21-1-validation
   * the use of "pre-operational" status and how to handle this status on Github.
 
 ## Tentative schedule for FT2021-2
-* One 1-1.5 hour meeting to confirm schedule: April 20
-* Deadline for submission of proposals: April 30
-* Two 2-hour meetings to review new proposals: May 11-12
-* Two 2-hour meetings to conclude the proposals: June 8-9/15-16
-* Deadline for validation (if not completed by the meeting above): July 9
-* One additional meeting to finalize remaining issues if necessary: July 13
+ * The team will review the proposed tentative schedule for FT2021-2.
 
 ## AOB
 
@@ -96,7 +119,7 @@ Consolidated branch: https://github.com/wmo-im/CCT/tree/FT21-1-validation
 | 9 | Richard WEEDON  | Met office  | N |
 | 10 | Sébastien VILLAUME |  ECMWF | Y |
 | 11 | Marijana CREPULJA  | ECMWF  | Y |
-| 12 | Simon Stuart ELLIOTT   |  EUMETSAT | N |
+| 12 | Simon Stuart ELLIOTT   |  EUMETSAT | Y |
 | 13 | Daniel LEE   |  EUMETSAT | N |
 | 14 | Marian MAJAN   | HMEI | Y |
 | 15 | David Berry | NOC  | Y |
