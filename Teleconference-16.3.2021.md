@@ -22,14 +22,14 @@
 ## Status report on the development of updated DAYCLI sequence ([Issue 51](https://github.com/wmo-im/BUFR4/issues/51))
 
 ## Discuss options for removing the 'status' column in the tables
-https://github.com/wmo-im/CCT/issues/49
-https://github.com/wmo-im/GRIB2/issues/80
-https://github.com/wmo-im/BUFR4/issues/62
+   * https://github.com/wmo-im/CCT/issues/49
+   * https://github.com/wmo-im/GRIB2/issues/80
+   * https://github.com/wmo-im/BUFR4/issues/62
 
 ## Validation of machine-readable codes release candidates
-https://github.com/wmo-im/BUFR4/issues/61
-https://github.com/wmo-im/GRIB2/issues/75
-https://github.com/wmo-im/CCT/issues/48
+   * https://github.com/wmo-im/BUFR4/issues/61
+   * https://github.com/wmo-im/GRIB2/issues/75
+   * https://github.com/wmo-im/CCT/issues/48
 
 ## Review of Github issues
 The team will review following issues.
@@ -39,7 +39,7 @@ The team will review following issues.
 |     1.     |     Issue xx    |       |     https://github.com/wmo-im/GRIB2/issues/xx    |                     |     |
 |     2.     |     Issue xx    |                                                          |     https://github.com/wmo-im/GRIB2/issues/xx    |                  |     | 
 ## Community website updates
-
+* https://community.wmo.int/amendment-processes-wis-manuals-and-guides
 ## AOB
 
 # List of participants
