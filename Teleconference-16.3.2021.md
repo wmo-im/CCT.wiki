@@ -61,12 +61,12 @@ The team will review following issues.
 |    Issue 23    |       Use of GRIB and BUFR registers in codes.wmo.int     |     https://github.com/wmo-im/CCT/issues/23    |        Jitsuko         |  Met Office experts and the Secretariat are working on IWXXM and will work on TDCF tables, especially table version control   | 
 
 ## Community website updates
-* New information on: https://community.wmo.int/amendment-processes-wis-manuals-and-guides
-* consolidating all relevant information at: https://community.wmo.int/volume-i2
-Pages to review for relevance
-* MTDCF homepage: https://community.wmo.int/activity-areas/wmo-codes/mtdcf
-* TDCF Guidance: https://community.wmo.int/activity-areas/wmo-codes/guidance
-* ...
+   * New information on: https://community.wmo.int/amendment-processes-wis-manuals-and-guides
+   * consolidating all relevant information at: https://community.wmo.int/volume-i2
+* Pages to review for relevance
+   * MTDCF homepage: https://community.wmo.int/activity-areas/wmo-codes/mtdcf
+   * TDCF Guidance: https://community.wmo.int/activity-areas/wmo-codes/guidance
+   * ...
 ## AOB
 
 # List of participants
