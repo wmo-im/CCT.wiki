@@ -1,6 +1,6 @@
 # Task Team on Table Driven Code Forms (TT-TDCF)
 
-## Teleconference 28.1.2021
+## Teleconference 16.3.2021
 # Agenda
 1. Opening and approval of agenda
 1. Schedule for FT2021-2
@@ -12,7 +12,7 @@
 1. AOB
 
 ## Schedule for FT2021-2
-* One 1-1.5 hour meeting to confirm schedule: March 16
+* One 1.5 hour meeting to confirm schedule: March 16
 * Deadline for submission of proposals: April 2
 * Two 2-hour meetings to review new proposals: April 20-21
 * Two 2-hour meetings to conclude the proposals: May 18-19
@@ -20,7 +20,7 @@
 * One additional meeting to finalize remaining issues if necessary: June 22
 
 ## Status report on the development of updated DAYCLI sequence ([Issue 51](https://github.com/wmo-im/BUFR4/issues/51))
-
+* A small group meeting is scheduled on March 23 at 12 UTC.
 ## Discuss options for removing the 'status' column in the tables
    * https://github.com/wmo-im/CCT/issues/49
    * https://github.com/wmo-im/GRIB2/issues/80
@@ -33,11 +33,33 @@
 
 ## Review of Github issues
 The team will review following issues.
+### GRIB issues
+|     Issue No.    |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
+|------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     Issue 79    |  Discipline 4, category 2 table: code entry 8     |     https://github.com/wmo-im/GRIB2/issues/79    |  Abde                   |  Include correction in FT2021-2   |
+|     Issue 77    |  Add discipline information to CodeFlag.xml     |     https://github.com/wmo-im/GRIB2/issues/77    |                     |  ?   |
+|     Issue 63    |  Question: use of Product Definition Templates and Code Table 4.2 for Aerosols vs chemical constituents.    |     https://github.com/wmo-im/GRIB2/issues/63    |   Sebastien                   |  ?   |
+|     Issue 62    |  Question: GRIB2 Lightning parameters should they mapped in a similar way to precip accumulation?    |     https://github.com/wmo-im/GRIB2/issues/62    |   Richard                   |  Solved?   ​|
+|     Issue 55    |  Question: re latitudes and scanning mode in Lambert grids   |     https://github.com/wmo-im/GRIB2/issues/55    |   Abde                   |  ?   ​|
+|     Issue 33    |  GRIB Mercator grid types   |     https://github.com/wmo-im/GRIB2/issues/33    |   Abde                   |  Include correction in FT2021-2   ​|
+|     Issue 31    |  add description column in the tables   |     https://github.com/wmo-im/GRIB2/issues/31    |   Enrico and Anna      |  Solved? c.f. status column   ​|
 
-|     No.    |     XXXX       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
-|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |     Issue xx    |       |     https://github.com/wmo-im/GRIB2/issues/xx    |                     |     |
-|     2.     |     Issue xx    |                                                          |     https://github.com/wmo-im/GRIB2/issues/xx    |                  |     | 
+### BUFR issues
+|     Issue No.    |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
+|------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     Issue 56    |  apparent paradox in BNF attachment for FM-94 BUFR in WMO 306 manual     |     https://github.com/wmo-im/BUFR4/issues/56    |  Jeff                   |  ?   |
+|     Issue 55    |  non-CCITTIA5 characters in GitHub .csv file     |     https://github.com/wmo-im/BUFR4/issues/55    |  Jeff                   | ?    |
+|     Issue 54    |   disconnect between EUMETSAT ROMSAF documentation and WMO documentation re: 0-33-039 flag table                                                       |     https://github.com/wmo-im/BUFR4/issues/54    |       Simon           |   Include necessary amendment in FT2021-2  | 
+|     Issue 50    |   Regulate the use of WIGOS Station Identifiers        |     https://github.com/wmo-im/BUFR4/issues/50    |       Jitsuko          |   See TT-WSI discussion  | 
+|     Issue 28    |  Request of clarification regarding recent weather in SYNOP        |     https://github.com/wmo-im/BUFR4/issues/28    |       Jitsuko          |   ?  | 
+
+### CCT issues
+|     Issue No.    |     Issue   |     Link                                           |     Assignee                  |     Status                                                                     |
+|----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|    Issue 29  |    Revise Publication to "Latest Version" Page on Community   |     https://github.com/wmo-im/CCT/issues/29    |    Anna                 |  Solved?   |
+|    Issue 27    |       Changes to Manual on Codes Introduction and General Provisions     |     https://github.com/wmo-im/CCT/issues/27    |         Enrico         |  Not ready yet, scheduled in xxx   | 
+|    Issue 23    |       Use of GRIB and BUFR registers in codes.wmo.int     |     https://github.com/wmo-im/CCT/issues/23    |        Jitsuko         |  Met Office experts and the Secretariat are working on IWXXM and will work on TDCF tables, especially table version control   | 
+
 ## Community website updates
 * https://community.wmo.int/amendment-processes-wis-manuals-and-guides
 ## AOB
@@ -62,8 +84,7 @@ The team will review following issues.
 | 15 | David Berry | NOC  |  |
 | 16 | B. L. CHOY | HKO  |  |
 | 17 | Denis STUBER | France, ET-DRC  |  |
-| 18 | Christina Lief | USA, ET-DRC  |  |
-| 19 | Anna MILAN  | WMO Secretariat  |  |
-| 20 | Xiaoxia CHEN  | WMO Secretariat  |  |
-| 21 | Mathieu Belbeoch | OceanOPs |  |
-| 22 | Rodica Nitu | WMO Secretariat |  |
+| 18 | Anna MILAN  | WMO Secretariat  |  |
+| 19 | Xiaoxia CHEN  | WMO Secretariat  |  |
+| 20 | Mathieu Belbeoch | OceanOPs |  |
+| 21 | Rodica Nitu | WMO Secretariat |  |
