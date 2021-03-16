@@ -34,7 +34,7 @@
 - **ACTION**: let us know if your centres are using 'experimental' or if you have ideas about status management. 
 
 ## Validation of machine-readable codes release candidates
-- the goal is to make these available
+- the goal is to make these available as soon as the President of WMO endorses the FT2021-1 amendments (before June)
    * https://github.com/wmo-im/BUFR4/issues/61 - Sybille will also test
    * https://github.com/wmo-im/GRIB2/issues/75 - Sebastien tested the txt files, Daniel tested the XML files
    * https://github.com/wmo-im/CCT/issues/48 - Marijana C. and ask Eumetsat
