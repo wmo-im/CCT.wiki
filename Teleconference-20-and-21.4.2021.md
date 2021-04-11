@@ -1,0 +1,96 @@
+# Task Team on Table Driven Code Forms (TT-TDCF)
+## Teleconference 20-21.4.2021
+# Agenda
+1. Opening and approval of agenda
+1. Review of GRIB proposals.
+1. Review of BUFR proposals.
+1. Review of Common Code Tables proposals.
+1. Discuss options for removing the 'status' column in the tables
+1. Community website updates
+1. Schedule of FT2021-2
+1. AOB
+
+### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
+Team will review following proposals.
+|     No.    |     GRIB2       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+| 1. |     Issue 79    |  Discipline 4, category 2 table: code entry 8     |     https://github.com/wmo-im/GRIB2/issues/79    |  Abde                   |  Include correction in FT2021-2   | 
+| 2. |     Issue 33    |  GRIB Mercator grid types   |     https://github.com/wmo-im/GRIB2/issues/33    |   Abde                   |  Include correction in FT2021-2  |
+|     3.     |     Issue 81    |     Add code table entry for character of precipitation  |     https://github.com/wmo-im/GRIB2/issues/81    |     Tom       |                 |
+|     4.     |     Issue 82    |     Add new codes for thermal stress indicators  |     https://github.com/wmo-im/GRIB2/issues/82    |     Tom     |        |
+|     5.     |     Issue 83    |     Validate Product definition template 4.10 |     https://github.com/wmo-im/GRIB2/issues/83    |     Richard    |     |
+|     6.     |     Issue 84    |     Extend local time template to ensembles, postprocessed forecasts and average, accumulated or other statistically processed values   |     https://github.com/wmo-im/GRIB2/issues/84    |     Sébastien   |      |
+|     7.     |     Issue 85    |     New GRIB2 code Table 4.2 entries requested by Norway  |     https://github.com/wmo-im/GRIB2/issues/85    |     Sébastien   |       |           
+|     8.     |     Issue 86    |     New hydrological parameters in Code Table 4.2   |     https://github.com/wmo-im/GRIB2/issues/86    |     Sébastien   |       |  
+|     9.     |     Issue 87    |     Wet Bulb Potential Temperature (UK)   |     https://github.com/wmo-im/GRIB2/issues/87    |     Richard   |       |  
+|     10.     |     Issue 88    |     cloud water mixing ratio (UK)   |     https://github.com/wmo-im/GRIB2/issues/88    |     Richard   |       |  
+|     11.     |     Issue 89    |     surface adjusted wind (UK)   |     https://github.com/wmo-im/GRIB2/issues/89    |     Richard   |       | 
+|     12.     |     Issue 90    |     upward UV radiation (UK)  |     https://github.com/wmo-im/GRIB2/issues/90    |     Richard   |       | 
+|     13.     |     Issue 91   |     convective cloud level (UK)  |     https://github.com/wmo-im/GRIB2/issues/91    |     Richard   |       | 
+|     14.     |     Issue 92    |     Most severe and most frequent precipitation type over a time period   |     https://github.com/wmo-im/GRIB2/issues/92    |     Sébastien   |       |  
+|     15.     |     Issue 93    |     publish codes for 4.2, product discipline 20 to manual  |     https://github.com/wmo-im/GRIB2/issues/93    |     Anna   |       | 
+### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
+Team will review following proposals.
+|     No.    |     BUFR4       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     1.     |   Issue 51    |   BUFR sequence for DAYCLI |     https://github.com/wmo-im/BUFR4/issues/51    |       Sergio           |     | 
+|     2.     |   Issue 54    |   disconnect between EUMETSAT ROMSAF documentation and WMO documentation re: 0-33-039 flag table |     https://github.com/wmo-im/BUFR4/issues/54    |       Simon           |   Include necessary amendment in FT2021-2  | 
+|     3.     |     Issue 63    |     Proposal for new BUFR descriptor extended integrated mass density  |     https://github.com/wmo-im/BUFR4/issues/63  |     Marijana            |    |
+|     4.     |     Issue 64   |     New code for Volcanic sulphur dioxide  |     https://github.com/wmo-im/BUFR4/issues/64    |     Marijana        |    |
+|     5.     |     Issue 65    |     BUFR template for representation of ground based lidar observations  |     https://github.com/wmo-im/BUFR4/issues/65    |     Marijana       |    |
+|     6.     |     Issue 66   |     New BUFR descriptor and code table for Retrieval identifier  |     https://github.com/wmo-im/BUFR4/issues/63  |     Marijana            |    |
+
+
+
+### [Common Code Tables](https://github.com/wmo-im/CCT/projects/1)
+Team will review following proposals.
+|     No.    |     CCT       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     1.     |     Issue 50    |     Add new entry to Common Code Table C-5 to identify Nimbus-1 and Nimbus-2 satellite  |     https://github.com/wmo-im/CCT/issues/50    |     Marijana        |     |
+|     2.     |     Issue 51    |     Add new entries to Common Code Table C-8 to identify rescued data from Spascia  |     https://github.com/wmo-im/CCT/issues/51    |    Marijana                 |     |
+|     3.     |     Issue 52    |     Add new entry in Common Code Table C12 to identify Saint-Denis (Réunion) as a sub-centre for Lannion (France)  |     https://github.com/wmo-im/CCT/issues/52    |    Yann      |     |
+
+## Discuss options for removing the 'status' column in the tables
+   * https://github.com/wmo-im/CCT/issues/49
+   * https://github.com/wmo-im/GRIB2/issues/80
+   * https://github.com/wmo-im/BUFR4/issues/62
+
+## Community website updates
+   * New information on: https://community.wmo.int/amendment-processes-wis-manuals-and-guides
+   * consolidating all relevant information at: https://community.wmo.int/volume-i2
+* Pages to review for relevance
+   * MTDCF homepage: https://community.wmo.int/activity-areas/wmo-codes/mtdcf
+   * TDCF Guidance: https://community.wmo.int/activity-areas/wmo-codes/guidance
+   * ...
+
+## Schedule for FT2021-2
+* Two 2-hour meetings to review new proposals: April 20-21
+* Two 2-hour meetings to conclude the proposals: May 18-19
+* Deadline for validation (if not completed by the meeting above): June 18
+* One additional meeting to finalize remaining issues if necessary: June 22
+
+## AOB
+
+# List of participants
+|No.   |  Name |  Agency | Jan. 28 |
+|---|---|---|---|
+| 1 | Jitsuko HASEGAWA  |  JMA |  | 
+| 2 | Enrico FUCILE  | WMO Secretariat  |  | 
+| 3 | Abderrazak LEMKHENTER| Météo Maroc  |  | 
+| 4 | Fang ZHAO | CMA  |  |
+| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  |
+| 6 | Tom KRALIDIS |  Environment and Climate Change Canada |  |
+| 7 | Jeffrey ATOR  | NOAA  |  |
+| 8 | Sibylle KREBBER  |  DWD |  |
+| 9 | Richard WEEDON  | Met office  |  |
+| 10 | Sébastien VILLAUME |  ECMWF |  |
+| 11 | Marijana CREPULJA  | ECMWF  |  |
+| 12 | Simon Stuart ELLIOTT   |  EUMETSAT |  |
+| 13 | Daniel LEE   |  EUMETSAT |  |
+| 14 | Marian MAJAN   | HMEI |  |
+| 15 | David Berry | NOC  |  |
+| 16 | B. L. CHOY | HKO  |  |
+| 17 | Denis STUBER | France, ET-DRC  | |
+| 18 | Christina Lief | USA, ET-DRC  |  |
+| 19 | Anna MILAN  | WMO Secretariat  |  |
+| 20 | Xiaoxia CHEN  | WMO Secretariat  |  |
