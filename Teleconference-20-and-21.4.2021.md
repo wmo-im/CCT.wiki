@@ -29,6 +29,7 @@ Team will review following proposals.
 |     13.     |     Issue 91   |     convective cloud level (UK)  |     https://github.com/wmo-im/GRIB2/issues/91    |     Richard   |       | 
 |     14.     |     Issue 92    |     Most severe and most frequent precipitation type over a time period   |     https://github.com/wmo-im/GRIB2/issues/92    |     Sébastien   |       |  
 |     15.     |     Issue 93    |     publish codes for 4.2, product discipline 20 to manual  |     https://github.com/wmo-im/GRIB2/issues/93    |     Anna   |       | 
+|     16.     |     Issue 95    |     new parameter "Solar induced chlorophyll fluorescence" for atmospheric composition modelling  |     https://github.com/wmo-im/GRIB2/issues/95    |     Sébastien   |       | 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 Team will review following proposals.
 |     No.    |     BUFR4       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
@@ -49,6 +50,8 @@ Team will review following proposals.
 |     1.     |     Issue 50    |     Add new entry to Common Code Table C-5 to identify Nimbus-1 and Nimbus-2 satellite  |     https://github.com/wmo-im/CCT/issues/50    |     Marijana        |     |
 |     2.     |     Issue 51    |     Add new entries to Common Code Table C-8 to identify rescued data from Spascia  |     https://github.com/wmo-im/CCT/issues/51    |    Marijana                 |     |
 |     3.     |     Issue 52    |     Add new entry in Common Code Table C12 to identify Saint-Denis (Réunion) as a sub-centre for Lannion (France)  |     https://github.com/wmo-im/CCT/issues/52    |    Yann      |     |
+|     4.     |     Issue 53    |     New data category for Lidar (ground based) in Common Code Table C–13  |     https://github.com/wmo-im/CCT/issues/53    |    Marijana     |     |
+|     5.     |     Issue 55    |     new chemical constituents/aerosols  |     https://github.com/wmo-im/CCT/issues/55    |   Sébastien    |     |
 
 ## Discuss options for removing the 'status' column in the tables
    * https://github.com/wmo-im/CCT/issues/49
@@ -72,25 +75,25 @@ Team will review following proposals.
 ## AOB
 
 # List of participants
-|No.   |  Name |  Agency | Jan. 28 |
-|---|---|---|---|
-| 1 | Jitsuko HASEGAWA  |  JMA |  | 
-| 2 | Enrico FUCILE  | WMO Secretariat  |  | 
-| 3 | Abderrazak LEMKHENTER| Météo Maroc  |  | 
-| 4 | Fang ZHAO | CMA  |  |
-| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  |
-| 6 | Tom KRALIDIS |  Environment and Climate Change Canada |  |
-| 7 | Jeffrey ATOR  | NOAA  |  |
-| 8 | Sibylle KREBBER  |  DWD |  |
-| 9 | Richard WEEDON  | Met office  |  |
-| 10 | Sébastien VILLAUME |  ECMWF |  |
-| 11 | Marijana CREPULJA  | ECMWF  |  |
-| 12 | Simon Stuart ELLIOTT   |  EUMETSAT |  |
-| 13 | Daniel LEE   |  EUMETSAT |  |
-| 14 | Marian MAJAN   | HMEI |  |
-| 15 | David Berry | NOC  |  |
-| 16 | B. L. CHOY | HKO  |  |
-| 17 | Denis STUBER | France, ET-DRC  | |
-| 18 | Christina Lief | USA, ET-DRC  |  |
-| 19 | Anna MILAN  | WMO Secretariat  |  |
-| 20 | Xiaoxia CHEN  | WMO Secretariat  |  |
+|No.   |  Name |  Agency | Apr. 20 | Apr. 21 |
+|---|---|---|---|---|
+| 1 | Jitsuko HASEGAWA  |  JMA |  |  |
+| 2 | Enrico FUCILE  | WMO Secretariat  |  |  |
+| 3 | Abderrazak LEMKHENTER| Météo Maroc  |  |  |
+| 4 | Fang ZHAO | CMA  |  | |
+| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  | |
+| 6 | Tom KRALIDIS |  Environment and Climate Change Canada |  | |
+| 7 | Jeffrey ATOR  | NOAA  |  | |
+| 8 | Sibylle KREBBER  |  DWD |  | |
+| 9 | Richard WEEDON  | Met office  |  | |
+| 10 | Sébastien VILLAUME |  ECMWF |  | |
+| 11 | Marijana CREPULJA  | ECMWF  |  | |
+| 12 | Simon Stuart ELLIOTT   |  EUMETSAT |  | |
+| 13 | Daniel LEE   |  EUMETSAT |  | |
+| 14 | Marian MAJAN   | HMEI |  | |
+| 15 | David Berry | NOC  |  |  |
+| 16 | B. L. CHOY | HKO  |  |  |
+| 17 | Denis STUBER | France, ET-DRC  |  |  |
+| 18 | Christina Lief | USA, ET-DRC  |  |  |
+| 19 | Anna MILAN  | WMO Secretariat  |  |  |
+| 20 | Xiaoxia CHEN  | WMO Secretariat  |  |  |
