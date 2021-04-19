@@ -2,6 +2,7 @@
 ## Teleconference 20-21.4.2021
 # Agenda
 1. Opening and approval of agenda
+1. Review of new BUFR sequence for DAYCLI.
 1. Review of GRIB proposals.
 1. Review of BUFR proposals.
 1. Review of Common Code Tables proposals.
@@ -9,6 +10,12 @@
 1. Community website updates
 1. Schedule of FT2021-2
 1. AOB
+
+### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
+Team will review the new BUFR sequence for DAYCLI.
+|     No.    |     BUFR4       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     1.     |   Issue 51    |   BUFR sequence for DAYCLI |     https://github.com/wmo-im/BUFR4/issues/51    |       Sergio           |     | 
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 Team will review following proposals.
@@ -18,25 +25,24 @@ Team will review following proposals.
 | 2. |     Issue 33    |  GRIB Mercator grid types   |     https://github.com/wmo-im/GRIB2/issues/33    |   Abde                   |  Include correction in FT2021-2  |
 |     3.     |     Issue 81    |     Add code table entry for character of precipitation  |     https://github.com/wmo-im/GRIB2/issues/81    |     Tom       |                 |
 |     4.     |     Issue 82    |     Add new codes for thermal stress indicators  |     https://github.com/wmo-im/GRIB2/issues/82    |     Tom     |        |
-|     5.     |     Issue 83    |     Validate Product definition template 4.10 |     https://github.com/wmo-im/GRIB2/issues/83    |     Richard    |     |
 |     6.     |     Issue 84    |     Extend local time template to ensembles, postprocessed forecasts and average, accumulated or other statistically processed values   |     https://github.com/wmo-im/GRIB2/issues/84    |     Sébastien   |      |
 |     7.     |     Issue 85    |     New GRIB2 code Table 4.2 entries requested by Norway  |     https://github.com/wmo-im/GRIB2/issues/85    |     Sébastien   |       |           
 |     8.     |     Issue 86    |     New hydrological parameters in Code Table 4.2   |     https://github.com/wmo-im/GRIB2/issues/86    |     Sébastien   |       |  
+|     16.     |     Issue 95    |     new parameter "Solar induced chlorophyll fluorescence" for atmospheric composition modelling  |     https://github.com/wmo-im/GRIB2/issues/95    |     Sébastien   |       | 
+|     17.     |     Issue 96    |     additional ocean parameters and levels  |     https://github.com/wmo-im/GRIB2/issues/96    |     Sébastien   |       | 
+|     14.     |     Issue 92    |     Most severe and most frequent precipitation type over a time period   |     https://github.com/wmo-im/GRIB2/issues/92    |     Sébastien   |       |  
+|     5.     |     Issue 83    |     Validate Product definition template 4.10 |     https://github.com/wmo-im/GRIB2/issues/83    |     Richard    |     |
 |     9.     |     Issue 87    |     Wet Bulb Potential Temperature (UK)   |     https://github.com/wmo-im/GRIB2/issues/87    |     Richard   |       |  
 |     10.     |     Issue 88    |     cloud water mixing ratio (UK)   |     https://github.com/wmo-im/GRIB2/issues/88    |     Richard   |       |  
 |     11.     |     Issue 89    |     surface adjusted wind (UK)   |     https://github.com/wmo-im/GRIB2/issues/89    |     Richard   |       | 
 |     12.     |     Issue 90    |     upward UV radiation (UK)  |     https://github.com/wmo-im/GRIB2/issues/90    |     Richard   |       | 
 |     13.     |     Issue 91   |     convective cloud level (UK)  |     https://github.com/wmo-im/GRIB2/issues/91    |     Richard   |       | 
-|     14.     |     Issue 92    |     Most severe and most frequent precipitation type over a time period   |     https://github.com/wmo-im/GRIB2/issues/92    |     Sébastien   |       |  
 |     15.     |     Issue 93    |     publish codes for 4.2, product discipline 20 to manual  |     https://github.com/wmo-im/GRIB2/issues/93    |     Anna   |       | 
-|     16.     |     Issue 95    |     new parameter "Solar induced chlorophyll fluorescence" for atmospheric composition modelling  |     https://github.com/wmo-im/GRIB2/issues/95    |     Sébastien   |       | 
-|     17.     |     Issue 96    |     additional ocean parameters and levels  |     https://github.com/wmo-im/GRIB2/issues/96    |     Sébastien   |       | 
 |     18.     |     Issue 55    |     Question re latitudes and scanning mode in Lambert grids  |     https://github.com/wmo-im/GRIB2/issues/55    |     Abde   |   in discussion    | 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 Team will review following proposals.
 |     No.    |     BUFR4       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |   Issue 51    |   BUFR sequence for DAYCLI |     https://github.com/wmo-im/BUFR4/issues/51    |       Sergio           |     | 
 |     2.     |   Issue 54    |   disconnect between EUMETSAT ROMSAF documentation and WMO documentation re: 0-33-039 flag table |     https://github.com/wmo-im/BUFR4/issues/54    |       Simon           |   Include necessary amendment in FT2021-2  | 
 |     3.     |     Issue 63    |     Proposal for new BUFR descriptor extended integrated mass density  |     https://github.com/wmo-im/BUFR4/issues/63  |     Marijana            |    |
 |     4.     |     Issue 64   |     New code for Volcanic sulphur dioxide  |     https://github.com/wmo-im/BUFR4/issues/64    |     Marijana        |    |
@@ -51,9 +57,9 @@ Team will review following proposals.
 Team will review following proposals.
 |     No.    |     CCT       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |     Issue 50    |     Add new entry to Common Code Table C-5 to identify Nimbus-1 and Nimbus-2 satellite  |     https://github.com/wmo-im/CCT/issues/50    |     Marijana        |     |
-|     2.     |     Issue 51    |     Add new entries to Common Code Table C-8 to identify rescued data from Spascia  |     https://github.com/wmo-im/CCT/issues/51    |    Marijana                 |     |
-|     3.     |     Issue 52    |     Add new entry in Common Code Table C12 to identify Saint-Denis (Réunion) as a sub-centre for Lannion (France)  |     https://github.com/wmo-im/CCT/issues/52    |    Yann      |     |
+|     1.     |     Issue 52    |     Add new entry in Common Code Table C12 to identify Saint-Denis (Réunion) as a sub-centre for Lannion (France)  |     https://github.com/wmo-im/CCT/issues/52    |    Yann      |     |
+|     2.     |     Issue 50    |     Add new entry to Common Code Table C-5 to identify Nimbus-1 and Nimbus-2 satellite  |     https://github.com/wmo-im/CCT/issues/50    |     Marijana        |     |
+|     3.     |     Issue 51    |     Add new entries to Common Code Table C-8 to identify rescued data from Spascia  |     https://github.com/wmo-im/CCT/issues/51    |    Marijana                 |     |
 |     4.     |     Issue 53    |     New data category for Lidar (ground based) in Common Code Table C–13  |     https://github.com/wmo-im/CCT/issues/53    |    Marijana     |     |
 |     5.     |     Issue 55    |     new chemical constituents/aerosols  |     https://github.com/wmo-im/CCT/issues/55    |   Sébastien    |     |
 
