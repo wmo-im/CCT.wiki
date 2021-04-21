@@ -70,6 +70,7 @@ Team will review following proposals.
    * ...
 
 * Discuss options for removing the 'status' column in the tables
+   * last meeting ==> ACTION: let us know if your centres are using 'experimental' or if you have ideas about status management.
    * https://github.com/wmo-im/CCT/issues/49
    * https://github.com/wmo-im/GRIB2/issues/80
    * https://github.com/wmo-im/BUFR4/issues/62
