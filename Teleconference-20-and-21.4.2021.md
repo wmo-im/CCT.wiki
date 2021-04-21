@@ -58,7 +58,7 @@ Team will review following proposals.
 
 ## Secretariat Updates
 * FT-2021-1
-   * focal point review is complete, email sent for WMO endorsement
+   * focal point review is complete, email sent for WMO endorsement, I would like to wait about a week before creating branches for FT2021-2
 * Normalisation of notes in manual and Github
 * Update on PDF of the whole manual with recent changes identified, but pending library publication
 * Community website updates - did not have time to discuss
