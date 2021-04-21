@@ -87,23 +87,23 @@ Team will review following proposals.
 # List of participants
 |No.   |  Name |  Agency | Apr. 20 | Apr. 21 |
 |---|---|---|---|---|
-| 1 | Jitsuko HASEGAWA  |  JMA |  |  |
+| 1 | Jitsuko HASEGAWA  |  JMA | X | X |
 | 2 | Enrico FUCILE  | WMO Secretariat  |  |  |
-| 3 | Abderrazak LEMKHENTER| Météo Maroc  |  |  |
-| 4 | Fang ZHAO | CMA  |  | |
-| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  | |
-| 6 | Tom KRALIDIS |  Environment and Climate Change Canada |  | |
-| 7 | Jeffrey ATOR  | NOAA  |  | |
-| 8 | Sibylle KREBBER  |  DWD |  | |
-| 9 | Richard WEEDON  | Met office  |  | |
-| 10 | Sébastien VILLAUME |  ECMWF |  | |
-| 11 | Marijana CREPULJA  | ECMWF  |  | |
-| 12 | Simon Stuart ELLIOTT   |  EUMETSAT |  | |
+| 3 | Abderrazak LEMKHENTER| Météo Maroc  | X | X |
+| 4 | Fang ZHAO | CMA  | X | X |
+| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | X | X |
+| 6 | Tom KRALIDIS |  Environment and Climate Change Canada |  | X |
+| 7 | Jeffrey ATOR  | NOAA  | X |  X|
+| 8 | Sibylle KREBBER  |  DWD | X | X |
+| 9 | Richard WEEDON  | Met office  | X | X |
+| 10 | Sébastien VILLAUME |  ECMWF | X | X |
+| 11 | Marijana CREPULJA  | ECMWF  | X | X |
+| 12 | Simon Stuart ELLIOTT   |  EUMETSAT | X | X |
 | 13 | Daniel LEE   |  EUMETSAT |  | |
-| 14 | Marian MAJAN   | HMEI |  | |
-| 15 | David Berry | NOC  |  |  |
+| 14 | Marian MAJAN   | HMEI | X | X |
+| 15 | David Berry | NOC  | X | X |
 | 16 | B. L. CHOY | HKO  |  |  |
 | 17 | Denis STUBER | France, ET-DRC  |  |  |
 | 18 | Christina Lief | USA, ET-DRC  |  |  |
-| 19 | Anna MILAN  | WMO Secretariat  |  |  |
-| 20 | Xiaoxia CHEN  | WMO Secretariat  |  |  |
+| 19 | Anna MILAN  | WMO Secretariat  | X | X |
+| 20 | Xiaoxia CHEN  | WMO Secretariat  | X | X |
