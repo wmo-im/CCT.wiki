@@ -72,7 +72,12 @@ The team will review following issues.
 |    Issue 27    |       Changes to Manual on Codes Introduction and General Provisions     |     https://github.com/wmo-im/CCT/issues/27    |         Enrico         |  Not ready yet, scheduled in xxx   | 
 |    Issue 23    |       Use of GRIB and BUFR registers in codes.wmo.int     |     https://github.com/wmo-im/CCT/issues/23    |        Jitsuko         |  Met Office experts and the Secretariat are working on IWXXM and will work on TDCF tables, especially table version control   | 
 
-## Community website updates - did not have time to discuss
+## Secretariat Updates
+* FT-2021-1
+   * focal point review is complete, email sent for WMO endorsement
+* Normalisation of notes in manual and Github
+* Update on PDF of the whole manual with recent changes identified, but pending library publication
+* Community website updates - did not have time to discuss
    * New information on: https://community.wmo.int/amendment-processes-wis-manuals-and-guides
    * consolidating all relevant information at: https://community.wmo.int/volume-i2
 * Pages to review for relevance
