@@ -56,18 +56,24 @@ Team will review following proposals.
 |     4.     |     Issue 53    |     New data category for Lidar (ground based) in Common Code Table C–13  |     https://github.com/wmo-im/CCT/issues/53    |    Marijana     |     |
 |     5.     |     Issue 55    |     new chemical constituents/aerosols  |     https://github.com/wmo-im/CCT/issues/55    |   Sébastien    |     |
 
-## Discuss options for removing the 'status' column in the tables
-   * https://github.com/wmo-im/CCT/issues/49
-   * https://github.com/wmo-im/GRIB2/issues/80
-   * https://github.com/wmo-im/BUFR4/issues/62
-
-## Community website updates
+## Secretariat Updates
+* FT-2021-1
+   * focal point review is complete, email sent for WMO endorsement
+* Normalisation of notes in manual and Github
+* Update on PDF of the whole manual with recent changes identified, but pending library publication
+* Community website updates - did not have time to discuss
    * New information on: https://community.wmo.int/amendment-processes-wis-manuals-and-guides
    * consolidating all relevant information at: https://community.wmo.int/volume-i2
 * Pages to review for relevance
    * MTDCF homepage: https://community.wmo.int/activity-areas/wmo-codes/mtdcf
    * TDCF Guidance: https://community.wmo.int/activity-areas/wmo-codes/guidance
    * ...
+
+* Discuss options for removing the 'status' column in the tables
+   * https://github.com/wmo-im/CCT/issues/49
+   * https://github.com/wmo-im/GRIB2/issues/80
+   * https://github.com/wmo-im/BUFR4/issues/62
+
 
 ## Schedule for FT2021-2
 * Two 2-hour meetings to review new proposals: April 20-21
