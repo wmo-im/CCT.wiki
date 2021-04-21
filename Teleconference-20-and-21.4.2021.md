@@ -2,7 +2,6 @@
 ## Teleconference 20-21.4.2021
 # Agenda
 1. Opening and approval of agenda
-1. Review of new BUFR sequence for DAYCLI.
 1. Review of GRIB proposals.
 1. Review of BUFR proposals.
 1. Review of Common Code Tables proposals.
@@ -12,7 +11,7 @@
 1. AOB
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
-Team will review following proposals.
+Team reviewed following proposals.
 |     No.    |     GRIB2       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
 | 1. |     Issue 79    |  Discipline 4, category 2 table: code entry 8     |     https://github.com/wmo-im/GRIB2/issues/79    |  Abde                   |  in validation, branch will be created  | 
@@ -29,34 +28,35 @@ Team will review following proposals.
 |     12.     |     Issue 87    |     Wet Bulb Potential Temperature (UK)   |     https://github.com/wmo-im/GRIB2/issues/87    |     Richard   |   in validation, branch will be created    |  
 |     13.     |     Issue 88    |     cloud water mixing ratio (UK)   |     https://github.com/wmo-im/GRIB2/issues/88    |     Richard   |   in validation, branch will be created    |  
 |     14.     |     Issue 89    |     surface adjusted wind (UK)   |     https://github.com/wmo-im/GRIB2/issues/89    |     Richard   |   pending    | 
-|     15.     |     Issue 90    |     upward UV radiation (UK)  |     https://github.com/wmo-im/GRIB2/issues/90    |     Richard   |   pending    | 
+|     15.     |     Issue 90    |     upward UV radiation (UK)  |     https://github.com/wmo-im/GRIB2/issues/90    |     Richard   |   in validation, branch will be created    | 
 |     16.     |     Issue 91   |     convective cloud level (UK)  |     https://github.com/wmo-im/GRIB2/issues/91    |     Richard   |    in validation, branch will be created   | 
 |     17.     |     Issue 93    |     publish codes for 4.2, product discipline 20 to manual  |     https://github.com/wmo-im/GRIB2/issues/93    |     Anna   |    in validation, branch will be created   | 
 |     18.     |     Issue 55    |     Question re latitudes and scanning mode in Lambert grids  |     https://github.com/wmo-im/GRIB2/issues/55    |     Abde   |   in discussion    | 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
-Team will review following proposals.
+Team reviewed following proposals.
 |     No.    |     BUFR4       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |   Issue 51    |   BUFR sequence for DAYCLI |     https://github.com/wmo-im/BUFR4/issues/51    |       Sergio           |     | 
+|     1.     |   Issue 51    |   BUFR sequence for DAYCLI |     https://github.com/wmo-im/BUFR4/issues/51    |     Sergio      |   in validation once the data width for 0-08-094 (Method used to calculate the average daily temperature) and representation of sitting classifications (code table solution) will be finalized, sample will be provided and validated by IBL and Met Office   | 
 |     2.     |   Issue 54    |   disconnect between EUMETSAT ROMSAF documentation and WMO documentation re: 0-33-039 flag table |     https://github.com/wmo-im/BUFR4/issues/54    |       Simon           |   in validation, branch will be created  | 
-|     3.     |     Issue 63    |     Proposal for new BUFR descriptor extended integrated mass density  |     https://github.com/wmo-im/BUFR4/issues/63  |     Marijana            |  to be checked if it is possible to avoid data width larger than 31 bits, in validation, branch will be created  |
-|     4.     |     Issue 64   |     New code for Volcanic sulphur dioxide  |     https://github.com/wmo-im/BUFR4/issues/64    |     Marijana        |    |
-|     5.     |     Issue 65    |     BUFR template for representation of ground based lidar observations  |     https://github.com/wmo-im/BUFR4/issues/65    |     Marijana       |    |
-|     6.     |     Issue 66   |     New BUFR descriptor and code table for Retrieval identifier  |     https://github.com/wmo-im/BUFR4/issues/66  |     Marijana            |    |
-|     7.     |     Issue 16   |     New Table D sequence for reporting observations from ocean gliders  |     https://github.com/wmo-im/BUFR4/issues/16  |     Dave            |  in validation, to be completed by May  |
-|     8.     |     Issue 55   |     non-CCITTIA5 characters in GitHub .csv file  |     https://github.com/wmo-im/BUFR4/issues/55  |     Jeff           |  in discussion  |
-|     9.     |     Issue 56   |     apparent paradox in BNF attachment for FM-94 BUFR in WMO 306 manual  |     https://github.com/wmo-im/BUFR4/issues/56  |     Jeff           |  in discussion  |
+|     3.     |     Issue 63    |     Proposal for new BUFR descriptor extended integrated mass density  |     https://github.com/wmo-im/BUFR4/issues/63  |     Marijana            |  in validation, branch will be created, sample will be provided and validated by NCEP and IBL  |
+|     4.     |     Issue 64   |     New code for Volcanic sulphur dioxide  |     https://github.com/wmo-im/BUFR4/issues/64    |     Marijana        |  in validation, branch will be created  |
+|     5.     |     Issue 65    |     BUFR template for representation of ground based lidar observations  |     https://github.com/wmo-im/BUFR4/issues/65    |     Marijana       |  spelling of wavelength will be corrected, reviewed by EUMETNET, in validation, branch will be created, sample will be provided and validated by Met Office  |
+|     6.     |     Issue 66   |     New BUFR descriptor and code table for Retrieval identifier  |     https://github.com/wmo-im/BUFR4/issues/66  |     Marijana            |  Abbreviation will be spelled out, data width will be changed, in validation, branch will be created  |
+|     7.     |     Issue 16   |     New Table D sequence for reporting observations from ocean gliders  |     https://github.com/wmo-im/BUFR4/issues/16  |     Dave            |  in validation, to be completed by May, branch will be rebased  |
+|     8.     |     Issue 55   |     non-CCITTIA5 characters in GitHub .csv file  |     https://github.com/wmo-im/BUFR4/issues/55  |     Jeff           |  in discussion, next action summarized in the issue  |
+|     9.     |     Issue 56   |     apparent paradox in BNF attachment for FM-94 BUFR in WMO 306 manual  |     https://github.com/wmo-im/BUFR4/issues/56  |     Jeff           |  Remove Note 3, in validation  |
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/1)
-Team will review following proposals.
+Team reviewed following proposals.
 |     No.    |     CCT       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |     Issue 52    |     Add new entry in Common Code Table C12 to identify Saint-Denis (Réunion) as a sub-centre for Lannion (France)  |     https://github.com/wmo-im/CCT/issues/52    |    Yann      |     |
-|     2.     |     Issue 50    |     Add new entry to Common Code Table C-5 to identify Nimbus-1 and Nimbus-2 satellite  |     https://github.com/wmo-im/CCT/issues/50    |     Marijana        |     |
-|     3.     |     Issue 51    |     Add new entries to Common Code Table C-8 to identify rescued data from Spascia  |     https://github.com/wmo-im/CCT/issues/51    |    Marijana                 |     |
-|     4.     |     Issue 53    |     New data category for Lidar (ground based) in Common Code Table C–13  |     https://github.com/wmo-im/CCT/issues/53    |    Marijana     |     |
-|     5.     |     Issue 55    |     new chemical constituents/aerosols  |     https://github.com/wmo-im/CCT/issues/55    |   Sébastien    |     |
+|     1.     |     Issue 52    |     Add new entry in Common Code Table C12 to identify Saint-Denis (Réunion) as a sub-centre for Lannion (France)  |     https://github.com/wmo-im/CCT/issues/52    |    Yann      |  will be confirmed if it is ok to drop the accent, in validation, branch will be created   |
+|     2.     |     Issue 50    |     Add new entry to Common Code Table C-5 to identify Nimbus-1 and Nimbus-2 satellite  |     https://github.com/wmo-im/CCT/issues/50    |     Marijana        | in validation, branch will be created|
+|     3.     |     Issue 51    |     Add new entries to Common Code Table C-8 to identify rescued data from Spascia  |     https://github.com/wmo-im/CCT/issues/51    |    Marijana                 |  confirmed by CGMS TF,  in validation, branch will be created  |
+|     4.     |     Issue 53    |     New data category for Lidar (ground based) in Common Code Table C–13  |     https://github.com/wmo-im/CCT/issues/53    |    Marijana     |   sub-category will be added, in validation, branch will be created  |
+|     5.     |     Issue 55    |     new chemical constituents/aerosols  |     https://github.com/wmo-im/CCT/issues/55    |   Sébastien    |   in validation, branch will be created  |
 
 ## Secretariat Updates
+Not discussed because of the time constraints.
 * FT-2021-1
    * focal point review is complete, email sent for WMO endorsement, I would like to wait about a week before creating branches for FT2021-2
 * Normalisation of notes in manual and Github
@@ -70,6 +70,7 @@ Team will review following proposals.
    * ...
 
 * Discuss options for removing the 'status' column in the tables
+Not discussed because of the time constraints.
    * last meeting ==> ACTION: let us know if your centres are using 'experimental' or if you have ideas about status management.
    * https://github.com/wmo-im/CCT/issues/49
    * https://github.com/wmo-im/GRIB2/issues/80
