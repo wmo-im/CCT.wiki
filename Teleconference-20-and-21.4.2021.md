@@ -45,7 +45,7 @@ Team reviewed following proposals.
 |     7.     |     Issue 16   |     New Table D sequence for reporting observations from ocean gliders  |     https://github.com/wmo-im/BUFR4/issues/16  |     Dave            |  in validation, to be completed by May, branch will be rebased  |
 |     8.     |     Issue 55   |     non-CCITTIA5 characters in GitHub .csv file  |     https://github.com/wmo-im/BUFR4/issues/55  |     Jeff           |  in discussion, next action summarized in the issue  |
 |     9.     |     Issue 56   |     apparent paradox in BNF attachment for FM-94 BUFR in WMO 306 manual  |     https://github.com/wmo-im/BUFR4/issues/56  |     Jeff           |  Remove Note 3, in validation  |
-### [Common Code Tables](https://github.com/wmo-im/CCT/projects/1)
+### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
 Team reviewed following proposals.
 |     No.    |     CCT       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
