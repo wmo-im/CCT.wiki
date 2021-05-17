@@ -6,6 +6,7 @@
 1. Review of GRIB proposals
 1. Review of BUFR proposals
 1. Review of Common Code Tables proposals
+1. Schedule for FT2021-2
 1. AOB
 
 ## Secretariat Updates
@@ -78,10 +79,11 @@ Team reviewed following proposals.
 
 
 ## Schedule for FT2021-2
+Is it possible to put off the deadline for validation and the meeting one week, because of the Executive Council session (June 14-25)?
 * Two 2-hour meetings to review new proposals: April 20-21
 * Two 2-hour meetings to conclude the proposals: May 18-19
-* Deadline for validation (if not completed by the meeting above): June 18
-* One additional meeting to finalize remaining issues if necessary: June 22
+* Deadline for validation (if not completed by the meeting above): June 18 -> June 25
+* One additional meeting to finalize remaining issues if necessary: June 22 -> June 29
 
 ## AOB
 
