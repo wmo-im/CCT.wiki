@@ -24,9 +24,11 @@
    * TDCF Guidance: https://community.wmo.int/activity-areas/wmo-codes/guidance
 * Discuss options for removing the 'status' column in the tables
    * last meeting ==> ACTION: let us know if your centres are using 'experimental' or if you have ideas about status management.
-   * https://github.com/wmo-im/CCT/issues/49
-   * https://github.com/wmo-im/GRIB2/issues/80
-   * https://github.com/wmo-im/BUFR4/issues/62
+   * options: A) remove status column and keep information in notes B) change status to indication deprecation only C) Do nothing 
+   * issues for tracking status/discussion 
+     * https://github.com/wmo-im/CCT/issues/49
+     * https://github.com/wmo-im/GRIB2/issues/80
+     * https://github.com/wmo-im/BUFR4/issues/62
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 Team will review following proposals.
