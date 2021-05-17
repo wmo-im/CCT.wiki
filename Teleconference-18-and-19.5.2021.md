@@ -10,22 +10,19 @@
 1. AOB
 
 ## Secretariat Updates
+* The library will publish a new version of the MoC vI.2 by mid-June with all of the amendments from FT2020-2 and FT2021-1. 
 * FT-2021-1
-   * 
+   * The amendment documents will still be a subset of the entire manual, but I will have a complete document (almost) to use as a reference until they are published. 
 * Normalisation of notes in manual and Github
-   * All GRIB2 notes from the PDF manual and the Github project for GRIB2 templates live in one document and the template CSVs with columns to reference note identifiers, code tables, and flag tables were updated.
+   * All GRIB2 notes from the PDF manual and the Github project for GRIB2 templates live in one document and the template CSVs have new columns to reference note identifiers, code tables, and flag tables were updated.
    * e.g. [notes/templateNotes.csv](https://github.com/wmo-im/GRIB2/blob/ft21-2/notes/templateNotes.csv) and [product definition template 4.40](https://github.com/wmo-im/GRIB2/blob/ft21-2/GRIB2_Template_4_40_ProductDefinitionTemplate_en.csv). 
-* Update on PDF of the whole manual with recent changes identified, but pending library publication
-* Community website updates - did not have time to discuss
+* Community website updates
    * New information on: https://community.wmo.int/amendment-processes-wis-manuals-and-guides
-   * consolidating all relevant information at: https://community.wmo.int/volume-i2
-* Pages to review for relevance
+   * Working on consolidating all relevant information at: https://community.wmo.int/volume-i2
+* I need volunteers to help review the following pages for relevance and determination of status
    * MTDCF homepage: https://community.wmo.int/activity-areas/wmo-codes/mtdcf
    * TDCF Guidance: https://community.wmo.int/activity-areas/wmo-codes/guidance
-   * ...
-
 * Discuss options for removing the 'status' column in the tables
-Not discussed because of the time constraints.
    * last meeting ==> ACTION: let us know if your centres are using 'experimental' or if you have ideas about status management.
    * https://github.com/wmo-im/CCT/issues/49
    * https://github.com/wmo-im/GRIB2/issues/80
