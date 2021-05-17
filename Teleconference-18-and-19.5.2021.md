@@ -6,12 +6,12 @@
 1. Review of GRIB proposals
 1. Review of BUFR proposals
 1. Review of Common Code Tables proposals
-1. Schedule for FT2021-2
+1. Schedule of FT2021-2
 1. AOB
 
 ## Secretariat Updates
 * FT-2021-1
-   * xxx
+   * 
 * Normalisation of notes in manual and Github
    * All GRIB2 notes from the PDF manual and the Github project for GRIB2 templates live in one document and the template CSVs with columns to reference note identifiers, code tables, and flag tables were updated.
    * e.g. [notes/templateNotes.csv](https://github.com/wmo-im/GRIB2/blob/ft21-2/notes/templateNotes.csv) and [product definition template 4.40](https://github.com/wmo-im/GRIB2/blob/ft21-2/GRIB2_Template_4_40_ProductDefinitionTemplate_en.csv). 
@@ -32,7 +32,7 @@ Not discussed because of the time constraints.
    * https://github.com/wmo-im/BUFR4/issues/62
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
-Team reviewed following proposals.
+Team will review following proposals.
 |     No.    |     GRIB2       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
 | 1. |     Issue 79    |  Discipline 4, category 2 table: code entry 8     |     https://github.com/wmo-im/GRIB2/issues/79    |  Abde                   |  in validation, branch will be created  | 
@@ -52,9 +52,9 @@ Team reviewed following proposals.
 |     15.     |     Issue 90    |     upward UV radiation (UK)  |     https://github.com/wmo-im/GRIB2/issues/90    |     Richard   |   in validation, branch will be created    | 
 |     16.     |     Issue 91   |     convective cloud level (UK)  |     https://github.com/wmo-im/GRIB2/issues/91    |     Richard   |    in validation, branch will be created   | 
 |     17.     |     Issue 93    |     publish codes for 4.2, product discipline 20 to manual  |     https://github.com/wmo-im/GRIB2/issues/93    |     Anna   |    in validation, branch will be created   | 
-|     18.     |     Issue 55    |     Question re latitudes and scanning mode in Lambert grids  |     https://github.com/wmo-im/GRIB2/issues/55    |     Abde   |   in discussion    | 
+
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
-Team reviewed following proposals.
+Team will review following proposals.
 |     No.    |     BUFR4       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
 |     1.     |   Issue 51    |   BUFR sequence for DAYCLI |     https://github.com/wmo-im/BUFR4/issues/51    |     Sergio      |   in validation once the data width for 0-08-094 (Method used to calculate the average daily temperature) and representation of sitting classifications (code table solution) will be finalized, sample will be provided and validated by IBL and Met Office   | 
@@ -67,7 +67,7 @@ Team reviewed following proposals.
 |     8.     |     Issue 55   |     non-CCITTIA5 characters in GitHub .csv file  |     https://github.com/wmo-im/BUFR4/issues/55  |     Jeff           |  in discussion, next action summarized in the issue  |
 |     9.     |     Issue 56   |     apparent paradox in BNF attachment for FM-94 BUFR in WMO 306 manual  |     https://github.com/wmo-im/BUFR4/issues/56  |     Jeff           |  Remove Note 3, in validation  |
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
-Team reviewed following proposals.
+Team will review following proposals.
 |     No.    |     CCT       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
 |     1.     |     Issue 52    |     Add new entry in Common Code Table C12 to identify Saint-Denis (Réunion) as a sub-centre for Lannion (France)  |     https://github.com/wmo-im/CCT/issues/52    |    Yann      |  will be confirmed if it is ok to drop the accent, in validation, branch will be created   |
