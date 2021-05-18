@@ -95,21 +95,21 @@ Is it possible to put off the deadline for validation and the meeting one week, 
 # List of participants
 |No.   |  Name |  Agency | May. 18 | May. 19 |
 |---|---|---|---|---|
-| 1 | Jitsuko HASEGAWA  |  JMA |  |  |
-| 2 | Enrico FUCILE  | WMO Secretariat  |  |  |
-| 3 | Abderrazak LEMKHENTER| Météo Maroc  |  |  |
-| 4 | Fang ZHAO | CMA  |  |  |
-| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  |  |
-| 6 | Tom KRALIDIS |  Environment and Climate Change Canada |  |  |
-| 7 | Jeffrey ATOR  | NOAA  |  |  |
-| 8 | Sibylle KREBBER  |  DWD |  |  |
-| 9 | Richard WEEDON  | Met office  |  |  |
-| 10 | Sébastien VILLAUME |  ECMWF |  |  |
-| 11 | Marijana CREPULJA  | ECMWF  |  |  |
-| 12 | Simon Stuart ELLIOTT   |  EUMETSAT |  |  |
-| 13 | Marian MAJAN   | HMEI |  |  |
-| 14 | David Berry | NOC  |  |  |
+| 1 | Jitsuko HASEGAWA  |  JMA | X |  |
+| 2 | Enrico FUCILE  | WMO Secretariat  | X |  |
+| 3 | Abderrazak LEMKHENTER| Météo Maroc  | X |  |
+| 4 | Fang ZHAO | CMA  | X |  |
+| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | X |  |
+| 6 | Tom KRALIDIS |  Environment and Climate Change Canada | X |  |
+| 7 | Jeffrey ATOR  | NOAA  | X |  |
+| 8 | Sibylle KREBBER  |  DWD | X |  |
+| 9 | Richard WEEDON  | Met office  | X |  |
+| 10 | Sébastien VILLAUME |  ECMWF | X |  |
+| 11 | Marijana CREPULJA  | ECMWF  | X |  |
+| 12 | Simon Stuart ELLIOTT   |  EUMETSAT | X |  |
+| 13 | Marian MAJAN   | HMEI | X |  |
+| 14 | David Berry | NOC  | X |  |
 | 15 | Denis STUBER | France, ET-DRC  |  |  |
 | 16 | Christina Lief | USA, ET-DRC  |  |  |
-| 17 | Anna MILAN  | WMO Secretariat  |  |  |
-| 18 | Xiaoxia CHEN  | WMO Secretariat |  |  |
+| 17 | Anna MILAN  | WMO Secretariat  | X |  |
+| 18 | Xiaoxia CHEN  | WMO Secretariat | X |  |
