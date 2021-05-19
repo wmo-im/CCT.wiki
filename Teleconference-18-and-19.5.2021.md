@@ -87,7 +87,7 @@ Team will review following proposals.
 Is it possible to put off the deadline for validation and the meeting one week, because of the Executive Council session (June 14-25)?
 * Two 2-hour meetings to review new proposals: April 20-21
 * Two 2-hour meetings to conclude the proposals: May 18-19
-* Deadline for validation (if not completed by the meeting above): June 18 -> June 25
+* Deadline for validation (if not completed by the meeting above): June 18 -> June 24
 * One additional meeting to finalize remaining issues if necessary: June 22 -> June 29
 
 ## AOB
