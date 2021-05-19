@@ -13,7 +13,7 @@
 ## Secretariat Updates
 * The library will publish a new version of the MoC vI.2 by mid-June with all of the amendments from FT2020-2 and FT2021-1. 
 * FT-2021-2
-   * The amendment documents will still be a subset of the entire manual, but I will have an complete document (almost) to use as a reference until they are published. 
+   * The amendment documents will still be a subset of the entire manual, but I will have an almost complete document to use as a reference until they are published. 
 * Normalisation of notes in manual and Github
    * All GRIB2 notes from the PDF manual and the Github project for GRIB2 templates live in one document and the template CSVs have new columns to reference note identifiers, code tables, and flag tables were updated.
    * e.g. [notes/templateNotes.csv](https://github.com/wmo-im/GRIB2/blob/ft21-2/notes/templateNotes.csv) and [product definition template 
