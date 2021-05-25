@@ -1,14 +1,17 @@
 # ET-Data/TT-TDCF
-* [Teleconference 18 & 19 May 2021](https://github.com/wmo-im/CCT/wiki/Teleconference-18-and-19.5.2021)
-* [Teleconference 20 & 21 April 2021](https://github.com/wmo-im/CCT/wiki/Teleconference-20-and-21.4.2021)
-* [Teleconference 16 March 2021](https://github.com/wmo-im/CCT/wiki/Teleconference-16.3.2021)
-* [Teleconference 28 January 2021](https://github.com/wmo-im/CCT/wiki/Teleconference-28.1.2021)
-* [Teleconference 9 & 10 November 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-9-and-10.12.2020)
-* [Teleconference 3 & 4 November 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-3-and-4.11.2020)
-* [Teleconference 6 October 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-6.10.2020)
+
+*   [Teleconference 18 & 19 May 2021](https://github.com/wmo-im/CCT/wiki/Teleconference-18-and-19.5.2021)
+*   [Teleconference 20 & 21 April 2021](https://github.com/wmo-im/CCT/wiki/Teleconference-20-and-21.4.2021)
+*   [Teleconference 16 March 2021](https://github.com/wmo-im/CCT/wiki/Teleconference-16.3.2021)
+*   [Teleconference 28 January 2021](https://github.com/wmo-im/CCT/wiki/Teleconference-28.1.2021)
+*   [Teleconference 9 & 10 December 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-9-and-10.12.2020)
+*   [Teleconference 3 & 4 November 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-3-and-4.11.2020)
+*   [Teleconference 6 October 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-6.10.2020)
+
 # IPET-CM
-* [Teleconference 8 July 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-8.7.2020)
-* [Teleconference 22 June 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-22.6.2020)
-* [Teleconference 7 May 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-7.5.2020)
-* [Teleconference 30 April 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-30.4.2020)
-* [Teleconference 30 March 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-30.3.2020)
+
+*   [Teleconference 8 July 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-8.7.2020)
+*   [Teleconference 22 June 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-22.6.2020)
+*   [Teleconference 7 May 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-7.5.2020)
+*   [Teleconference 30 April 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-30.4.2020)
+*   [Teleconference 30 March 2020](https://github.com/wmo-im/CCT/wiki/Teleconference-30.3.2020)
