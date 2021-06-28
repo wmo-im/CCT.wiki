@@ -10,8 +10,10 @@
 1. AOB
 
 ## Secretariat Updates
-* XXX
-* XXX
+* Vol I.2 is republished in English and includes all amendments from FT2020-2 and FT2021-2. (other languages will be republished soon)
+* new email groups (https://groups.wmo.int/)
+  * et-data@groups.wmo.int
+  * tt-tdcf@groups.wmo.int
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 Team will review following proposals. Finalized issues will not be discussed unless a request is made. Issues indicated by "Finalized (new)" were added and approved after the meeting, dealing with only editorial corrections/changes.
