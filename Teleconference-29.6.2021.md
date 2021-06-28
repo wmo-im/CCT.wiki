@@ -80,12 +80,15 @@ Team will review following proposals. Finalized issues will not be discussed unl
 
 ## Schedule for FT2022-1
 The schedule for FT2022-1 is under discussion between Chair and the Secretariat.
-* One 1.5 hour meeting to confirm schedule: 
-* Deadline for submission of proposals: 
-* Two 2-hour meetings to review new proposals: 
-* Two 2-hour meetings to conclude the proposals: 
-* Deadline for validation (if not completed by the meeting above): 
-* One additional meeting to finalize remaining issues: 
+* One 1.5 hour meeting to confirm schedule: September 14
+* Deadline for submission of proposals: September 30
+* Two 2-hour meetings to review new proposals: October 5-6
+* Two 2-hour meetings to conclude the proposals: November 9-10
+* Deadline for validation (if not completed by the meeting above): December 11
+* One additional meeting to finalize remaining issues if necessary: December 14
+* National Focal Point review: mid-January
+* WMO adoption process: mid-March
+* Codes are officially operational: mid-May
 
 ## AOB
 
