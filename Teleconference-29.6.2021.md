@@ -106,7 +106,7 @@ The schedule for FT2022-1 is under discussion between Chair and the Secretariat.
 | 9 | Richard WEEDON  | Met office  | X |
 | 10 | Sébastien VILLAUME |  ECMWF | X | 
 | 11 | Marijana CREPULJA  | ECMWF  | X | 
-| 12 | Simon Stuart ELLIOTT   |  EUMETSAT |  | 
+| 12 | Simon Stuart ELLIOTT   |  EUMETSAT | X | 
 | 13 | Marian MAJAN   | HMEI |  | 
 | 14 | David Berry | NOC  | X | 
 | 15 | Denis STUBER | France, ET-DRC  |  | 
