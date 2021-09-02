@@ -86,8 +86,5 @@ The list of issues proposed so far, divided into substantial ones and those with
 | 11 | Marijana CREPULJA  | ECMWF  |  | 
 | 12 | Simon Stuart ELLIOTT   |  EUMETSAT |  | 
 | 13 | Marian MAJAN   | HMEI |  | 
-| 14 | David Berry | NOC  |  | 
-| 15 | Denis STUBER | France, ET-DRC  |  | 
-| 16 | Christina Lief | USA, ET-DRC  |  | 
-| 17 | Anna MILAN  | WMO Secretariat  |  | 
-| 18 | Xiaoxia CHEN  | WMO Secretariat |  | 
+| 14 | Anna MILAN  | WMO Secretariat  |  | 
+| 15 | Xiaoxia CHEN  | WMO Secretariat |  | 
