@@ -26,7 +26,6 @@
 * XXX
 
 ## Updates on specific activities
-* GRIB edition 3: status update from ECMWF
 * DAYCLI BUFR sequence: status update
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
