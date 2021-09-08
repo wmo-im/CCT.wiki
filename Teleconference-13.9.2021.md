@@ -58,6 +58,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
 |     No.    |     CCT       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|    1.     |     Issue 63   |     Add new entries to C-5 to identify HY-2D, FY-3E and FY-4B satellites of China  |     https://github.com/wmo-im/CCT/issues/63    |    Fang      |    |
 |    E 1.     |     Issue 61   |     Correction of spelling: milimetre in C08.csv  |     https://github.com/wmo-im/CCT/issues/61    |    Anna      |  Correction will be made both in PDF and CSV, branch will be created  |
 
 ## Recommended practice of Github issue management
