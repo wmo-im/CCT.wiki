@@ -23,7 +23,7 @@
 
 ## Secretariat Updates
 * Standard development for uncrewed aircraft observations: new activity
-* XXX
+* Normalization of notes (Anna)
 
 ## Updates on specific activities
 * DAYCLI BUFR sequence: status update
