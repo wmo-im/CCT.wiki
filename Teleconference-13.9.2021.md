@@ -23,6 +23,7 @@
 
 ## Secretariat Updates
 * Standard development for uncrewed aircraft observations: new activity (deferred)
+   * (EF) the 2nd meeting will take place tomorrow and (MK) they will use marine trajectories in NetCDF as a starting point and they will take a look at what needs to be represented in BUFR (EF) don't think there will be a need for Fast-Track right now. It would be good if Marijana could provide updates as it progresses. 
 * MoC draft available at https://community.wmo.int/activity-areas/wis/wis-manuals
 * Normalization of notes
      * GRIB: https://github.com/wmo-im/GRIB2/issues/97
@@ -32,6 +33,7 @@
 
 ## Updates on specific activities
 * DAYCLI BUFR sequence: status update
+  * (JH) this was deferred to this FT cycle. the latest sequence is in the GitHub issue. the precision of the time period has changed and they are now producing some sample data from real data for validation. (SF) there is a sample available on the issue as a start. There was a discussion about whether the time should be local or UTC. After checking with current practices, it was determined to use UTC. 
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
@@ -82,7 +84,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 |No.   |  Name |  Agency | Sep. 13 |
 |---|---|---|---|
 | 1 | Jitsuko HASEGAWA  |  JMA | X | 
-| 2 | Enrico FUCILE  | WMO Secretariat  |  | 
+| 2 | Enrico FUCILE  | WMO Secretariat  | X | 
 | 3 | Abderrazak LEMKHENTER| Météo Maroc  | X |
 | 4 | Fang ZHAO | CMA  | X | 
 | 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  X |
