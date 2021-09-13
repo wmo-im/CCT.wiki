@@ -13,8 +13,8 @@
 ## Schedule for FT2022-1
 * One 2-hour meeting to confirm schedule: September 13
 * Deadline for submission of proposals: September 30
-* Two 2-hour meetings to review new proposals: October 5-6
-* Two 2-hour meetings to conclude the proposals: November 9-10
+* Two 2-hour meetings to review new proposals: October 5-6, 12-14 UTC
+* Two 2-hour meetings to conclude the proposals: November 9-10, 12-14 UTC
 * Deadline for validation (if not completed by the meeting above): December 11
 * One additional meeting to finalize remaining issues if necessary: December 14
 * National Focal Point review: mid-January 2022
