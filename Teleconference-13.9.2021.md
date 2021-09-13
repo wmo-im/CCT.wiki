@@ -71,7 +71,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 ## AOB
 
 # List of participants
-|No.   |  Name |  Agency | June 29 |
+|No.   |  Name |  Agency | Sep. 13 |
 |---|---|---|---|
 | 1 | Jitsuko HASEGAWA  |  JMA |  | 
 | 2 | Enrico FUCILE  | WMO Secretariat  |  | 
