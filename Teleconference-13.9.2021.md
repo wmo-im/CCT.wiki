@@ -23,8 +23,12 @@
 
 ## Secretariat Updates
 * Standard development for uncrewed aircraft observations: new activity (deferred)
-* Normalization of notes
 * MoC draft available at https://community.wmo.int/activity-areas/wis/wis-manuals
+* Normalization of notes
+     * GRIB: https://github.com/wmo-im/GRIB2/issues/97
+     * BUFR: https://github.com/wmo-im/BUFR4/issues/74
+     * CCT: https://github.com/wmo-im/CCT/issues/58
+
 
 ## Updates on specific activities
 * DAYCLI BUFR sequence: status update
