@@ -37,39 +37,37 @@
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
-|     No.    |     GRIB2       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
-|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |     Issue 89    |     surface adjusted wind (UK)   |     https://github.com/wmo-im/GRIB2/issues/89    |     Richard   |   pending  | 
-|     2.     |     Issue 106   |    code table 4.2: new hydrological parameters, part 2  |     https://github.com/wmo-im/GRIB2/issues/106    |    Sébastien   |   Reviewd by hydrological experts  | 
-|     3.     |     Issue 108    |     Convective lightning potential index   |     https://github.com/wmo-im/GRIB2/issues/108    |     Sibylle   |   Checking status   | 
-|   4.  |     Issue 109    |  code table 4.2 height (agl) and altitude (amsl) disambiguation     |     https://github.com/wmo-im/GRIB2/issues/109    |  Mark     |    | 
-|  5.  |     Issue 110    |  Code Table 4.201: changing entry 0 "reserved" to "no precipitation/none"   |     https://github.com/wmo-im/GRIB2/issues/110    |   Sébastien                 |    |
-|    E 1.     |     Issue 113    |     Fix Typo in PDT 4.53 and 4.54  |     https://github.com/wmo-im/GRIB2/issues/113    |     Anna      |      Only CSV?,  branch will be created    |
-|     E 2.    |     Issue 115    |     Fix typo in Code Table 4.246  |     https://github.com/wmo-im/GRIB2/issues/115    |      Anna   |  Only CSV, branch will be created |
-|     E 3.     |     Issue 116    |     unit of vorticity in code table 3.15 |     https://github.com/wmo-im/GRIB2/issues/116    |     Anna   | Both PDF and CSV, branch will be created    |           
-|     E. 4    |     Issue 117    |     fix code table 4.248 formatting  |     https://github.com/wmo-im/GRIB2/issues/117    |     Anna   |   Only CSV, branch will be created   |  
+|     No.    |     GRIB2       |     Issue                                                                            |     Assignee                  |     Status                                                                     |
+|------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     1.     |    [Issue 89](https://github.com/wmo-im/GRIB2/issues/89)    |     surface adjusted wind (UK)   |      Richard   |   pending  | 
+|     2.     |     [Issue 106](https://github.com/wmo-im/GRIB2/issues/106)|    code table 4.2: new hydrological parameters, part 2  |   Sébastien   |   Reviewd by hydrological experts  | 
+|     3.     |     [Issue 108](https://github.com/wmo-im/GRIB2/issues/108)    |     Convective lightning potential index   |     Sibylle   |   Checking status   | 
+|   4.  |    [Issue 109](https://github.com/wmo-im/GRIB2/issues/109)    |  code table 4.2 height (agl) and altitude (amsl) disambiguation     |    Mark     |    | 
+|  5.  |     [Issue 110](https://github.com/wmo-im/GRIB2/issues/110)    |  Code Table 4.201: changing entry 0 "reserved" to "no precipitation/none"   |    Sébastien                 |    |
+|    E 1.     |    [Issue 113](https://github.com/wmo-im/GRIB2/issues/113)    |     Fix Typo in PDT 4.53 and 4.54  |     Anna      |      Only CSV?,  branch will be created    |
+|     E 2.    |    [Issue 115](https://github.com/wmo-im/GRIB2/issues/115)    |     Fix typo in Code Table 4.246  |     Anna   |  Only CSV, branch will be created |
+|     E 3.     |     [Issue 116](https://github.com/wmo-im/GRIB2/issues/116)    |     unit of vorticity in code table 3.15 |       Anna   | Both PDF and CSV, branch will be created    |           
+|     E. 4    |   [Issue 117](https://github.com/wmo-im/GRIB2/issues/117)    |     fix code table 4.248 formatting  |     Anna   |   Only CSV, branch will be created   |  
 
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
-|     No.    |     BUFR4       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
-|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |   Issue 51    |   BUFR sequence for DAYCLI |     https://github.com/wmo-im/BUFR4/issues/51    |     Sergio      |   Checking format using sample data.  | 
-|     2.     |   Issue 78    |  Proposal for BUFRCREX_CodeFlag_en_40.csv |     https://github.com/wmo-im/BUFR4/issues/78    |    Daniel      |    | 
-|     3.     |   Issue 83    |  New entries of Code Table 0 01 036 (UK) |     https://github.com/wmo-im/BUFR4/issues/83    |    Anna      |    | 
-|     4.     |   Issue 85    |  New BUFR template for the GIIRS (Geostationary Interferometric Infrared Sounder) observations |     https://github.com/wmo-im/BUFR4/issues/85    |    Marijana      |    | 
-|     E 1.     |     Issue 80    |     CodeFlag 031031 is missing EntryName value  |     https://github.com/wmo-im/BUFR4/issues/80    |     Anna       |   |
-
+|     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |     Status                                                                     |
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     1.     |   [Issue 51](https://github.com/wmo-im/BUFR4/issues/51)    |   BUFR sequence for DAYCLI |        Sergio      |   Checking format using sample data.  | 
+|     2.     |   [Issue 78](https://github.com/wmo-im/BUFR4/issues/78)|  Proposal for BUFRCREX_CodeFlag_en_40.csv |     Daniel      |    | 
+|     3.     |   [Issue 83](https://github.com/wmo-im/BUFR4/issues/83)    |  New entries of Code Table 0 01 036 (UK) |        Anna      |    | 
+|     4.     |   [Issue 85](https://github.com/wmo-im/BUFR4/issues/85)    |  New BUFR template for the GIIRS (Geostationary Interferometric Infrared Sounder) observations |    Marijana      |    | 
+|     E 1.     |     [Issue 80](https://github.com/wmo-im/BUFR4/issues/80)    |     CodeFlag 031031 is missing EntryName value  |   Anna       |   |
 
 
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
-|     No.    |     CCT       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
-|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|    1.     |     Issue 63   |     Add new entries to C-5 to identify HY-2D, FY-3E and FY-4B satellites of China  |     https://github.com/wmo-im/CCT/issues/63    |    Fang      |    |
-|    2.     |     Issue 64   |     Add a new entry to C-2 for radiosonde of China  |     https://github.com/wmo-im/CCT/issues/64    |    Fang      |    |
-|    4.     |     Issue 64  |     new entry for radiosonde|     https://github.com/wmo-im/CCT/issues/64    |    Fang      |    |
-|    E 1.     |     Issue 61   |     Correction of spelling: milimetre in C08.csv  |     https://github.com/wmo-im/CCT/issues/61    |    Anna      |  Correction will be made both in PDF and CSV, branch will be created  |
+|     No.    |     CCT       |     Issue                                                                                                                                                 |     Assignee                  |     Status                                                                     |
+|------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|    1.     |     [Issue 63](https://github.com/wmo-im/CCT/issues/63)   |     Add new entries to C-5 to identify HY-2D, FY-3E and FY-4B satellites of China  |        Fang      |    |
+|    2.     |     [Issue 64](https://github.com/wmo-im/CCT/issues/64)   |     Add a new entry to C-2 for radiosonde of China  |        Fang      |    |
+|    E 1.     |     [Issue 61](https://github.com/wmo-im/CCT/issues/61)   |     Correction of spelling: milimetre in C08.csv  |        Anna      |  Correction will be made both in PDF and CSV, branch will be created  |
 
 
 ## Recommended practice of Github issue management
@@ -80,6 +78,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 
 
 ## AOB
+* A seminar on weather radar will be held September 27 and 29, an invitation will be sent to TT members.
 
 # List of participants
 |No.   |  Name |  Agency | Sep. 13 |
