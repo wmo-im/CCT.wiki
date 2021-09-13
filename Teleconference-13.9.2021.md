@@ -22,8 +22,9 @@
 * Codes are officially operational: mid-May 2022
 
 ## Secretariat Updates
-* Standard development for uncrewed aircraft observations: new activity
-* Normalization of notes (Anna)
+* Standard development for uncrewed aircraft observations: new activity (deferred)
+* Normalization of notes
+* MoC draft available at https://community.wmo.int/activity-areas/wis/wis-manuals
 
 ## Updates on specific activities
 * DAYCLI BUFR sequence: status update
