@@ -68,8 +68,9 @@ The list of issues proposed so far, divided into substantial ones and those with
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
 |    1.     |     Issue 63   |     Add new entries to C-5 to identify HY-2D, FY-3E and FY-4B satellites of China  |     https://github.com/wmo-im/CCT/issues/63    |    Fang      |    |
 |    2.     |     Issue 64   |     Add a new entry to C-2 for radiosonde of China  |     https://github.com/wmo-im/CCT/issues/64    |    Fang      |    |
-|    3.     |     Issue 61   |     Correction of spelling: milimetre in C08.csv  |     https://github.com/wmo-im/CCT/issues/61    |    Anna      |  Correction will be made both in PDF and CSV, branch will be created  |
 |    4.     |     Issue 64  |     new entry for radiosonde|     https://github.com/wmo-im/CCT/issues/64    |    Fang      |    |
+|    E 1.     |     Issue 61   |     Correction of spelling: milimetre in C08.csv  |     https://github.com/wmo-im/CCT/issues/61    |    Anna      |  Correction will be made both in PDF and CSV, branch will be created  |
+
 
 ## Recommended practice of Github issue management
 * When a new proposal (issue) is created, the issue is generally assigned to the person who makes the proposal and put in "submitted" status.
