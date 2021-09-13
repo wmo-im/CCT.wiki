@@ -59,13 +59,15 @@ The list of issues proposed so far, divided into substantial ones and those with
 |     E 1.     |     Issue 80    |     CodeFlag 031031 is missing EntryName value  |     https://github.com/wmo-im/BUFR4/issues/80    |     Anna       |   |
 
 
+
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
 |     No.    |     CCT       |     Issue                                                                                                          |     Link                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
 |    1.     |     Issue 63   |     Add new entries to C-5 to identify HY-2D, FY-3E and FY-4B satellites of China  |     https://github.com/wmo-im/CCT/issues/63    |    Fang      |    |
 |    2.     |     Issue 64   |     Add a new entry to C-2 for radiosonde of China  |     https://github.com/wmo-im/CCT/issues/64    |    Fang      |    |
-|    E 1.     |     Issue 61   |     Correction of spelling: milimetre in C08.csv  |     https://github.com/wmo-im/CCT/issues/61    |    Anna      |  Correction will be made both in PDF and CSV, branch will be created  |
+|    3.     |     Issue 61   |     Correction of spelling: milimetre in C08.csv  |     https://github.com/wmo-im/CCT/issues/61    |    Anna      |  Correction will be made both in PDF and CSV, branch will be created  |
+|    4.     |     Issue 64  |     new entry for radiosonde|     https://github.com/wmo-im/CCT/issues/64    |    Fang      |    |
 
 ## Recommended practice of Github issue management
 * When a new proposal (issue) is created, the issue is generally assigned to the person who makes the proposal and put in "submitted" status.
@@ -79,7 +81,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 # List of participants
 |No.   |  Name |  Agency | Sep. 13 |
 |---|---|---|---|
-| 1 | Jitsuko HASEGAWA  |  JMA |  | 
+| 1 | Jitsuko HASEGAWA  |  JMA | X | 
 | 2 | Enrico FUCILE  | WMO Secretariat  |  | 
 | 3 | Abderrazak LEMKHENTER| Météo Maroc  |  |
 | 4 | Fang ZHAO | CMA  |  | 
