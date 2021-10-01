@@ -11,8 +11,7 @@
 1. AOB
 
 ## Secretariat Updates
-* XXX
-* XXX
+* Overview of notes (anna)
 
 ## Updates on specific activities
 * Standard development for uncrewed aircraft observations: new activity
