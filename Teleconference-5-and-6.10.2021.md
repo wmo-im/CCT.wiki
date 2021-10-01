@@ -27,7 +27,8 @@ The list of issues proposed so far, divided into substantial ones and those with
 |   4.  |    [Issue 109](https://github.com/wmo-im/GRIB2/issues/109)    |  Code table 4.2 height (agl) and altitude (amsl) disambiguation     |    Mark     |    | 
 |  5.  |     [Issue 110](https://github.com/wmo-im/GRIB2/issues/110)    |  Code Table 4.201: changing entry 0 "reserved" to "no precipitation/none"   |    Sébastien                 |    |
 |  6.  |     [Issue 118](https://github.com/wmo-im/GRIB2/issues/118)    |  Normalize template notes questions  |    Anna, to be added                |    |
-|  7.  |     [Issue 119](https://github.com/wmo-im/GRIB2/issues/119)    |  Code table 4.2: New parameters for thermal discomfort indexes  |    Sebastien                |    |
+|  7.  |     [Issue 119](https://github.com/wmo-im/GRIB2/issues/119)    |  Code table 4.2: New parameters for thermal discomfort indexes  |    Sébastien                |    |
+|  8.  |     [Issue 121](https://github.com/wmo-im/GRIB2/issues/121)    |  Add new wave parameters to code table 4.2  |    Sébastien                |    |
 |    E 1.     |    [Issue 113](https://github.com/wmo-im/GRIB2/issues/113)    |     Fix Typo in PDT 4.53 and 4.54  |     Anna      |      Only CSV?,  branch will be created    |
 |    E 2.    |    [Issue 115](https://github.com/wmo-im/GRIB2/issues/115)    |     Fix typo in Code Table 4.246  |     Anna   |  Only CSV, branch will be created |
 |  E 3.     |     [Issue 116](https://github.com/wmo-im/GRIB2/issues/116)    |     Unit of vorticity in code table 3.15 |       Anna   | Both PDF and CSV, branch will be created    |           
