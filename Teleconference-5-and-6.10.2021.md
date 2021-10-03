@@ -48,6 +48,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 |     6.     |   [Issue 89](https://github.com/wmo-im/BUFR4/issues/89)    |  Proposal for BUFRCREX_TableB_en_15.csv, change reference value for 0 08 083 |   Sybille   |    | 
 |     7.     |   [Issue 90](https://github.com/wmo-im/BUFR4/issues/90)    |  New BUFR template for cloud radar observations and new descriptors table B class 21 |   Marijana   |    | 
 |     8.     |   [Issue 91](https://github.com/wmo-im/BUFR4/issues/91)    |  New BUFR template for cloud and aerosol observations from satellite lidar |   Marijana   |    | 
+|     9.     |   [Issue 92](https://github.com/wmo-im/BUFR4/issues/92)    |  Proposal for Code Table 0-02-020, Satellite classification |  Simon   |    | 
 |     E 1.     |     [Issue 80](https://github.com/wmo-im/BUFR4/issues/80)    |     CodeFlag 031031 is missing EntryName value  |   Anna       |   |
 
 
@@ -60,6 +61,8 @@ The list of issues proposed so far, divided into substantial ones and those with
 |    3.     |     [Issue 65](https://github.com/wmo-im/CCT/issues/65)   |     Add new entries in C-14 for Tellurium 131 and Neodymium 137  |       Sybille      |    |
 |    4.     |     [Issue 66](https://github.com/wmo-im/CCT/issues/66)   |     Add new Centre in C-11  |        Sebastien     |    |
 |    5.     |     [Issue 67](https://github.com/wmo-im/CCT/issues/67)   |     Add new entry to Common Code Table C-8 for SWIM instrument on CFOSAT |       Simon      |    |
+|    6.     |     [Issue 68](https://github.com/wmo-im/CCT/issues/68)   |     New entries needed in Common Code Table C-5 for EUMETSAT satellites |       Simon      |    |
+|    7.     |     [Issue 69](https://github.com/wmo-im/CCT/issues/69)   |     Add new entry to Common Code Table C-8 for Meteosat Third Generation (MTG) instruments |      Simon      |    |
 |    E 1.     |     [Issue 61](https://github.com/wmo-im/CCT/issues/61)   |     Correction of spelling: milimetre in C08.csv  |        Anna      |  Correction will be made both in PDF and CSV, branch will be created  |
 
 ## Recommended practice of Github issue management
