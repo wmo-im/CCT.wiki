@@ -12,6 +12,10 @@
 
 ## Secretariat Updates
 * Overview of notes (anna)
+  * https://github.com/wmo-im/CCT/issues/58
+  * https://github.com/wmo-im/GRIB2/issues/98
+  * https://github.com/wmo-im/GRIB2/issues/118
+  * https://github.com/wmo-im/BUFR4/issues/74
 
 ## Updates on specific activities
 * Standard development for uncrewed aircraft observations: new activity
