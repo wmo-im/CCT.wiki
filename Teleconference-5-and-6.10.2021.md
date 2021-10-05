@@ -68,8 +68,8 @@ The list of issues proposed so far, divided into substantial ones and those with
 |    4.     |     [Issue 66](https://github.com/wmo-im/CCT/issues/66)   |     Add new Centre in C-11  |        Sebastien     |    |
 |    5.     |     [Issue 67](https://github.com/wmo-im/CCT/issues/67)   |     Add new entry to Common Code Table C-8 for SWIM instrument on CFOSAT |       Simon      | branch to be created   |
 |    6.     |     [Issue 68](https://github.com/wmo-im/CCT/issues/68)   |     New entries needed in Common Code Table C-5 for EUMETSAT satellites |       Simon      | branch to be created   |
-|    7.     |     [Issue 69](https://github.com/wmo-im/CCT/issues/69)   |     Add new entry to Common Code Table C-8 for Meteosat Third Generation (MTG) instruments |      Simon      |    |
-|    7.     |     [Issue 70](https://github.com/wmo-im/CCT/issues/70)   |     Add new entry to Common Code Table C-8 for Metop Second Generation (Metop-SG) instruments |      Simon      |    |
+|    7.     |     [Issue 69](https://github.com/wmo-im/CCT/issues/69)   |     Add new entry to Common Code Table C-8 for Meteosat Third Generation (MTG) instruments |      Simon      | branch to be created   |
+|    7.     |     [Issue 70](https://github.com/wmo-im/CCT/issues/70)   |     Add new entry to Common Code Table C-8 for Metop Second Generation (Metop-SG) instruments |      Simon      | branch to be created   |
 |    E 1.     |     [Issue 61](https://github.com/wmo-im/CCT/issues/61)   |     Correction of spelling: milimetre in C08.csv  |        Anna      |  Correction will be made both in PDF and CSV, branch will be created  |
 
 ## Recommended practice of Github issue management
