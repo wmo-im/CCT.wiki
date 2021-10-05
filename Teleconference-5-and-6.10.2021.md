@@ -18,7 +18,8 @@
   * https://github.com/wmo-im/BUFR4/issues/74
 
 ## Updates on specific activities
-* Standard development for uncrewed aircraft observations: new activity - Dean Lockett (WMO)
+* Standard development for Uncrewed Aircraft Systems (UAS): new activity - Dean Lockett (WMO)
+  * Dean presented on UAS: this activity comes through an approval by WMO Infrastructure Commission and limitation is use of airspace; outcome from workshop in 2019 was to work towards a demonstration of the systems and their potential contribution to meteorology and to develop the terms of reference for this campaign; the demo will start in 2023; https://community.wmo.int/uas-demonstration; they are working on developing UAS data representation with CF-NetCDF format initially and then translate to BUFR representation from NetCDF. (Jitsuko) Is there an expert team on the demo team? (Dean) there is an ad-hoc sub-group under the JET-ABO to develop the standard formats and there is a WMO committee for organizing the campaign. (Jitsuko) Mariana and Simon can propose these formats to the ET-Data Task Teams, probably next year. (Simon) the approach could be similar to the CF-NetCDF profile for weather radar data (for the NetCDF data format); (Dean) the campaign doesn't require fully adopted data formats to move forward.     
 * DAYCLI BUFR sequence: status update
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
