@@ -21,7 +21,7 @@
 * Standard development for Uncrewed Aircraft Systems (UAS): new activity - Dean Lockett (WMO)
   * Dean presented on UAS: this activity comes through an approval by WMO Infrastructure Commission and limitation is use of airspace; outcome from workshop in 2019 was to work towards a demonstration of the systems and their potential contribution to meteorology and to develop the terms of reference for this campaign; the demo will start in 2023; https://community.wmo.int/uas-demonstration; they are working on developing UAS data representation with CF-NetCDF format initially and then translate to BUFR representation from NetCDF. (Jitsuko) Is there an expert team on the demo team? (Dean) there is an ad-hoc sub-group under the JET-ABO to develop the standard formats and there is a WMO committee for organizing the campaign. (Jitsuko) Mariana and Simon can propose these formats to the ET-Data Task Teams, probably next year. (Simon) the approach could be similar to the CF-NetCDF profile for weather radar data (for the NetCDF data format); (Dean) the campaign doesn't require fully adopted data formats to move forward.     
 * DAYCLI BUFR sequence: status update 
-  ** (Jitsuko) Sergio provided some sample data, doing final checking of the time period approach to make sure that the proposed sequence can represent all of the existing practices and hopefully this can be approved during FT2022-1. (Sergio) testing with software and also asking for extra samples for the check. (Jitsuko) The branch needs to be updated as soon as possible to reflect latest decisions for decoding.
+  * (Jitsuko) Sergio provided some sample data, doing final checking of the time period approach to make sure that the proposed sequence can represent all of the existing practices and hopefully this can be approved during FT2022-1. (Sergio) testing with software and also asking for extra samples for the check. (Jitsuko) The branch needs to be updated as soon as possible to reflect latest decisions for decoding.
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
@@ -46,10 +46,10 @@ The list of issues proposed so far, divided into substantial ones and those with
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |   [Issue 51](https://github.com/wmo-im/BUFR4/issues/51)    |   BUFR sequence for DAYCLI |        Sergio      |   Checking format using sample data.  | 
-|     2.     |   [Issue 78](https://github.com/wmo-im/BUFR4/issues/78)|  Proposal for BUFRCREX_CodeFlag_en_40.csv |     Daniel      |    | 
-|     3.     |   [Issue 83](https://github.com/wmo-im/BUFR4/issues/83)    |  New entries of Code Table 0 01 036 (UK) |        Anna      |    | 
-|     4.     |   [Issue 85](https://github.com/wmo-im/BUFR4/issues/85)    |  New BUFR template for the GIIRS (Geostationary Interferometric Infrared Sounder) observations |    Marijana      |    | 
+|     1.     |   [Issue 51](https://github.com/wmo-im/BUFR4/issues/51)    |   BUFR sequence for DAYCLI |        Sergio      |  Branch to be rebased and updated, checking format using sample data.  | 
+|     2.     |   [Issue 78](https://github.com/wmo-im/BUFR4/issues/78)|  Proposal for BUFRCREX_CodeFlag_en_40.csv |     Daniel      |  To be discussed at the CGMS group  | 
+|     3.     |   [Issue 83](https://github.com/wmo-im/BUFR4/issues/83)    |  New entries of Code Table 0 01 036 (UK) |        Anna      |  Branch to be created  | 
+|     4.     |   [Issue 85](https://github.com/wmo-im/BUFR4/issues/85)    |  New BUFR template for the GIIRS (Geostationary Interferometric Infrared Sounder) observations |    Marijana      |  To be consulted with interested parties  | 
 |     5.     |   [Issue 88](https://github.com/wmo-im/BUFR4/issues/88)    |  Table B 0 08 045 is missing |    Anna   | Not sure if this is editorial   | 
 |     6.     |   [Issue 89](https://github.com/wmo-im/BUFR4/issues/89)    |  Proposal for BUFRCREX_TableB_en_15.csv, change reference value for 0 08 083 |   Sybille   |    | 
 |     7.     |   [Issue 90](https://github.com/wmo-im/BUFR4/issues/90)    |  New BUFR template for cloud radar observations and new descriptors table B class 21 |   Marijana   |    | 
@@ -65,7 +65,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 |    1.     |     [Issue 63](https://github.com/wmo-im/CCT/issues/63)   |     Add new entries to C-5 to identify HY-2D, FY-3E and FY-4B satellites of China  |        Fang      | branch to be created   |
 |    2.     |     [Issue 64](https://github.com/wmo-im/CCT/issues/64)   |     Add a new entry to C-2 for radiosonde of China  |        Fang      |  branch to be created  |
 |    3.     |     [Issue 65](https://github.com/wmo-im/CCT/issues/65)   |     Add new entries in C-14 for Tellurium 131 and Neodymium 137  |       Sybille      |    |
-|    4.     |     [Issue 66](https://github.com/wmo-im/CCT/issues/66)   |     Add new Centre in C-11  |        Sebastien     |    |
+|    4.     |     [Issue 66](https://github.com/wmo-im/CCT/issues/66)   |     Add new Centre in C-11  |        Sebastien     |  branch to be created  |
 |    5.     |     [Issue 67](https://github.com/wmo-im/CCT/issues/67)   |     Add new entry to Common Code Table C-8 for SWIM instrument on CFOSAT |       Simon      | branch to be created   |
 |    6.     |     [Issue 68](https://github.com/wmo-im/CCT/issues/68)   |     New entries needed in Common Code Table C-5 for EUMETSAT satellites |       Simon      | branch to be created   |
 |    7.     |     [Issue 69](https://github.com/wmo-im/CCT/issues/69)   |     Add new entry to Common Code Table C-8 for Meteosat Third Generation (MTG) instruments |      Simon      | branch to be created   |
