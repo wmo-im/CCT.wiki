@@ -18,7 +18,7 @@
   * https://github.com/wmo-im/BUFR4/issues/74
 
 ## Updates on specific activities
-* Standard development for uncrewed aircraft observations: new activity
+* Standard development for uncrewed aircraft observations: new activity - Dean Lockett (WMO)
 * DAYCLI BUFR sequence: status update
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
