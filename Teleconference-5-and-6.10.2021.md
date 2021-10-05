@@ -31,7 +31,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 |     2.     |     [Issue 106](https://github.com/wmo-im/GRIB2/issues/106)|    Code table 4.2: new hydrological parameters, part 2  |   Sébastien   |   Reviewed by hydrological experts  | 
 |     3.     |     [Issue 108](https://github.com/wmo-im/GRIB2/issues/108)    |     Convective lightning potential index   |     Sibylle   |   Checking status   | 
 |   4.  |    [Issue 109](https://github.com/wmo-im/GRIB2/issues/109)    |  Code table 4.2 height (agl) and altitude (amsl) disambiguation     |    Mark     |    | 
-|  5.  |     [Issue 110](https://github.com/wmo-im/GRIB2/issues/110)    |  Code Table 4.201: changing entry 0 "reserved" to "no precipitation/none"   |    Sébastien                 |    |
+|  5.  |     [Issue 110](https://github.com/wmo-im/GRIB2/issues/110)    |  Code Table 4.201: changing entry 0 "reserved" to "no precipitation/none"   |    Sébastien                 |  branch to be created  |
 |  6.  |     [Issue 118](https://github.com/wmo-im/GRIB2/issues/118)    |  Normalize template notes questions  |    Anna, to be added                |    |
 |  7.  |     [Issue 119](https://github.com/wmo-im/GRIB2/issues/119)    |  Code table 4.2: New parameters for thermal discomfort indexes  |    Sébastien                |    |
 |  8.  |     [Issue 121](https://github.com/wmo-im/GRIB2/issues/121)    |  Add new wave parameters to code table 4.2  |    Sébastien                |    |
@@ -62,12 +62,12 @@ The list of issues proposed so far, divided into substantial ones and those with
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
 |     No.    |     CCT       |     Issue                                                                                                                                                 |     Assignee                  |     Status                                                                     |
 |------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|    1.     |     [Issue 63](https://github.com/wmo-im/CCT/issues/63)   |     Add new entries to C-5 to identify HY-2D, FY-3E and FY-4B satellites of China  |        Fang      |    |
-|    2.     |     [Issue 64](https://github.com/wmo-im/CCT/issues/64)   |     Add a new entry to C-2 for radiosonde of China  |        Fang      |    |
+|    1.     |     [Issue 63](https://github.com/wmo-im/CCT/issues/63)   |     Add new entries to C-5 to identify HY-2D, FY-3E and FY-4B satellites of China  |        Fang      | branch to be created   |
+|    2.     |     [Issue 64](https://github.com/wmo-im/CCT/issues/64)   |     Add a new entry to C-2 for radiosonde of China  |        Fang      |  branch to be created  |
 |    3.     |     [Issue 65](https://github.com/wmo-im/CCT/issues/65)   |     Add new entries in C-14 for Tellurium 131 and Neodymium 137  |       Sybille      |    |
 |    4.     |     [Issue 66](https://github.com/wmo-im/CCT/issues/66)   |     Add new Centre in C-11  |        Sebastien     |    |
-|    5.     |     [Issue 67](https://github.com/wmo-im/CCT/issues/67)   |     Add new entry to Common Code Table C-8 for SWIM instrument on CFOSAT |       Simon      |    |
-|    6.     |     [Issue 68](https://github.com/wmo-im/CCT/issues/68)   |     New entries needed in Common Code Table C-5 for EUMETSAT satellites |       Simon      |    |
+|    5.     |     [Issue 67](https://github.com/wmo-im/CCT/issues/67)   |     Add new entry to Common Code Table C-8 for SWIM instrument on CFOSAT |       Simon      | branch to be created   |
+|    6.     |     [Issue 68](https://github.com/wmo-im/CCT/issues/68)   |     New entries needed in Common Code Table C-5 for EUMETSAT satellites |       Simon      | branch to be created   |
 |    7.     |     [Issue 69](https://github.com/wmo-im/CCT/issues/69)   |     Add new entry to Common Code Table C-8 for Meteosat Third Generation (MTG) instruments |      Simon      |    |
 |    7.     |     [Issue 70](https://github.com/wmo-im/CCT/issues/70)   |     Add new entry to Common Code Table C-8 for Metop Second Generation (Metop-SG) instruments |      Simon      |    |
 |    E 1.     |     [Issue 61](https://github.com/wmo-im/CCT/issues/61)   |     Correction of spelling: milimetre in C08.csv  |        Anna      |  Correction will be made both in PDF and CSV, branch will be created  |
