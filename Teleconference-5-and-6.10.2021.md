@@ -95,20 +95,20 @@ The list of issues proposed so far, divided into substantial ones and those with
 # List of participants
 |No.   |  Name |  Agency | Oct. 5 | Oct. 6 |
 |---|---|---|---|---|
-| 1 | Jitsuko HASEGAWA  |  JMA | X  |  | 
+| 1 | Jitsuko HASEGAWA  |  JMA | X  | X | 
 | 2 | Enrico FUCILE  | WMO Secretariat  |   |  | 
 | 3 | Abderrazak LEMKHENTER| Météo Maroc  | X |  |
-| 4 | Fang ZHAO | CMA  | X |  | 
-| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | X |  |
+| 4 | Fang ZHAO | CMA  | X | X | 
+| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | X | X |
 | 6 | Tom KRALIDIS |  Environment and Climate Change Canada | X |   |
-| 7 | Jeffrey ATOR  | NOAA  | X |   | 
+| 7 | Jeffrey ATOR  | NOAA  | X |  X | 
 | 8 | Sibylle KREBBER  |  DWD |   |   |
-| 9 | Richard WEEDON  | Met office  | X |   |
-| 10 | Sébastien VILLAUME |  ECMWF | X |   |
-| 11 | Marijana CREPULJA  | ECMWF  | X |  | 
-| 12 | Simon Stuart ELLIOTT   |  EUMETSAT | X |   | 
-| 13 | Marian MAJAN   | HMEI |  |   |
-| 14 | Anna MILAN  | WMO Secretariat  | X |   |
-| 15 | David BERRY  | WMO Secretariat  |  |   | 
-| 16 | Xiaoxia CHEN  | WMO Secretariat | X |    |
-| 17 | Dean LOCKETT  | WMO Secretariat | X |    |
+| 9 | Richard WEEDON  | Met office  | X | X |
+| 10 | Sébastien VILLAUME |  ECMWF | X | X |
+| 11 | Marijana CREPULJA  | ECMWF  | X | X | 
+| 12 | Simon Stuart ELLIOTT   |  EUMETSAT | X |  X | 
+| 13 | Marian MAJAN   | HMEI |  | X |
+| 14 | Anna MILAN  | WMO Secretariat  | X | X |
+| 15 | David BERRY  | WMO Secretariat  |  | X | 
+| 16 | Xiaoxia CHEN  | WMO Secretariat | X | X |
+| 17 | Dean LOCKETT  | WMO Secretariat | X |   |
