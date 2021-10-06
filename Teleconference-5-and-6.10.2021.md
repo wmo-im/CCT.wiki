@@ -100,7 +100,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 | 3 | Abderrazak LEMKHENTER| Météo Maroc  | X |  |
 | 4 | Fang ZHAO | CMA  | X | X | 
 | 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | X | X |
-| 6 | Tom KRALIDIS |  Environment and Climate Change Canada | X |   |
+| 6 | Tom KRALIDIS |  Environment and Climate Change Canada | X | X |
 | 7 | Jeffrey ATOR  | NOAA  | X |  X | 
 | 8 | Sibylle KREBBER  |  DWD |   |   |
 | 9 | Richard WEEDON  | Met office  | X | X |
