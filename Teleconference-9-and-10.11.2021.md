@@ -17,9 +17,9 @@
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
 |     No.    |     GRIB2       |     Issue                                                                            |     Assignee                  |     Status                                                                     |
 |------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |    [Issue 89](https://github.com/wmo-im/GRIB2/issues/89)    |     Surface adjusted wind (UK)   |      Richard   |   pending  | 
+|     1.     |    [Issue 89](https://github.com/wmo-im/GRIB2/issues/89)    |     Surface adjusted wind (UK)   |      Richard   |     | 
 |     2.     |     [Issue 106](https://github.com/wmo-im/GRIB2/issues/106)|    Code table 4.2: new hydrological parameters, part 2  |   Sébastien   |   Reviewed by hydrological experts, branch created| 
-|     3.     |     [Issue 108](https://github.com/wmo-im/GRIB2/issues/108)    |     Convective lightning potential index   |     Sibylle   |   Checking status   | 
+|     3.     |     [Issue 108](https://github.com/wmo-im/GRIB2/issues/108)    |     Convective lightning potential index   |     Sibylle   |      | 
 |   4.  |    [Issue 109](https://github.com/wmo-im/GRIB2/issues/109)    |  Code table 4.2 height (agl) and altitude (amsl) disambiguation     |    Mark     |    | 
 |  5.  |     [Issue 110](https://github.com/wmo-im/GRIB2/issues/110)    |  Code Table 4.201: changing entry 0 "reserved" to "no precipitation/none"   |    Sébastien                 |  branch created  |
 |  6.  |     [Issue 119](https://github.com/wmo-im/GRIB2/issues/119)    |  Code table 4.2: New parameters for thermal discomfort indexes  |    Sébastien                |  To be consulted with experts, branch created  |
