@@ -102,6 +102,7 @@ Issues 65 and 71 will be discussed; other issues will not be discussed unless re
 | 11 | Marijana CREPULJA  | ECMWF  |  |  | 
 | 12 | Simon Stuart ELLIOTT   |  EUMETSAT |  |   | 
 | 13 | Marian MAJAN   | HMEI |  |   |
-| 14 | Anna MILAN  | WMO Secretariat  |  |   |
-| 15 | David BERRY  | WMO Secretariat  |  |   | 
-| 16 | Xiaoxia CHEN  | WMO Secretariat |  |    |
+| 14 | Yasin ER   | TSMS |  |   |
+| 15 | Anna MILAN  | WMO Secretariat  |  |   |
+| 16 | David BERRY  | WMO Secretariat  |  |   | 
+| 17 | Xiaoxia CHEN  | WMO Secretariat |  |    |
