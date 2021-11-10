@@ -19,8 +19,8 @@ The list of issues proposed so far, divided into substantial ones and those with
 |------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
 |     1.     |    [Issue 89](https://github.com/wmo-im/GRIB2/issues/89)    |     Surface adjusted wind (UK)   |      Richard   |     | 
 |     2.     |     [Issue 106](https://github.com/wmo-im/GRIB2/issues/106)|    Code table 4.2: new hydrological parameters, part 2  |   Sébastien   |   Reviewed by hydrological experts, branch created| 
-|     3.     |     [Issue 108](https://github.com/wmo-im/GRIB2/issues/108)    |     Convective lightning potential index   |     Sibylle   |      | 
-|   4.  |    [Issue 109](https://github.com/wmo-im/GRIB2/issues/109)    |  Code table 4.2 height (agl) and altitude (amsl) disambiguation     |    Mark     |    | 
+|     3. (Nov. 10)    |     [Issue 108](https://github.com/wmo-im/GRIB2/issues/108)    |     Convective lightning potential index   |     Sibylle   |      | 
+|   4. (Nov. 10) |    [Issue 109](https://github.com/wmo-im/GRIB2/issues/109)    |  Code table 4.2 height (agl) and altitude (amsl) disambiguation     |    Mark     |    | 
 |  5.  |     [Issue 110](https://github.com/wmo-im/GRIB2/issues/110)    |  Code Table 4.201: changing entry 0 "reserved" to "no precipitation/none"   |    Sébastien                 |  branch created  |
 |  6.  |     [Issue 119](https://github.com/wmo-im/GRIB2/issues/119)    |  Code table 4.2: New parameters for thermal discomfort indexes  |    Sébastien                |  To be consulted with experts, branch created  |
 |  7.  |     [Issue 121](https://github.com/wmo-im/GRIB2/issues/121)    |  Add new wave parameters to code table 4.2  |    Sébastien                |   branch created |
@@ -41,11 +41,12 @@ The list of issues under consideration, divided into substantial ones and those 
 |     3.     |   [Issue 83](https://github.com/wmo-im/BUFR4/issues/83)    |  New entries of Code Table 0 01 036 (UK) |        Anna      |  branch created  | 
 |     4.     |   [Issue 85](https://github.com/wmo-im/BUFR4/issues/85)    |  New BUFR template for the GIIRS (Geostationary Interferometric Infrared Sounder) observations |    Marijana      |  To be consulted with interested parties  | 
 |     5.     |   [Issue 89](https://github.com/wmo-im/BUFR4/issues/89)    |  Proposal for BUFRCREX_TableB_en_15.csv, change reference value for 0 08 083 |   Sybille   |    | 
-|     6.     |   [Issue 90](https://github.com/wmo-im/BUFR4/issues/90)    |  New BUFR template for cloud radar observations and new descriptors table B class 21 |   Marijana   |  branch created  | 
-|     7.     |   [Issue 91](https://github.com/wmo-im/BUFR4/issues/91)    |  New BUFR template for cloud and aerosol observations from satellite lidar |   Marijana   | branch created   | 
+|     6. (Nov. 10)    |   [Issue 90](https://github.com/wmo-im/BUFR4/issues/90)    |  New BUFR template for cloud radar observations and new descriptors table B class 21 |   Marijana   |  branch created  | 
+|     7. (Nov. 10)    |   [Issue 91](https://github.com/wmo-im/BUFR4/issues/91)    |  New BUFR template for cloud and aerosol observations from satellite lidar |   Marijana   | branch created   | 
 |     8.     |   [Issue 92](https://github.com/wmo-im/BUFR4/issues/92)    |  Proposal for Code Table 0-02-020, Satellite classification |  Simon   |  branch created  | 
+|     9. (Nov. 10)     |   [Issue 84](https://github.com/wmo-im/BUFR4/issues/84)    |  BUFR4 table (Code Table 0-02-020, Satellite classification) used also in GRIB2 |  ?  |    | 
 |     E 1.     |     [Issue 80](https://github.com/wmo-im/BUFR4/issues/80)    |     CodeFlag 031031 is missing EntryName value  |   Anna       |  branch created |
-|     E 2.     |   [Issue 88](https://github.com/wmo-im/BUFR4/issues/88)    |  Table B 0 08 045 is missing |    Anna   |  The entry disappeared  | 
+|     E 2. (Nov. 10)    |   [Issue 88](https://github.com/wmo-im/BUFR4/issues/88)    |  Table B 0 08 045 is missing |    Anna   |  The entry disappeared  | 
 |     E 3.     |     [Issue 93](https://github.com/wmo-im/BUFR4/issues/93)    |     Error in title of CODE TABLE 0-05-069  |   Anna       | Only PDF, no branch required |
 
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
@@ -61,7 +62,7 @@ Issues 65 and 71 will be discussed; other issues will not be discussed unless re
 |    6.     |     [Issue 68](https://github.com/wmo-im/CCT/issues/68)   |     New entries needed in Common Code Table C-5 for EUMETSAT satellites |       Simon      | in validation, branch will be updated   |
 |    7.     |     [Issue 69](https://github.com/wmo-im/CCT/issues/69)   |     Add new entry to Common Code Table C-8 for Meteosat Third Generation (MTG) instruments |      Simon      | in validation, branch will be updated   |
 |    8.     |     [Issue 70](https://github.com/wmo-im/CCT/issues/70)   |     Add new entry to Common Code Table C-8 for Metop Second Generation (Metop-SG) instruments |      Simon      | in validation, branch will be updated   |
-|    9.     |     [Issue 71](https://github.com/wmo-im/CCT/issues/71)   |     New new entry in CCT C-2 for Meteosis radiosonde system |     Yasin      |    |
+|    9. (Nov. 10)    |     [Issue 71](https://github.com/wmo-im/CCT/issues/71)   |     New new entry in CCT C-2 for Meteosis radiosonde system |     Yasin      |    |
 |    E 1.     |     [Issue 61](https://github.com/wmo-im/CCT/issues/61)   |     Correction of spelling: milimetre in C08.csv  |        Anna      |  Correction will be made both in PDF and CSV, branch will be updated  |
 
 
