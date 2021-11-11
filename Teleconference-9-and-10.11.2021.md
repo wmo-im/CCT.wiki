@@ -28,7 +28,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 |    E 2.    |    [Issue 115](https://github.com/wmo-im/GRIB2/issues/115)    |     Fix typo in Code Table 4.246  |     Anna   |  Only CSV, branch will be updated |
 |  E 3.     |     [Issue 116](https://github.com/wmo-im/GRIB2/issues/116)    |     Unit of vorticity in code table 3.15 |       Anna   | Both PDF and CSV, branch will be updated    |           
 |  E. 4    |   [Issue 117](https://github.com/wmo-im/GRIB2/issues/117)    |     Fix code table 4.248 formatting  |     Anna   |   Only CSV, branch will be updated   |  
-|  E. 5  |     [Issue 120](https://github.com/wmo-im/GRIB2/issues/120)    |  Code Table 4.240/Att.III - Error in function  |   Anna               |  in discussion, Sybille is looking for the original proposal  |
+|  E. 5  |     [Issue 120](https://github.com/wmo-im/GRIB2/issues/120)    |  Code Table 4.240/Att.III - Error in function  |   Anna               |  in discussion, Sibylle is looking for the original proposal  |
 
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
