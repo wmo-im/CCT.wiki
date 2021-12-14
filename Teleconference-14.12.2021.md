@@ -18,25 +18,25 @@ The list of issues proposed so far, divided into substantial ones and those with
 |     No.    |     GRIB2       |     Issue                                                                            |     Assignee                  |     Status                                                                     |
 |------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
 |     1.     |    [Issue 89](https://github.com/wmo-im/GRIB2/issues/89)    |     Surface adjusted wind (UK)   |      Richard   |   not concluded yet  | 
-|     2.  finalized   |     [Issue 106](https://github.com/wmo-im/GRIB2/issues/106)|    Code table 4.2: new hydrological parameters, part 2  |   Sébastien   |   branch is updated and finalized | 
+|     2.  finalized   |     [Issue 106](https://github.com/wmo-im/GRIB2/issues/106)|    Code table 4.2: new hydrological parameters, part 2  |   Sébastien   |   branch updated and finalized | 
 |     3.     |     [Issue 108](https://github.com/wmo-im/GRIB2/issues/108)    |     Convective lightning potential index   |     Sibylle   |  branch updated, but inconsistency in terminology with other existing entries (subgrid-scale, sub-grid scale, sub-gridscale, subgrid)   | 
-|   4.  |    [Issue 109](https://github.com/wmo-im/GRIB2/issues/109)    |  Code table 4.2 height (agl) and altitude (amsl) disambiguation     |    Mark     | Mark and Sébastien has discussed and agreed, branch updated and finalized | 
-|  5. finalized  |     [Issue 110](https://github.com/wmo-im/GRIB2/issues/110)    |  Code Table 4.201: changing entry 0 "reserved" to "no precipitation/none"   |    Sébastien                 |  branch will be updated  |
-|  6. finalized  |     [Issue 119](https://github.com/wmo-im/GRIB2/issues/119)    |  Code table 4.2: New parameters for thermal discomfort indexes  |    Sébastien         |  parameter name "Wet Bulb Globe Temperature From MRT" was changed to "Globe temperature", branch is updated and finalized  |
-|  7. finalized  |     [Issue 121](https://github.com/wmo-im/GRIB2/issues/121)    |  Add new wave parameters to code table 4.2  |    Sébastien                |   branch will be updated|
+|   4.  |    [Issue 109](https://github.com/wmo-im/GRIB2/issues/109)    |  Code table 4.2 height (agl) and altitude (amsl) disambiguation     |    Mark     | Mark and Sébastien has discussed and agreed, branch updated, but with a typo  | 
+|  5. finalized  |     [Issue 110](https://github.com/wmo-im/GRIB2/issues/110)    |  Code Table 4.201: changing entry 0 "reserved" to "no precipitation/none"   |    Sébastien                 |  branch updated and finalized  |
+|  6. finalized  |     [Issue 119](https://github.com/wmo-im/GRIB2/issues/119)    |  Code table 4.2: New parameters for thermal discomfort indexes  |    Sébastien         |  parameter name "Wet Bulb Globe Temperature From MRT" was changed to "Globe temperature", branch  updated and finalized  |
+|  7. finalized  |     [Issue 121](https://github.com/wmo-im/GRIB2/issues/121)    |  Add new wave parameters to code table 4.2  |    Sébastien                |   branch updated and finalized |
 |    E 1.     |    [Issue 113](https://github.com/wmo-im/GRIB2/issues/113)    |     Fix Typo in PDT 4.53 and 4.54  |     Anna      |      Not a typo?    |
-|    E 2. finalized   |    [Issue 115](https://github.com/wmo-im/GRIB2/issues/115)    |     Fix typo in Code Table 4.246  |     Anna   |  Only CSV, branch will be updated |
-|  E 3.  finalized    |     [Issue 116](https://github.com/wmo-im/GRIB2/issues/116)    |     Unit of vorticity in code table 3.15 |       Anna   | Both PDF and CSV, branch will be updated    |           
-|  E. 4  finalized   |   [Issue 117](https://github.com/wmo-im/GRIB2/issues/117)    |     Fix code table 4.248 formatting  |     Anna   |   Only CSV, branch will be updated   |  
+|    E 2. finalized   |    [Issue 115](https://github.com/wmo-im/GRIB2/issues/115)    |     Fix typo in Code Table 4.246  |     Anna   |  Only CSV, branch updated and finalized |
+|  E 3.  finalized    |     [Issue 116](https://github.com/wmo-im/GRIB2/issues/116)    |     Unit of vorticity in code table 3.15 |       Anna   | Both PDF and CSV, branch updated and finalized    |           
+|  E. 4  finalized   |   [Issue 117](https://github.com/wmo-im/GRIB2/issues/117)    |     Fix code table 4.248 formatting  |     Anna   |   Only CSV, branch updated and finalized   |  
 |  E. 5  |     [Issue 120](https://github.com/wmo-im/GRIB2/issues/120)    |  Code Table 4.240/Att.III - Error in function  |   Anna               |  in discussion, Sibylle is looking for the original proposal  |
-
+|  E. 6 new  |     [Issue 129](https://github.com/wmo-im/GRIB2/issues/129)    |  Wrong reserved range for table 4.2 and "Product discipline 0 - Meteorological products, parameter category 1: moisture"  |   Anna    |  Both in CSV and PDF (different typos), branch updated, PDF will be corrected.   |
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature. Finalized issues will not be discussed unless requested.
 
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |   [Issue 51](https://github.com/wmo-im/BUFR4/issues/51)    |   BUFR sequence for DAYCLI |        Sergio      |  Branch to be rebased and updated, checking format using sample data.  | 
+|     1.     |   [Issue 51](https://github.com/wmo-im/BUFR4/issues/51)    |   BUFR sequence for DAYCLI |        Sergio      |  Verifying decoded texts  | 
 |     2.     |   [Issue 78](https://github.com/wmo-im/BUFR4/issues/78)|  Proposal for BUFRCREX_CodeFlag_en_40.csv |     Simon     |  To be discussed in FT2022-2  | 
 |     3.  finalized    |   [Issue 83](https://github.com/wmo-im/BUFR4/issues/83)    |  New entries of Code Table 0 01 036 (UK) |        Anna      |  branch updated, finalized | 
 |     4.     |   [Issue 85](https://github.com/wmo-im/BUFR4/issues/85)    |  New BUFR template for the GIIRS (Geostationary Interferometric Infrared Sounder) observations |    Marijana      |  To discuss the sequence with interested parties, only table B descriptor will be added in FT2022-1, branch has not been updated yet  | 
