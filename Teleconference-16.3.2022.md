@@ -6,8 +6,8 @@
 1. Secretariat updates
 1. Updates on specific activities
 1. Outstanding GRIB issues
-1. Outstanding of BUFR issues
-1. OUtstanding Common Code Tables issues
+1. Outstanding BUFR issues
+1. Outstanding Common Code Tables issues
 1. AOB
 
 ## Schedule for FT2022-2
