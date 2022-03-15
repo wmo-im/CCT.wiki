@@ -22,7 +22,7 @@
 * Codes are officially operational: mid-November 2022
 
 ## Updates on specific activities
-* DAYCLI BUFR sequence
+* DAYCLI BUFR sequence ([Issue 51](https://github.com/wmo-im/BUFR4/issues/51))
 
 ## Secretariat Updates
 * Status of normalization of GRIB2 template notes questions ([GRIB 2 #118](https://github.com/wmo-im/GRIB2/issues/118)): will take some more time to finalize, each question will be posted as a separated issue.
