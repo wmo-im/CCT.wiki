@@ -61,7 +61,7 @@ No outstanding issues
 # List of participants
 |No.   |  Name |  Agency | Mar. 16 |
 |---|---|---|---|
-| 1 |  |   |  | 
+| 1 | Marijana CREPULJA  | ECMWF  |  | 
 | 2 | Anna MILAN  | WMO Secretariat  |  | 
 | 3 | Abderrazak LEMKHENTER| Météo Maroc  |  |
 | 4 | Fang ZHAO | CMA  |  | 
@@ -71,9 +71,8 @@ No outstanding issues
 | 8 | Sibylle KREBBER  |  DWD |  |
 | 9 | Richard WEEDON  | Met office  |  |
 | 10 | Sébastien VILLAUME |  ECMWF |  | 
-| 11 | Marijana CREPULJA  | ECMWF  |  | 
-| 12 | Simon Stuart ELLIOTT   |  EUMETSAT |  | 
-| 13 | Marian MAJAN   | HMEI |  | 
-| 14 | Enrico FUCILE  | WMO Secretariat  |  | 
-| 15 | Xiaoxia CHEN  | WMO Secretariat |  | 
-| 16 | Dave BERRY  | WMO Secretariat |  | 
+| 11 | Simon Stuart ELLIOTT   |  EUMETSAT |  | 
+| 12 | Marian MAJAN   | HMEI |  | 
+| 13 | Enrico FUCILE  | WMO Secretariat  |  | 
+| 14 | Dave BERRY  | WMO Secretariat |  | 
+| 15 | Jitsuko HASEGAWA  | WMO Secretariat |  | 
