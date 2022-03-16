@@ -56,7 +56,8 @@ No outstanding issues
 
 
 ## AOB
-* Development of standardized reporting practices (possibly including a new BUFR sequence) for hourly reporting from GBON stations
+* Development of standardized reporting practices (possibly including a new BUFR sequence) for hourly reporting from GBON stations 
+  ([Issue 107](https://github.com/wmo-im/BUFR4/issues/107))
 
 # List of participants
 |No.   |  Name |  Agency | Mar. 16 |
