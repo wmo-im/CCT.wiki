@@ -24,10 +24,11 @@
 ## Updates on specific activities
 * DAYCLI BUFR sequence ([Issue 51](https://github.com/wmo-im/BUFR4/issues/51))
 
-## Secretariat Updates
-* Status of normalization of GRIB2 template notes questions ([GRIB 2 #118](https://github.com/wmo-im/GRIB2/issues/118)): will take some more time to finalize, each question will be posted as a separated issue.
-* Status of normalization of BUFR4/CCT notes ([BUFR4 #74](https://github.com/wmo-im/BUFR4/issues/74) and [CCT #58](https://github.com/wmo-im/CCT/issues/58)): will take some more time to finalize, each question will be posted as a separated issue.
-* A new issue will be created to discuss if it is useful to indicate "deprecated" (or "discouraged" if more appropriate) in addition to "see Note X" in GRIB2 parameters that are "deprecated."
+## Secretariat Updates 
+* to be discussed at another meeting
+   * Status of normalization of GRIB2 template notes questions ([GRIB 2 #118](https://github.com/wmo-im/GRIB2/issues/118)): will take some more time to finalize, each question will be posted as a separated issue.
+   * Status of normalization of BUFR4/CCT notes ([BUFR4 #74](https://github.com/wmo-im/BUFR4/issues/74) and [CCT #58](https://github.com/wmo-im/CCT/issues/58)): will take some more time to finalize, each question will be posted as a separated issue.
+   * A new issue will be created to discuss if it is useful to indicate "deprecated" (or "discouraged" if more appropriate) in addition to "see Note X" in GRIB2 parameters that are "deprecated."
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 Outstanding issues of FT2022-1
@@ -54,26 +55,30 @@ No outstanding issues
 * Once the team agrees to the final proposal, asignee consolidates the finalized the proposal in the original post, updates the branch, and post a comment saying "branch updated" with mention to Chair and the Secretariat. (Please do not change issue status.)
 * Chair confirms that the proposal is finalized and the associated branch is updated, and moved the issue to the "validated" status.
 
-
 ## AOB
 * Development of standardized reporting practices (possibly including a new BUFR sequence) for hourly reporting from GBON stations 
   ([Issue 107](https://github.com/wmo-im/BUFR4/issues/107))
 
+## Other discussions
+* Jeff Ator: https://github.com/wmo-im/BUFR4/issues/106
+  * The team discussed options for updating changing sequences and bits and the impact on users. Some software doesn't recognize versioning.
+
+
 # List of participants
 |No.   |  Name |  Agency | Mar. 16 |
 |---|---|---|---|
-| 1 | Marijana CREPULJA  | ECMWF  |  | 
-| 2 | Anna MILAN  | WMO Secretariat  |  | 
-| 3 | Abderrazak LEMKHENTER| Météo Maroc  |  |
-| 4 | Fang ZHAO | CMA  |  | 
-| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  |
+| 1 | Marijana CREPULJA  | ECMWF  | X | 
+| 2 | Anna MILAN  | WMO Secretariat  | X | 
+| 3 | Abderrazak LEMKHENTER| Météo Maroc  | X |
+| 4 | Fang ZHAO | CMA  | X | 
+| 5 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | X |
 | 6 | Tom KRALIDIS |  Environment and Climate Change Canada |  | 
-| 7 | Jeffrey ATOR  | NOAA  |  | 
-| 8 | Sibylle KREBBER  |  DWD |  |
+| 7 | Jeffrey ATOR  | NOAA  | X | 
+| 8 | Sibylle KREBBER  |  DWD | X |
 | 9 | Richard WEEDON  | Met office  |  |
-| 10 | Sébastien VILLAUME |  ECMWF |  | 
-| 11 | Simon Stuart ELLIOTT   |  EUMETSAT |  | 
-| 12 | Marian MAJAN   | HMEI |  | 
-| 13 | Enrico FUCILE  | WMO Secretariat  |  | 
-| 14 | Dave BERRY  | WMO Secretariat |  | 
-| 15 | Jitsuko HASEGAWA  | WMO Secretariat |  | 
+| 10 | Sébastien VILLAUME |  ECMWF | X | 
+| 11 | Simon Stuart ELLIOTT   |  EUMETSAT | X | 
+| 12 | Marian MAJAN   | HMEI | X | 
+| 13 | Enrico FUCILE  | WMO Secretariat  | X | 
+| 14 | Dave BERRY  | WMO Secretariat | X | 
+| 15 | Jitsuko HASEGAWA  | WMO Secretariat | X | 
