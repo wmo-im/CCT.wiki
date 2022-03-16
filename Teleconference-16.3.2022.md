@@ -56,7 +56,7 @@ No outstanding issues
 
 
 ## AOB
-* Development of a standard BUFR sequence for hourly reporting from GBON stations 
+* Development of standardized reporting practices (possibly including a new BUFR sequence) for hourly reporting from GBON stations
 
 # List of participants
 |No.   |  Name |  Agency | Mar. 16 |
