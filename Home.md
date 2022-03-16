@@ -5,7 +5,7 @@ This is the working area for the development and maintenance of WMO Table Driven
 # Team members of ET-Data/TT-TDCF
 |No.   |  Name |  Agency |
 |---|---|---|
-| 1 | Jitsuko HASEGAWA  |  JMA |
+| 1 | Marijana CREPULJA  | ECMWF |
 | 2 |  Abderrazak LEMKHENTER| Météo Maroc  |
 | 3 |  Fang ZHAO | CMA  |
 | 4 |   Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |
@@ -14,6 +14,5 @@ This is the working area for the development and maintenance of WMO Table Driven
 | 7 | Sibylle KREBBER  |  DWD |
 | 8 | Richard WEEDON  | Met office  |
 | 9 |  Sébastien VILLAUME |  ECMWF |
-| 10 | Marijana CREPULJA  | ECMWF  |
-| 11 | Simon Stuart ELLIOTT   |  EUMETSAT |
-| 12 | Marian MAJAN   | HMEI |
+| 10 | Simon Stuart ELLIOTT   |  EUMETSAT |
+| 11 | Marian MAJAN   | HMEI |
