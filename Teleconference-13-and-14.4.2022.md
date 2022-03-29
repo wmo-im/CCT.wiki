@@ -1,0 +1,82 @@
+# Task Team on Table Driven Code Forms (TT-TDCF)
+## Teleconference 13-14.04.2021
+# Agenda
+1. Opening and approval of agenda
+1. Secretariat updates
+1. Review of GRIB proposals
+1. Review of BUFR proposals
+1. Review of Common Code Tables proposals
+1. Schedule of FT2022-2
+1. AOB
+
+## Secretariat Updates
+* Status of normalization of GRIB2 template notes questions ([GRIB 2 #118](https://github.com/wmo-im/GRIB2/issues/118))
+* Status of normalization of BUFR4/CCT notes ([BUFR4 #74](https://github.com/wmo-im/BUFR4/issues/74) and [CCT #58](https://github.com/wmo-im/CCT/issues/58))
+
+### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
+The list of issues proposed so far, divided into substantial ones and those with editorial nature.
+|     No.    |     GRIB2       |     Issue                                                                            |     Assignee                  |     Status                                                                     |
+|------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|  E. 1  |     [Issue 120](https://github.com/wmo-im/GRIB2/issues/120)    |  Code Table 4.240/Att.III - Error in function  |   Anna               |  in discussion, Sibylle is looking for the original proposal  |
+
+
+### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
+The list of issues under consideration, divided into substantial ones and those with editorial nature.
+
+|     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |     Status                                                                     |
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     1.     |   [Issue 106](https://github.com/wmo-im/BUFR4/issues/106)    | modify 3-15-013 sequence   |    Jeff       |   |  
+|     2.     |   [Issue 107](https://github.com/wmo-im/BUFR4/issues/107)    | BUFR sequence for GBON surface hourly data   | Sybille        |   |   
+|     4.     |   [Issue 108](https://github.com/wmo-im/BUFR4/issues/108)    | New code for occultation sounding |    Marijana      |   | 
+
+
+
+### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
+The list of issues under consideration, divided into substantial ones and those with editorial nature.
+
+|     No.    |     CCT       |     Issue                                                                                                                                                 |     Assignee                  |     Status                                                                     |
+|------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|    1.     |     [Issue 84](https://github.com/wmo-im/CCT/issues/84)   |  Add a new entry to C-8 to identify GNOS-2 and MWTS-3 on FY-3E  |        Fang      |   |
+|    2.     |     [Issue 85](https://github.com/wmo-im/CCT/issues/85)   |     Add a new entry to C-2 Korean equipment code for WeatheX WxR-301D  |        Marijana    |    |
+|    3.     |     [Issue 86](https://github.com/wmo-im/CCT/issues/86)   |     Add a new entry to C-8 to dentify rescued satellite instruments and ALTIUS  |        Marijana    |    |
+|    E 1.     |     [Issue 87](https://github.com/wmo-im/CCT/issues/87)   |     Correction of instrument long name in C05.csv  |        Anna      |    | |
+
+
+
+## Recommended practice of Github issue management
+* When a new proposal (issue) is created, the issue is generally assigned to the person who makes the proposal and put in "submitted" status.
+* Once the team agrees to the general approach and decides to go to validation status, chair moves the issue to "in validation" status and the Secretariat creates a branch. If further discussion is necessary, the issue is moved to "in discussion" status.
+* Once the team agrees to the final proposal, asignee consolidates the finalized the proposal in the original post, updates the branch, and post a comment saying "branch updated" with mention to Chair and the Secretariat. (Please do not change issue status.)
+* Chair confirms that the proposal is finalized and the associated branch is updated, and moved the issue to the "validated" status.
+
+## Schedule for FT2022-2
+* One 2-hour meeting to confirm schedule: March 16
+* Deadline for submission of proposals: March 31
+* Two 2-hour meetings to review new proposals: April 13-14
+* Two 2-hour meetings to conclude the proposals: May 18-19
+* Deadline for validation (if not completed by the meeting above): June 3
+* One additional meeting to finalize remaining issues if necessary: June 8
+* National Focal Point review: mid-July 2022
+* WMO adoption process: mid-September 2022
+* Codes are officially operational: mid-November 2022
+
+## AOB
+* no item
+
+# List of participants
+|No.   |  Name |  Agency | Apr. 13 | Apr. 14 |
+|---|---|---|---|---|
+| 1| Jeffrey ATOR  | NOAA  |  |  | 
+| 2 | Marijana CREPULJA  |  ECMWF |  |  | 
+| 3 | Simon Stuart ELLIOTT   |  EUMETSAT |  |   | 
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  |  |
+| 5 | Tom KRALIDIS |  Environment and Climate Change Canada ||   |
+| 6 | Sibylle KREBBER  |  DWD |   |  |
+| 7 | Abderrazak LEMKHENTER| Météo Maroc  |  |  |
+| 8 | Marian MAJAN   | HMEI | |  |
+| 9 | Sébastien VILLAUME |  ECMWF |  |   |
+| 10 | Richard WEEDON  | Met office  |  |   |
+| 11 | Enrico FUCILE  | WMO Secretariat  |   |  | 
+| 12 | Anna MILAN  | WMO Secretariat  | |   |
+| 13 | David BERRY  | WMO Secretariat  | |   | 
+| 14 | Xiaoxia CHEN  | WMO Secretariat |  |    |
