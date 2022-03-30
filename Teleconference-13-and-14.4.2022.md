@@ -31,7 +31,7 @@ The list of issues under consideration, divided into substantial ones and those 
 |     3.     |   [Issue 108](https://github.com/wmo-im/BUFR4/issues/108)    | New code for occultation sounding |    Marijana      |   | 
 |     4.     |   [Issue 111](https://github.com/wmo-im/BUFR4/issues/111)    | New BUFR codes for Retrieval identifier |    Marijana      |   | 
 |     5.     |   [Issue 111](https://github.com/wmo-im/BUFR4/issues/111)    | New BUFR template for CCI snow cover fraction |    Marijana      |   | 
-|     6.     |   [Issue 111](https://github.com/wmo-im/BUFR4/issues/111)    | New code for TROPICS in Satellite classification |    Marijana      |   | 
+|     6.     |   [Issue 112](https://github.com/wmo-im/BUFR4/issues/112)    | New code for TROPICS in Satellite classification |    Marijana      |   | 
 
 
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
