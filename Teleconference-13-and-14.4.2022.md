@@ -32,7 +32,7 @@ The list of issues under consideration, divided into substantial ones and those 
 |     4.     |   [Issue 111](https://github.com/wmo-im/BUFR4/issues/111)    | New BUFR codes for Retrieval identifier |    Marijana      |   | 
 |     5.     |   [Issue 115](https://github.com/wmo-im/BUFR4/issues/115)    | New BUFR template for CCI snow cover fraction |    Marijana      |   | 
 |     6.     |   [Issue 112](https://github.com/wmo-im/BUFR4/issues/112)    | New code for TROPICS in Satellite classification |    Marijana      |   | 
-|     7.     |   [Issue 112](https://github.com/wmo-im/BUFR4/issues/112)    | New BUFR descriptor for light source |    Marijana      |   |
+|     7.     |   [Issue 109](https://github.com/wmo-im/BUFR4/issues/109)    | New BUFR descriptor for light source |    Marijana      |   |
 
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
