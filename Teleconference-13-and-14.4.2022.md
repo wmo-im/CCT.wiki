@@ -10,8 +10,11 @@
 1. AOB
 
 ## Secretariat Updates
-* Status of normalization of GRIB2 template notes questions ([GRIB 2 #118](https://github.com/wmo-im/GRIB2/issues/118))
-* Status of normalization of BUFR4/CCT notes ([BUFR4 #74](https://github.com/wmo-im/BUFR4/issues/74) and [CCT #58](https://github.com/wmo-im/CCT/issues/58))
+* Status of normalization of GRIB2 template notes questions (Anna)
+   ** outstanding questions about note normalization are in issues with the "notes" label.
+   ** https://github.com/wmo-im/GRIB2/issues?q=is%3Aopen+is%3Aissue+label%3Anotes
+* Status of normalization of BUFR4/CCT notes - Issues are closed, no further concerns at this point. 
+   **([BUFR4 #74](https://github.com/wmo-im/BUFR4/issues/74) and [CCT #58](https://github.com/wmo-im/CCT/issues/58))
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
