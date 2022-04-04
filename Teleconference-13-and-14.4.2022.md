@@ -48,7 +48,7 @@ The list of issues under consideration, divided into substantial ones and those 
 |    2.     |     [Issue 85](https://github.com/wmo-im/CCT/issues/85)   |     Add a new entry to C-2 Korean equipment code for WeatheX WxR-301D  |        Marijana    |    |
 |    3.     |     [Issue 86](https://github.com/wmo-im/CCT/issues/86)   |     Add a new entry to C-8 to dentify rescued satellite instruments and ALTIUS  |        Marijana    |    |
 |    4.     |     [Issue 88](https://github.com/wmo-im/CCT/issues/88)   |     Add new entry to C-5 to identify ALTIUS, EarthCARE and TROPICS  |        Marijana    |    |
-|    E 1.     |     [Issue 87](https://github.com/wmo-im/CCT/issues/87)   |     Correction of instrument long name in C05.csv  |        Anna      |    | |
+|    E 1.     |     [Issue 89](https://github.com/wmo-im/CCT/issues/89)   |       |        Sebastien     |    | |
 
 
 
