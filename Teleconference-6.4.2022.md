@@ -6,11 +6,13 @@ Discussion of the options, and determining best practices, for updating existing
   ### 1. Update existing BUFR decriptor
 * Impact assessment
     * How many sequences are using descriptor?
-    * Are there data already exchanged using that descriptor? 
-
+    * Are there data already exchanged using that descriptor?
+    * Is there impact on existing software?  
+    
  ### 2. Update existing BUFR template
 * Impact assessment
    * Are there data already exchanged using particular BUFR template?
+   * Is there impact on existing software?  
   
  ### 3. Generate new BUFR template
 * Impact assessment
