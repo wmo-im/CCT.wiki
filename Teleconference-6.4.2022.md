@@ -11,7 +11,10 @@ Discussion of the options, and determining best practices, for updating existing
  ### 2. Update existing BUFR template
 * Impact assessment
    * Are there data already exchanged using particular BUFR template?
-   
+  
+ ### 3. Generate new BUFR template
+* Impact assessment
+   * There will be no impact on existing software. 
 
 ### Procedure of inclusion
    *  Do we introduce testing (validation) period for member states to test their BUFR data handling software?
