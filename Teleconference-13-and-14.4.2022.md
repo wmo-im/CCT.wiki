@@ -51,6 +51,7 @@ The list of issues under consideration, divided into substantial ones and those 
 |    2.     |     [Issue 85](https://github.com/wmo-im/CCT/issues/85)   |     Add a new entry to C-2 Korean equipment code for WeatheX WxR-301D  |        Marijana    |    |
 |    3.     |     [Issue 86](https://github.com/wmo-im/CCT/issues/86)   |     Add a new entry to C-8 to dentify rescued satellite instruments, ALTIUS and TMS  |        Marijana    |    |
 |    4.     |     [Issue 88](https://github.com/wmo-im/CCT/issues/88)   |     Add new entry to C-5 to identify ALTIUS, EarthCARE and TROPICS  |        Marijana    |    |
+|    5.     |     [Issue 82](https://github.com/wmo-im/CCT/issues/82)   | New entry in Common Code Table C12 for DBNet station of Cayenne (French Guiana)     |        Yann, Marijana    |    |
 |    E 1.     |     [Issue 89](https://github.com/wmo-im/CCT/issues/89)   |    Fix typo in Common Code table C-14   |        Sebastien     |    | |
 
 
