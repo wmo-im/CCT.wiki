@@ -33,7 +33,7 @@ The list of issues under consideration, divided into substantial ones and those 
 
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |   [Issue 106](https://github.com/wmo-im/BUFR4/issues/106)    | Modify 3-15-013 sequence   |    Jeff       |   |   
+|     1.     |   [Issue 106](https://github.com/wmo-im/BUFR4/issues/106)    | Modify 3-15-013 sequence   |    Jeff       |  In disscussion |   
 |     2.     |   [Issue 108](https://github.com/wmo-im/BUFR4/issues/108)    | New code for occultation sounding |    Marijana      |   | 
 |     3.     |   [Issue 111](https://github.com/wmo-im/BUFR4/issues/111)    | New BUFR codes for Retrieval identifier |    Marijana      |   | 
 |     4.     |   [Issue 115](https://github.com/wmo-im/BUFR4/issues/115)    | New BUFR template for CCI snow cover fraction |    Marijana      |   | 
