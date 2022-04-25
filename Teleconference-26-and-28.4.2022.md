@@ -80,7 +80,7 @@ The list of issues under consideration, divided into substantial ones and those 
 * Development of standardized reporting practices for hourly reporting from GBON stations (Issue 107)
 
 # List of participants
-|No.   |  Name |  Agency | Apr. 13 | Apr. 14 |
+|No.   |  Name |  Agency | Apr. 26 | Apr. 28 |
 |---|---|---|---|---|
 | 1| Jeffrey ATOR  | NOAA  |  |  | 
 | 2 | Marijana CREPULJA  |  ECMWF |  |  | 
