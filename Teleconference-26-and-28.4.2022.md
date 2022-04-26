@@ -35,7 +35,7 @@ The list of issues under consideration, divided into substantial ones and those 
 
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |   [Issue 106](https://github.com/wmo-im/BUFR4/issues/106)    | Create new 3-15-023 sequence, to allow for use of correct range of WMO identifiers which cannot be stored using 3-15-013  |    Jeff       |   |   
+|     1.     |   [Issue 78](https://github.com/wmo-im/BUFR4/issues/78)    |  Proposal for BUFRCREX_CodeFlag_en_40.csv |    Simon       |   |   
 |     2.     |   [Issue 108](https://github.com/wmo-im/BUFR4/issues/108)    | New code for occultation sounding |    Marijana      |   | 
 |     3.     |   [Issue 111](https://github.com/wmo-im/BUFR4/issues/111)    | New BUFR codes for Retrieval identifier |    Marijana      |   | 
 |     4.     |   [Issue 115](https://github.com/wmo-im/BUFR4/issues/115)    | New BUFR template for CCI snow cover fraction |    Marijana      |   | 
@@ -44,7 +44,7 @@ The list of issues under consideration, divided into substantial ones and those 
 |     7.     |   [Issue 114](https://github.com/wmo-im/BUFR4/issues/114)    |Code table 0 20 009 - General weather indicator (TAF/METAR): new entry NCD  |      Sybille   |   |
 |     8.     |   [Issue 113](https://github.com/wmo-im/BUFR4/issues/113)    |Code table 0 08 092 - Measurement uncertainty expression: New entry   |      Sybille   |   |
 |     9.     |   [Issue 117](https://github.com/wmo-im/BUFR4/issues/117)    | New BUFR template for TROPICS |    Marijana      |   |
-
+|     10.     |   [Issue 106](https://github.com/wmo-im/BUFR4/issues/106)    | Create new 3-15-023 sequence, to allow for use of correct range of WMO identifiers which cannot be stored using 3-15-013  |    Jeff       |   |
 
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
