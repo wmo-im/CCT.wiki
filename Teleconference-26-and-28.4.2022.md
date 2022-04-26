@@ -27,7 +27,8 @@ The list of issues proposed so far, divided into substantial ones and those with
 |     5.     |    [Issue 149](https://github.com/wmo-im/GRIB2/issues/149)    | Code table 4.2 - New parameters for ocean modelling (part 2) |   Sebastien      |   |
 |     6.     |    [Issue 151](https://github.com/wmo-im/GRIB2/issues/151)    | Code Table 4.2 - add pH in discipline 0 category 20 |   Sebastien      |   |
 |  E. 1  |     [Issue 120](https://github.com/wmo-im/GRIB2/issues/120)    |  Code Table 4.240/Att.III - Error in function  |   Anna, Sibylle              |  in discussion, Sibylle is looking for the original proposal  |
-
+|  E. 2  |     [Issue 145](https://github.com/wmo-im/GRIB2/issues/145)    | Correct units in Code table 4.2 discipline 4 category 4   |   Anna              |   |
+|  E. 3 |     [Issue 144](https://github.com/wmo-im/GRIB2/issues/144)    |   Mistake in Flag table 3.4 - scanning mode |   Anna              |   |
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
