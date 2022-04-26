@@ -69,7 +69,7 @@ The list of issues under consideration, divided into substantial ones and those 
 ## Schedule for FT2022-2
 * One 2-hour meeting to confirm schedule: March 16
 * Deadline for submission of proposals: March 31
-* Two 2-hour meetings to review new proposals: April 13-14
+* Two 2-hour meetings to review new proposals: April 26 & 28
 * Two 2-hour meetings to conclude the proposals: May 18-19
 * Deadline for validation (if not completed by the meeting above): June 3
 * One additional meeting to finalize remaining issues if necessary: June 8
