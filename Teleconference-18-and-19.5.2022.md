@@ -48,7 +48,7 @@ The list of issues under consideration, divided into substantial ones and those 
 |     10.     |   [Issue 106](https://github.com/wmo-im/BUFR4/issues/106)    | Create new 3-15-023 sequence, to allow for use of correct range of WMO identifiers which cannot be stored using 3-15-013  |    Jeff       | In progresss.  |
 |     11.     |   [Issue 118](https://github.com/wmo-im/BUFR4/issues/118)    | New Table B descriptor for "Satellite sub-identifier"  |    Jeff       | In progresss.  |
 |     12.     |   [Issue 5](https://github.com/wmo-im/BUFR4/issues/5)    | Additional bio-geochemical sequences for data from Argo profiling floats  |    David    | Delayed by issue 16 (Glider template).  |
-
+|     13.     |   [Issue 102](https://github.com/wmo-im/BUFR4/issues/102)    | Create 0 02 012   |    Anna   | In discussion |
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
 
