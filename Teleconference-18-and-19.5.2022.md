@@ -88,21 +88,21 @@ The list of issues under consideration, divided into substantial ones and those 
 
 # List of participants
 
-|No.   |  Name |  Agency | Apr. 26 | Apr. 28 |
+|No.   |  Name |  Agency | May. 18 | May. 19 |
 |---|---|---|---|---|
 | 1| Jeffrey ATOR  | NOAA  |  |  | 
-| 2 | Marijana CREPULJA  |  ECMWF | X | X | 
-| 3 | Simon Stuart ELLIOTT   |  EUMETSAT | X |   | 
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | X | X |
+| 2 | Marijana CREPULJA  |  ECMWF |  |  | 
+| 3 | Simon Stuart ELLIOTT   |  EUMETSAT |  |   | 
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  |  |
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada ||   |
-| 6 | Sibylle KREBBER  |  DWD | X  | X |
+| 6 | Sibylle KREBBER  |  DWD |   |  |
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |  |  |
-| 8 | Marian MAJAN   | HMEI | | X |
-| 9 | Sébastien VILLAUME |  ECMWF | X | X  |
+| 8 | Marian MAJAN   | HMEI | |  |
+| 9 | Sébastien VILLAUME |  ECMWF |  |   |
 | 10 | Richard WEEDON  | Met office  |  |   |
 | 11 | Enrico FUCILE  | WMO Secretariat  |   |  | 
 | 12 | Anna MILAN  | WMO Secretariat  | |   |
-| 13 | David BERRY  | WMO Secretariat  | X | X  | 
+| 13 | David BERRY  | WMO Secretariat  |  |   | 
 | 14 | Xiaoxia CHEN  | WMO Secretariat |  |    |
-| 15 | Fang XHAO | CMA | X | X |
-| 16 | XUE Lei | CMA | X | |
+| 15 | Fang XHAO | CMA |  |  |
+| 16 | XUE Lei | CMA |  | |
