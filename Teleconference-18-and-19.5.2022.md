@@ -85,7 +85,8 @@ The list of issues under consideration, divided into substantial ones and those 
 * Codes are officially operational: mid-November 2022
 
 ## AOB
-* Development of standardized reporting practices for hourly reporting from GBON stations (Issue 107)
+* Meeting on May 19 is cancelled
+* (not discussed) Development of standardized reporting practices for hourly reporting from GBON stations (Issue 107)
 
 # List of participants
 
