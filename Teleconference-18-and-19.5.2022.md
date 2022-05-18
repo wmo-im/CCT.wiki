@@ -10,11 +10,11 @@
 1. AOB
 
 ## Secretariat Updates
-* Status of normalization of GRIB2 template notes questions (Anna)
-   * outstanding questions about note normalization are in issues with the "notes" label.
-   * https://github.com/wmo-im/GRIB2/issues?q=is%3Aopen+is%3Aissue+label%3Anotes
-* Status of normalization of BUFR4/CCT notes - Issues are closed, no further concerns at this point. 
-   * ([BUFR4 #74](https://github.com/wmo-im/BUFR4/issues/74) and [CCT #58](https://github.com/wmo-im/CCT/issues/58))
+* Need to finalize all FT22-2 proposals by the end of May/early June. 
+* brief overview of pending changes to the MoCs vI.2 for INFCOM-3
+  * New chapter on CF-NetCDF profiles
+  * New regulations for GBON requirements
+  * editorial updates based on WMO reform (e.g. change CBS to INFCOM)
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
