@@ -10,6 +10,7 @@
 1. AOB
 
 ## Secretariat Updates
+* New way to manage branches in GitHub
 * Need to finalize all FT22-2 proposals by the end of May/early June. 
 * brief overview of pending changes to the MoCs vI.2 for INFCOM-3
   * New chapter on CF-NetCDF profiles
