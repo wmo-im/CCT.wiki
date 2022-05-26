@@ -47,7 +47,7 @@ The list of issues under consideration, divided into substantial ones and those 
 |     8.     |   [Issue 113](https://github.com/wmo-im/BUFR4/issues/113)    |Code table 0 08 092 - Measurement uncertainty expression: New entry   |      Sybille   | No objections, reference to BIPM GUM to be included. |
 |     9.     |   [Issue 117](https://github.com/wmo-im/BUFR4/issues/117)    | New BUFR template for TROPICS |    Marijana      | In progress, wew sequence and elements discussed. Some uncertainty over bit flag meaning, Marijana to follow up with providers and to update proposal. Consultation with CGMS also required.|
 |     10.     |   [Issue 106](https://github.com/wmo-im/BUFR4/issues/106)    | Create new 3-15-023 sequence, to allow for use of correct range of WMO identifiers which cannot be stored using 3-15-013  |    Jeff       | In progresss.  |
-|     11.     |   [Issue 118](https://github.com/wmo-im/BUFR4/issues/118)    | New Table B descriptor for "Satellite sub-identifier"  |    Jeff       | In progresss.  |
+|     11.     |   [Issue 118](https://github.com/wmo-im/BUFR4/issues/118)    | New Table B descriptor for "Satellite sub-identifier"  |    Jeff       | branch updated, finalized |
 |     12.     |   [Issue 5](https://github.com/wmo-im/BUFR4/issues/5)    | Additional bio-geochemical sequences for data from Argo profiling floats  |    David    | Delayed by issue 16 (Glider template).  |
 |     13.     |   [Issue 102](https://github.com/wmo-im/BUFR4/issues/102)    | Create 0 02 012   |    Anna   | Closed, we wont fix it. |
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
