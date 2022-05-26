@@ -55,7 +55,7 @@ The list of issues under consideration, divided into substantial ones and those 
 
 |     No.    |     CCT       |     Issue                                                                                                                                                 |     Assignee                  |     Status                                                                     |
 |------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|    1.     |     [Issue 84](https://github.com/wmo-im/CCT/issues/84)   |  Add a new entry to C-8 to identify GNOS-2 and MWTS-3 on FY-3E  |        Liu Yiming    | No objections, branch to be created.  |
+|    1.     |     [Issue 84](https://github.com/wmo-im/CCT/issues/84)   |  Add a new entry to C-8 to identify GNOS-2 and MWTS-3 on FY-3E  |           | branch updated, finalized  |
 |    2.     |     [Issue 85](https://github.com/wmo-im/CCT/issues/85)   |     Add a new entry to C-2 Korean equipment code for WeatheX WxR-301D  |        Marijana    | No objections, branch to be created   |
 |    3.     |     [Issue 86](https://github.com/wmo-im/CCT/issues/86)   |     Add a new entry to C-8 to identify rescued satellite instruments, ALTIUS and TMS  |        Marijana    |  In progress, CGMS to be asked to assign code numbers.  |
 |    4.     |     [Issue 88](https://github.com/wmo-im/CCT/issues/88)   |     Add new entry to C-5 to identify ALTIUS, EarthCARE and TROPICS  |        Marijana    |  In progress, some changes required as per disucssion in issue.  |
