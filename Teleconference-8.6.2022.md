@@ -90,7 +90,7 @@ The list of issues under consideration, divided into substantial ones and those 
 
 # List of participants
 
-|No.   |  Name |  Agency | Jun 8 | 
+|No.   |  Name |  Agency | Jun 8 |  |
 |---|---|---|---|---|
 | 1| Jeffrey ATOR  | NOAA  |  |  | 
 | 2 | Marijana CREPULJA  |  ECMWF |  |  | 
