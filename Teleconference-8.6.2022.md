@@ -60,7 +60,7 @@ The list of issues under consideration, divided into substantial ones and those 
 |    3.     |     [Issue 86](https://github.com/wmo-im/CCT/issues/86)   |     Add a new entry to C-8 to identify rescued satellite instruments, ALTIUS and TMS  |        Marijana    |   branch updated, finalized |
 |    4.     |     [Issue 88](https://github.com/wmo-im/CCT/issues/88)   |     Add new entry to C-5 to identify ALTIUS, EarthCARE and TROPICS  |        Marijana    |  In progress, some changes required as per disucssion in issue.  |
 |    5.     |     [Issue 82](https://github.com/wmo-im/CCT/issues/82)   | New entry in Common Code Table C12 for DBNet station of Cayenne (French Guiana)     |        Yann |  branch updated, finalized |
-|    6.     |     [Issue 91](https://github.com/wmo-im/CCT/issues/91)   | New entry in CCT C-14     |        Jeff |  No objection, branch to be created  |
+|    6.     |     [Issue 91](https://github.com/wmo-im/CCT/issues/91)   | New entry in CCT C-14     |        Jeff | branch updated, finalized  |
 |    7.     |     [Issue 92](https://github.com/wmo-im/CCT/issues/92)   | New H2O entries in C-14    |        Sebastien |  In progress, Sebastien to add code numbers for new entries.  |
 |    8.     |     [Issue 83](https://github.com/wmo-im/CCT/issues/83)   |    Add new data designators T1T2 to Manual on the GTS |        Anna |  In discussion  |
 |    E 1.     |     [Issue 89](https://github.com/wmo-im/CCT/issues/89)   |    Fix typo in Common Code table C-14   |        Sebastien     |  Typo to be fixed|
