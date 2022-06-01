@@ -30,7 +30,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 |     6.     |    [Issue 151](https://github.com/wmo-im/GRIB2/issues/151)    | Code Table 4.2 - add pH in discipline 0 category 20 |   Sebastien      |  branch updated, finalized |
 |  E. 1  |     [Issue 120](https://github.com/wmo-im/GRIB2/issues/120)    |  Code Table 4.240/Att.III - Error in function  |   Anna, Sibylle              |  Correction required, Sibylle has consulted with colleagues and will forward the correct verison David and Anna who will then update the Manual on Codes. |
 |  E. 2  |     [Issue 145](https://github.com/wmo-im/GRIB2/issues/145)    | Correct units in Code table 4.2 discipline 4 category 4   |   Anna              |  branch updated, finalized |
-|  E. 3 |     [Issue 144](https://github.com/wmo-im/GRIB2/issues/144)    |   Mistake in Flag table 3.4 - scanning mode |   Anna              |  |branch updated, finalized 
+|  E. 3 |     [Issue 144](https://github.com/wmo-im/GRIB2/issues/144)    |   Mistake in Flag table 3.4 - scanning mode |   Anna              |  |branch updated, finalized |
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
