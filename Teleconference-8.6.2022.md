@@ -37,7 +37,7 @@ The list of issues under consideration, divided into substantial ones and those 
 
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|     1.     |   [Issue 78](https://github.com/wmo-im/BUFR4/issues/78)    |  Proposal for BUFRCREX_CodeFlag_en_40.csv |    Simon       |  |   
+|     1.     |   [Issue 78](https://github.com/wmo-im/BUFR4/issues/78)    |  Proposal for BUFRCREX_CodeFlag_en_40.csv |    Simon       | still in process, move to next FT |   
 |     2.     |   [Issue 108](https://github.com/wmo-im/BUFR4/issues/108)    | New code for occultation sounding |    Marijana      | branch updated, finalized  | 
 |     3.     |   [Issue 111](https://github.com/wmo-im/BUFR4/issues/111)    | New BUFR codes for Retrieval identifier |    Marijana      | Discussion over name / text for new entry in code table (note also typo, Aelous -> Aeolus). Marijana to consult with the data providers and whether the entry can be made more generic.   | 
 |     4.     |   [Issue 115](https://github.com/wmo-im/BUFR4/issues/115)    | New BUFR template for CCI snow cover fraction |    Marijana      |sample provided, in validation of test data| 
