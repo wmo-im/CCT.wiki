@@ -1,5 +1,5 @@
 # Task Team on Table Driven Code Forms (TT-TDCF)
-## Teleconference 8.6.2022
+## Teleconference 8.6.2022.
 # Agenda
 1. Opening and approval of agenda
 1. Secretariat updates
