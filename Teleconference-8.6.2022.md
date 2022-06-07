@@ -40,15 +40,13 @@ The list of issues under consideration, divided into substantial ones and those 
 |     3.     |   [Issue 111](https://github.com/wmo-im/BUFR4/issues/111)    | New BUFR codes for Retrieval identifier |    Marijana      |  The data providers proposed a new name for the entry. Disscuss at the meeting. Branch updated     | 
 |     4.     |   [Issue 115](https://github.com/wmo-im/BUFR4/issues/115)    | New BUFR template for CCI snow cover fraction |    Marijana      | Sybille validated sample data. Branch updated, finalised.| 
 |     5.     |   [Issue 112](https://github.com/wmo-im/BUFR4/issues/112)    | New code for TROPICS in Satellite classification |    Marijana      |  branch updated, finalized| 
-|     6.     |   [Issue 109](https://github.com/wmo-im/BUFR4/issues/109)    | New BUFR descriptor for light source |    Marijana      | branch updated|
+|     6.     |   [Issue 109](https://github.com/wmo-im/BUFR4/issues/109)    | New BUFR descriptor for light source |    Marijana      | branch updated, Anna to check if note has been added correctly|
 |     7.     |   [Issue 114](https://github.com/wmo-im/BUFR4/issues/114)    |Code table 0 20 009 - General weather indicator (TAF/METAR): new entry NCD  |      Sybille   | branch updated, finalized  |
-|     8.     |   [Issue 113](https://github.com/wmo-im/BUFR4/issues/113)    |Code table 0 08 092 - Measurement uncertainty expression: New entry   |      Sybille   | No objections, reference to BIPM GUM to be included. |
-|     9.     |   [Issue 117](https://github.com/wmo-im/BUFR4/issues/117)    | New BUFR template for TROPICS |    Marijana      | In progress, wew sequence and elements discussed. Some uncertainty over bit flag meaning, Marijana to follow up with providers and to update proposal. Consultation with CGMS also required.|
-|     10.     |   [Issue 106](https://github.com/wmo-im/BUFR4/issues/106)    | Create new 3-15-023 sequence, to allow for use of correct range of WMO identifiers which cannot be stored using 3-15-013  |    Jeff       | In progresss.  |
+|     8.     |   [Issue 113](https://github.com/wmo-im/BUFR4/issues/113)    |Code table 0 08 092 - Measurement uncertainty expression: New entry   |      Sybille   |  |
+|     9.     |   [Issue 117](https://github.com/wmo-im/BUFR4/issues/117)    | New BUFR template for TROPICS |    Marijana      |  Consultation with CGMS in progress, until mid June.|
+|     10.     |   [Issue 106](https://github.com/wmo-im/BUFR4/issues/106)    | Create new 3-15-023 sequence, to allow for use of correct range of WMO identifiers which cannot be stored using 3-15-013  |    Jeff       |  |
 |     11.     |   [Issue 118](https://github.com/wmo-im/BUFR4/issues/118)    | New Table B descriptor for "Satellite sub-identifier"  |    Jeff       | branch updated, finalized |
-|     12.     |   [Issue 5](https://github.com/wmo-im/BUFR4/issues/5)    | Additional bio-geochemical sequences for data from Argo profiling floats  |    David    | Delayed by issue 16 (Glider template).  |
-|     13.     |   [Issue 102](https://github.com/wmo-im/BUFR4/issues/102)    | Create 0 02 012   |    Anna   | Closed, we wont fix it. |
-### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
+
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
 
 |     No.    |     CCT       |     Issue                                                                                                                                                 |     Assignee                  |     Status                                                                     |
@@ -56,13 +54,12 @@ The list of issues under consideration, divided into substantial ones and those 
 |    1.     |     [Issue 84](https://github.com/wmo-im/CCT/issues/84)   |  Add a new entry to C-8 to identify GNOS-2 and MWTS-3 on FY-3E  |  XUE Lei         | branch updated, finalized  |
 |    2.     |     [Issue 85](https://github.com/wmo-im/CCT/issues/85)   |     Add a new entry to C-2 Korean equipment code for WeatheX WxR-301D  |        Marijana    | branch updated, finalized  |
 |    3.     |     [Issue 86](https://github.com/wmo-im/CCT/issues/86)   |     Add a new entry to C-8 to identify rescued satellite instruments, ALTIUS and TMS  |        Marijana    |   branch updated, finalized |
-|    4.     |     [Issue 88](https://github.com/wmo-im/CCT/issues/88)   |     Add new entry to C-5 to identify ALTIUS, EarthCARE and TROPICS  |        Marijana    |  In progress, some changes required as per disucssion in issue.  |
+|    4.     |     [Issue 88](https://github.com/wmo-im/CCT/issues/88)   |     Add new entry to C-5 to identify ALTIUS, EarthCARE and TROPICS  |        Marijana    |  There is inconsistency with the numbers for TROPICS on WMO OSCAR and the numbers approved by CGMS.   |
 |    5.     |     [Issue 82](https://github.com/wmo-im/CCT/issues/82)   | New entry in Common Code Table C12 for DBNet station of Cayenne (French Guiana)     |        Yann |  branch updated, finalized |
 |    6.     |     [Issue 91](https://github.com/wmo-im/CCT/issues/91)   | New entry in CCT C-14     |        Jeff | branch updated, finalized  |
 |    7.     |     [Issue 92](https://github.com/wmo-im/CCT/issues/92)   | New H2O entries in C-14    |        Sebastien |  In progress, Sebastien to add code numbers for new entries.  |
-|    8.     |     [Issue 83](https://github.com/wmo-im/CCT/issues/83)   | Add new data designators T1T2 to Manual on the GTS |        Anna |  Closed, we wont fix it.  |
-|    9.     |     [Issue 103](https://github.com/wmo-im/CCT/issues/103)   |  Add new entry to C-5 for SMAP   |        Simon |    |
-|    10.     |     [Issue 104](https://github.com/wmo-im/CCT/issues/104)   | Add new entries to C-8 to identify SMAP instrument on SMAP spacecraft  |        Simon |    |
+|    8.     |     [Issue 103](https://github.com/wmo-im/CCT/issues/103)   |  Add new entry to C-5 for SMAP   |        Simon |    |
+|    9.     |     [Issue 104](https://github.com/wmo-im/CCT/issues/104)   | Add new entries to C-8 to identify SMAP instrument on SMAP spacecraft  |        Simon |    |
 |    E 1.     |     [Issue 89](https://github.com/wmo-im/CCT/issues/89)   |    Fix typo in Common Code table C-14   |        Sebastien     | branch updated, finalized |
 
 
