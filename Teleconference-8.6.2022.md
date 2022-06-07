@@ -10,12 +10,8 @@
 1. AOB
 
 ## Secretariat Updates
-* New way to manage branches in GitHub
-* Need to finalize all FT22-2 proposals by the end of May/early June. 
-* brief overview of pending changes to the MoCs vI.2 for INFCOM-3
-  * New chapter on CF-NetCDF profiles
-  * New regulations for GBON requirements
-  * editorial updates based on WMO reform (e.g. change CBS to INFCOM)
+* example of best practices when updating a branch: https://github.com/wmo-im/GRIB2/issues/153
+
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
