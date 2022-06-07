@@ -10,9 +10,9 @@
 1. AOB
 
 ## Secretariat Updates
-* Denis submitted an abstract on the DAYCLI message that will be presented at the [2nd Climate Observation Conference](https://www.eventsforce.net/eumetsat/frontend/reg/thome.csp?pageID=14409&ef_sel_menu=226&eventID=34) in October 2022. He is inviting members of this team to review the abstract by 14 of June and a draft of the presentation in September.
 * Example of best practices when updating a branch: https://github.com/wmo-im/GRIB2/issues/153
-
+## DAYCLI (Denis)
+* Denis submitted an abstract on the DAYCLI message that will be presented at the [2nd Climate Observation Conference](https://www.eventsforce.net/eumetsat/frontend/reg/thome.csp?pageID=14409&ef_sel_menu=226&eventID=34) in October 2022. He is inviting members of this team to review the abstract by 14 of June and a draft of the presentation in September.
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
