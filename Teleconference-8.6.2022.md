@@ -37,7 +37,7 @@ The list of issues under consideration, divided into substantial ones and those 
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
 |     1.     |   [Issue 78](https://github.com/wmo-im/BUFR4/issues/78)    |  Proposal for BUFRCREX_CodeFlag_en_40.csv |    Simon       | still in process, move to next FT |   
 |     2.     |   [Issue 108](https://github.com/wmo-im/BUFR4/issues/108)    | New code for occultation sounding |    Marijana      | branch updated, finalized  | 
-|     3.     |   [Issue 111](https://github.com/wmo-im/BUFR4/issues/111)    | New BUFR codes for Retrieval identifier |    Marijana      | Discussion over name / text for new entry in code table (note also typo, Aelous -> Aeolus). Marijana to consult with the data providers and whether the entry can be made more generic.   | 
+|     3.     |   [Issue 111](https://github.com/wmo-im/BUFR4/issues/111)    | New BUFR codes for Retrieval identifier |    Marijana      |  The data providers proposed a new name for the entry. Disscuss at the meeting. Branch updated     | 
 |     4.     |   [Issue 115](https://github.com/wmo-im/BUFR4/issues/115)    | New BUFR template for CCI snow cover fraction |    Marijana      |sample provided, in validation of test data| 
 |     5.     |   [Issue 112](https://github.com/wmo-im/BUFR4/issues/112)    | New code for TROPICS in Satellite classification |    Marijana      |  branch updated, finalized| 
 |     6.     |   [Issue 109](https://github.com/wmo-im/BUFR4/issues/109)    | New BUFR descriptor for light source |    Marijana      | branch updated|
