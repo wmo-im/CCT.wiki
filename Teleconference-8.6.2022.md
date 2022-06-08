@@ -87,20 +87,20 @@ The list of issues under consideration, divided into substantial ones and those 
 # List of participants
 
 |No.   |  Name |  Agency | Jun 8 |  
-|---|---|---|---|## 
+|---|---|---|---|
 | 1| Jeffrey ATOR  | NOAA  | X |   
 | 2 | Marijana CREPULJA  |  ECMWF | X |   
 | 3 | Simon Stuart ELLIOTT   |  EUMETSAT | X |  
 | 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | X |
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada | |  
 | 6 | Sibylle KREBBER  |  DWD |X|
-| 7 | Abderrazak LEMKHENTER| Météo Maroc  |  |  |
+| 7 | Abderrazak LEMKHENTER| Météo Maroc  | X |
 | 8 | Marian MAJAN   | HMEI | X |
 | 9 | Sébastien VILLAUME |  ECMWF | X |
 | 10 | Richard WEEDON  | Met office  |   |
-| 11 | XUE Lei | CMA |  | |
+| 11 | XUE Lei | CMA | |
 | 12 | Antoine MERLE | EUMETSAT| X |
-| 13 | Enrico FUCILE  | WMO Secretariat  |    | 
+| 13 | Enrico FUCILE  | WMO Secretariat  |  | 
 | 14 | Anna MILAN  | WMO Secretariat  | X | 
 | 15 | David BERRY  | WMO Secretariat  |  |  
 | 16 | Denis Stuber  |  | X | 
