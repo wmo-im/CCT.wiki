@@ -15,6 +15,7 @@
 ## DAYCLI (Denis)
 * Denis submitted an abstract on the DAYCLI message that will be presented at the [2nd Climate Observation Conference](https://www.eventsforce.net/eumetsat/frontend/reg/thome.csp?pageID=14409&ef_sel_menu=226&eventID=34) in October 2022. He is inviting members of this team to review the abstract by 14 of June and a draft of the presentation in September.
 
+
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
 
@@ -80,26 +81,26 @@ The list of issues under consideration, divided into substantial ones and those 
 * Codes are officially operational: mid-November 2022
 
 ## AOB
-* Meeting on May 19 is cancelled
-* (not discussed) Development of standardized reporting practices for hourly reporting from GBON stations (Issue 107)
+* The team discussed options for an inperson meeting in 2023
+* Next meeting will be sometime in September and dates will be determined by a Doodle Poll
 
 # List of participants
 
 |No.   |  Name |  Agency | Jun 8 |  
-|---|---|---|---|---|
+|---|---|---|---|## 
 | 1| Jeffrey ATOR  | NOAA  | X |   
 | 2 | Marijana CREPULJA  |  ECMWF | X |   
-| 3 | Simon Stuart ELLIOTT   |  EUMETSAT |  |   | 
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  |  |
-| 5 | Tom KRALIDIS |  Environment and Climate Change Canada ||   |
-| 6 | Sibylle KREBBER  |  DWD |  |  |
+| 3 | Simon Stuart ELLIOTT   |  EUMETSAT | X |  
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | X |
+| 5 | Tom KRALIDIS |  Environment and Climate Change Canada | |  
+| 6 | Sibylle KREBBER  |  DWD |X|
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |  |  |
-| 8 | Marian MAJAN   | HMEI |  |  |
-| 9 | Sébastien VILLAUME |  ECMWF |  |   |
-| 10 | Richard WEEDON  | Met office  |  |   |
-| 11 | Enrico FUCILE  | WMO Secretariat  |   |  | 
-| 12 | Anna MILAN  | WMO Secretariat  |  |   |
-| 13 | David BERRY  | WMO Secretariat  |  |   | 
-| 14 | Xiaoxia CHEN  | WMO Secretariat |  |    |
-| 15 | XUE Lei | CMA |  | |
-| 16 | Antoine MERLE | EUMETSAT|  | |
+| 8 | Marian MAJAN   | HMEI | X |
+| 9 | Sébastien VILLAUME |  ECMWF | X |
+| 10 | Richard WEEDON  | Met office  |   |
+| 11 | XUE Lei | CMA |  | |
+| 12 | Antoine MERLE | EUMETSAT| X |
+| 13 | Enrico FUCILE  | WMO Secretariat  |    | 
+| 14 | Anna MILAN  | WMO Secretariat  | X | 
+| 15 | David BERRY  | WMO Secretariat  |  |  
+| 16 | Denis Stuber  |  | X | 
