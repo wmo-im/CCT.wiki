@@ -1,5 +1,5 @@
 # Task Team on Table Driven Code Forms (TT-TDCF)
-## Teleconference 8.6.2022.
+## Teleconference 8.6.2022
 # Agenda
 1. Opening and approval of agenda
 1. Secretariat updates
@@ -85,10 +85,10 @@ The list of issues under consideration, divided into substantial ones and those 
 
 # List of participants
 
-|No.   |  Name |  Agency | Jun 8 |  |
+|No.   |  Name |  Agency | Jun 8 |  
 |---|---|---|---|---|
-| 1| Jeffrey ATOR  | NOAA  |  |  | 
-| 2 | Marijana CREPULJA  |  ECMWF |  |  | 
+| 1| Jeffrey ATOR  | NOAA  | X |   
+| 2 | Marijana CREPULJA  |  ECMWF | X |   
 | 3 | Simon Stuart ELLIOTT   |  EUMETSAT |  |   | 
 | 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  |  |
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada ||   |
