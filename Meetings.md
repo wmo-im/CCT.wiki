@@ -1,4 +1,6 @@
 # ET-Data/TT-TDCF
+*   [Teleconference 8 June 2022](https://github.com/wmo-im/CCT/wiki/Teleconference-8.6.2022)
+*   [Teleconference 18 & 19 May 2022](https://github.com/wmo-im/CCT/wiki/Teleconference-18-and-19.5.2022)
 *   [Teleconference 26 & 28 April 2022](https://github.com/wmo-im/CCT/wiki/Teleconference-26-and-28.4.2022)
 *   [Teleconference 16 March 2022](https://github.com/wmo-im/CCT/wiki/Teleconference-16.3.2022)
 *   [Teleconference 14 December 2021](https://github.com/wmo-im/CCT/wiki/Teleconference-14.12.2021)
