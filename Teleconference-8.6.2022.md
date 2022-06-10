@@ -41,11 +41,11 @@ The list of issues under consideration, divided into substantial ones and those 
 |     2.     |   [Issue 111](https://github.com/wmo-im/BUFR4/issues/111)    | New BUFR codes for Retrieval identifier |    Marijana      |  The data providers proposed a new name for the entry. Disscuss at the meeting. Branch updated     | 
 |     3.     |   [Issue 115](https://github.com/wmo-im/BUFR4/issues/115)    | New BUFR template for CCI snow cover fraction |    Marijana      | Sybille validated sample data. Branch updated, finalised.| 
 |     4.     |   [Issue 112](https://github.com/wmo-im/BUFR4/issues/112)    | New code for TROPICS in Satellite classification |    Marijana      |  branch updated, finalized| 
-|     5.     |   [Issue 109](https://github.com/wmo-im/BUFR4/issues/109)    | New BUFR descriptor for light source |    Marijana      | branch updated, Anna to check if note has been added correctly|
+|     5.     |   [Issue 109](https://github.com/wmo-im/BUFR4/issues/109)    | New BUFR descriptor for light source |    Marijana      | branch updated, finalized |
 |     6.     |   [Issue 114](https://github.com/wmo-im/BUFR4/issues/114)    |Code table 0 20 009 - General weather indicator (TAF/METAR): new entry NCD  |      Sybille   | branch updated, finalized  |
-|     7.     |   [Issue 113](https://github.com/wmo-im/BUFR4/issues/113)    |Code table 0 08 092 - Measurement uncertainty expression: New entry   |      Sybille   |  |
+|     7.     |   [Issue 113](https://github.com/wmo-im/BUFR4/issues/113)    |Code table 0 08 092 - Measurement uncertainty expression: New entry   |      Sybille   | branch updated, finalized |
 |     8.     |   [Issue 117](https://github.com/wmo-im/BUFR4/issues/117)    | New BUFR template for TROPICS |    Marijana      |  Consultation with CGMS in progress, until mid June.|
-|     9.     |   [Issue 106](https://github.com/wmo-im/BUFR4/issues/106)    | Create new 3-15-023 sequence, to allow for use of correct range of WMO identifiers which cannot be stored using 3-15-013  |    Jeff       |  |
+|     9.     |   [Issue 106](https://github.com/wmo-im/BUFR4/issues/106)    | Create new 3-15-023 sequence, to allow for use of correct range of WMO identifiers which cannot be stored using 3-15-013  |    Jeff       | branch updated, finalized |
 |     10.     |   [Issue 118](https://github.com/wmo-im/BUFR4/issues/118)    | New Table B descriptor for "Satellite sub-identifier"  |    Jeff       | branch updated, finalized |
 
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
