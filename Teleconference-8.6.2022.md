@@ -26,7 +26,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 |     1.     |    [Issue 147](https://github.com/wmo-im/GRIB2/issues/147)    |     New parameters and table for vegetation/irrigation/wetland (code Table 4.2 and new Code table 4.239 )    |   Sebastien      |   |
 |     2.     |    [Issue 146](https://github.com/wmo-im/GRIB2/issues/146)    |  New category "Urban area" within discipline 2 "Land Surface Products"    |   Sebastien      | |
 |     3.     |    [Issue 150](https://github.com/wmo-im/GRIB2/issues/150)    | Code Table 4.2: parameters related to energy/water budgets |   Sebastien      |   |
-|     4.     |    [Issue 149](https://github.com/wmo-im/GRIB2/issues/149)    | Code table 4.2 - New parameters for ocean modelling (part 2) |   Sebastien      | |
+|     4.     |    [Issue 149](https://github.com/wmo-im/GRIB2/issues/149)    | Code table 4.2 - New parameters for ocean modelling (part 2) |   Sebastien      |branch updated, finalized |
 |     5.     |    [Issue 151](https://github.com/wmo-im/GRIB2/issues/151)    | Code Table 4.2 - add pH in discipline 0 category 20 |   Sebastien      |  branch updated, finalized |
 |  E. 1  |     [Issue 120](https://github.com/wmo-im/GRIB2/issues/120)    |  Code Table 4.240/Att.III - Error in function  |   Anna, Sibylle              | Edit PDF only  |
 |  E. 2  |     [Issue 145](https://github.com/wmo-im/GRIB2/issues/145)    | Correct units in Code table 4.2 discipline 4 category 4   |   Anna              |  branch updated, finalized |
