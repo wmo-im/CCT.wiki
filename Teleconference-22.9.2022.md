@@ -37,8 +37,8 @@ Outstanding issues of FT2022-1
 Outstanding issues of FT2022-1
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|    1.     |   [Issue 78](https://github.com/wmo-im/BUFR4/issues/78)|  Proposal for BUFRCREX_CodeFlag_en_40.csv |     Simon     |  To be discussed in FT2022-2  | 
-|    2.     |   |  New BUFR template for the TROPICS  |    Marijana      |  To discuss the sequence with interested parties, only table B descriptor was added in FT2022-2 ([Issue 132](https://github.com/wmo-im/BUFR4/issues/132)) | 
+|    1.     |   [Issue 78](https://github.com/wmo-im/BUFR4/issues/78)|  Proposal for BUFRCREX_CodeFlag_en_40.csv |     Simon     |  To be discussed in FT2023-1  | 
+|    2.     |  [Issue 132](https://github.com/wmo-im/BUFR4/issues/132 |  New BUFR template for the TROPICS  |    Marijana      |  To discuss the sequence with interested parties, only table B descriptor was added in FT2022-2 ([Issue 117](https://github.com/wmo-im/BUFR4/issues/117)) | 
 
 
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
@@ -52,8 +52,8 @@ No outstanding issues
 * Chair confirms that the proposal is finalized and the associated branch is updated, and moved the issue to the "validated" status.
 
 ## AOB
-* Development of standardized reporting practices (possibly including a new BUFR sequence) for hourly reporting from GBON stations 
-  ([Issue 107](https://github.com/wmo-im/BUFR4/issues/107)) submitted to IFCOM
+* The GBON regulations submitted to the INFCOM in July 
+  ([Issue 107](https://github.com/wmo-im/BUFR4/issues/107)) 
 
 ## Other discussions
 
