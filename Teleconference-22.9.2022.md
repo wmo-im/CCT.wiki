@@ -10,15 +10,15 @@
 1. AOB
 
 ## Schedule for FT2022-2
-* One-hour meeting to confirm schedule: September 22, 14-15 CET or 13-14 UTC
-* Deadline for submission of proposals: October 1
-* Two 2-hour meetings to review new proposals: October 3-4, 14-16 CEDT or 12-14 UTC
-* Two 2-hour meetings to conclude the proposals: November 1-12,  14-16 CEDT or 12-14 UTC
-* Deadline for validation (if not completed by the meeting above): June 3
-* One additional meeting to finalize remaining issues if necessary: December 8,  14-16 CEDT or 12-14 UTC
-* National Focal Point review:  2022
-* WMO adoption process:  2022
-* Codes are officially operational:  2022
+* One-hour meeting to confirm schedule: September 22, 11-12 UTC
+* Deadline for submission of proposals: October 3
+* Two 2-hour meetings to review new proposals: October 4-5, 12-14 UTC
+* Two 2-hour meetings to conclude the proposals: November 1-2,  12-14 UTC
+* Deadline for validation (if not completed by the meeting above): December 2
+* Two 2-hour meetings to finalize remaining issues if necessary : December 6-7,  12-14 UTC
+* National Focal Point review: mid January 2023
+* WMO adoption process: mid March 2023
+* Codes are officially operational: mid May 2023
 
 ## Updates on specific activities
 
