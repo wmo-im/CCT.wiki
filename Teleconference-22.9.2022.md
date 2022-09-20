@@ -1,0 +1,62 @@
+## Teleconference 22.9.2022
+# Agenda
+1. Opening and approval of agenda
+1. Schedule of FT2023-1
+1. Secretariat updates
+1. Updates on specific activities
+1. Outstanding GRIB issues
+1. Outstanding BUFR issues
+1. Outstanding Common Code Tables issues
+1. AOB
+
+## Schedule for FT2022-2
+* One-hour meeting to confirm schedule: September 22, 14-15 CET or 13-14 UTC
+* Deadline for submission of proposals: October 1
+* Two 2-hour meetings to review new proposals: October 3-4, 14-16 CEDT or 12-14 UTC
+* Two 2-hour meetings to conclude the proposals: November 1-12,  14-16 CEDT or 12-14 UTC
+* Deadline for validation (if not completed by the meeting above): June 3
+* One additional meeting to finalize remaining issues if necessary: December 8,  14-16 CEDT or 12-14 UTC
+* National Focal Point review:  2022
+* WMO adoption process:  2022
+* Codes are officially operational:  2022
+
+## Updates on specific activities
+
+
+## Secretariat Updates 
+
+
+### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
+Outstanding issues of FT2022-1
+|     No.    |     GRIB2       |     Issue                                                                            |     Assignee                  |     Status                                                                     |
+|------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|     1.     |    [Issue 89](https://github.com/wmo-im/GRIB2/issues/89)    |     Surface adjusted wind (UK)   |      Richard   |  in discussion   | 
+
+
+### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
+Outstanding issues of FT2022-1
+|     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |     Status                                                                     |
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|    1.     |   [Issue 78](https://github.com/wmo-im/BUFR4/issues/78)|  Proposal for BUFRCREX_CodeFlag_en_40.csv |     Simon     |  To be discussed in FT2022-2  | 
+|    2.     |   |  New BUFR template for the TROPICS  |    Marijana      |  To discuss the sequence with interested parties, only table B descriptor was added in FT2022-2 ([Issue 132](https://github.com/wmo-im/BUFR4/issues/132)) | 
+
+
+### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
+No outstanding issues
+
+
+## Recommended practice of Github issue management
+* When a new proposal (issue) is created, the issue is generally assigned to the person who makes the proposal and put in "submitted" status.
+* Once the team agrees to the general approach and decides to go to validation status, chair moves the issue to "in validation" status and the Secretariat creates a branch. If further discussion is necessary, the issue is moved to "in discussion" status.
+* Once the team agrees to the final proposal, asignee consolidates the finalized the proposal in the original post, updates the branch, and post a comment saying "branch updated" with mention to Chair and the Secretariat. (Please do not change issue status.)
+* Chair confirms that the proposal is finalized and the associated branch is updated, and moved the issue to the "validated" status.
+
+## AOB
+* Development of standardized reporting practices (possibly including a new BUFR sequence) for hourly reporting from GBON stations 
+  ([Issue 107](https://github.com/wmo-im/BUFR4/issues/107)) submitted to IFCOM
+
+## Other discussions
+
+
+
+# List of participants
