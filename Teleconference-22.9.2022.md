@@ -38,7 +38,7 @@ Outstanding issues of FT2022-1
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |     Status                                                                     |
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
 |    1.     |   [Issue 78](https://github.com/wmo-im/BUFR4/issues/78)|  Proposal for BUFRCREX_CodeFlag_en_40.csv |     Simon     |  To be discussed in FT2023-1  | 
-|    2.     |  [Issue 132](https://github.com/wmo-im/BUFR4/issues/132 |  New BUFR template for the TROPICS  |    Marijana      |  To discuss the sequence with interested parties, only table B descriptor was added in FT2022-2 ([Issue 117](https://github.com/wmo-im/BUFR4/issues/117)) | 
+|    2.     |  [Issue 132](https://github.com/wmo-im/BUFR4/issues/132) |  New BUFR template for the TROPICS  |    Marijana      |  To discuss the sequence with interested parties, only table B descriptor was added in FT2022-2 ([Issue 117](https://github.com/wmo-im/BUFR4/issues/117)) | 
 
 
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
