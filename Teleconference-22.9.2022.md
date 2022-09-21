@@ -9,11 +9,11 @@
 1. Outstanding Common Code Tables issues
 1. AOB
 
-## Schedule for FT2022-2
+## Schedule for FT2023-1
 * One-hour meeting to confirm schedule: September 22, 11-12 UTC
-* Deadline for submission of proposals: October 3
+* *Deadline for submission of proposals: October 3*
 * Two 2-hour meetings to review new proposals: October 4-5, 12-14 UTC
-* Two 2-hour meetings to conclude the proposals: November 1-2,  12-14 UTC
+* Two 2-hour meetings to conclude the proposals: November 1, 11-13 UTC and November 2, 12-14 UTC
 * Deadline for validation (if not completed by the meeting above): December 2
 * Two 2-hour meetings to finalize remaining issues if necessary : December 6-7,  12-14 UTC
 * National Focal Point review: mid January 2023
