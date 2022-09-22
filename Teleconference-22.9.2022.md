@@ -45,6 +45,9 @@ Outstanding issues of FT2022-1
 ### [Common Code Tables](https://github.com/wmo-im/CCT/projects/2)
 No outstanding issues
 
+new issues: 
+1. https://github.com/wmo-im/CCT/issues/110
+1. https://github.com/wmo-im/CCT/issues/108
 
 ## Recommended practice of Github issue management
 * When a new proposal (issue) is created, the issue is generally assigned to the person who makes the proposal and put in "submitted" status.
