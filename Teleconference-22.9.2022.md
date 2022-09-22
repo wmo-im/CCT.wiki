@@ -22,7 +22,7 @@
 * Codes are officially operational: mid-May 2023
 
 ## Updates on specific activities
-
+* The team expressed interest for an in-person meeting in 2023
 
 ## Secretariat Updates 
 
