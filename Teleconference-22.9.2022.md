@@ -23,9 +23,9 @@
 
 ## Updates on specific activities
 * The team expressed interest for an in-person meeting in 2023
+* (Simon) EUMETSAT has 20 new satellite data products and they all need new sequences and descriptors for FT and will need validation. Most of them will probably be ready for FT2023-2; 
 
-## Secretariat Updates 
-
+# Team discussed a couple of the issues 
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 Outstanding issues of FT2022-1
