@@ -32,7 +32,9 @@ Outstanding issues of FT2022-1
 |     No.    |     GRIB2       |     Issue                                                                            |     Assignee                  |     Status                                                                     |
 |------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
 |     1.     |    [Issue 89](https://github.com/wmo-im/GRIB2/issues/89)    |     Surface adjusted wind (UK)   |      Richard   |  in discussion   | 
-
+ 
+new issues: 
+1. https://github.com/wmo-im/GRIB2/issues/166
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 Outstanding issues of FT2022-1
