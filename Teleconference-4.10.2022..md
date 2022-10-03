@@ -32,7 +32,7 @@ The list of issues under consideration, divided into substantial ones and those 
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
 |     1.     |       | New code for occultation sounding |    Simon    | 
 
-
+### [CCT](https://github.com/wmo-im/CCT/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
 
 |     No.    |     CCT       |     Issue                                                                                                                                                 |     Assignee                  |                                                                       |
