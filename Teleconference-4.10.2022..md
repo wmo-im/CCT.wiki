@@ -39,7 +39,7 @@ The list of issues under consideration, divided into substantial ones and those 
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
 |     1.     |[Issue 108](https://github.com/wmo-im/CCT/issues/108)| Change name of Turkey|      | 
 |     2.     |[Issue 110](https://github.com/wmo-im/CCT/issues/110)| Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements|       |
-|     3.     |[Issue 113](https://github.com/wmo-im/CCT/issues/113)| C08.csv, new entry to identify GEMS and OMPS-limb instruments|      | 
+|     3.     |[Issue 113](https://github.com/wmo-im/CCT/issues/113)| C08.csv, new entry to identify GEMS and OMPS-limb instruments|   Marijana   | 
 
 ## Recommended practice of Github issue management
 * When a new proposal (issue) is created, the issue is generally assigned to the person who makes the proposal and put in "submitted" status.
@@ -47,20 +47,20 @@ The list of issues under consideration, divided into substantial ones and those 
 * Once the team agrees to the final proposal, asignee consolidates the finalized the proposal in the original post, updates the branch, and post a comment saying "branch updated" with mention to Chair and the Secretariat. (Please do not change issue status.)
 * Chair confirms that the proposal is finalized and the associated branch is updated, and moved the issue to the "validated" status.
 
-## Schedule for FT2022-2
-* One 2-hour meeting to confirm schedule: March 16
-* Deadline for submission of proposals: March 31
-* Two 2-hour meetings to review new proposals: April 26 & 28
-* Two 2-hour meetings to conclude the proposals: May 18-19
-* Deadline for validation (if not completed by the meeting above): June 3
-* One additional meeting to finalize remaining issues if necessary: June 8
-* National Focal Point review: mid-July 2022
-* WMO adoption process: mid-September 2022
-* Codes are officially operational: mid-November 2022
+## Schedule for FT2023-1
+* One-hour meeting to confirm schedule: September 22, 11-12 UTC
+* Deadline for submission of proposals: October 3
+* Two 2-hour meetings to review new proposals: October 4-5, 12-14 UTC
+* Two 2-hour meetings to conclude the proposals: November 1, 11-13 UTC and November 2, 12-14 UTC
+* Deadline for validation (if not completed by the meeting above): December 2
+* Two 2-hour meetings to finalize remaining issues if necessary : December 6-7, 12-14 UTC
+* Finalize all proposals - mid January 2023
+* National Focal Point review: first of February 2023
+* WMO adoption process: first of April 2023
+* Codes are officially operational: mid-May 2023
 
 ## AOB
-* The team discussed options for an inperson meeting in 2023
-* Next meeting will be sometime in September and dates will be determined by a Doodle Poll
+
 
 # List of participants
 
