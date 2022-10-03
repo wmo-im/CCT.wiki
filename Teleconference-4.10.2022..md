@@ -7,7 +7,7 @@
 1. Review of GRIB proposals
 1. Review of BUFR proposals
 1. Review of Common Code Tables proposals
-1. Schedule of FT2022-2
+1. Schedule of FT2023-1
 1. AOB
 
 ## Secretariat Updates
