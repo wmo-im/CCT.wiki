@@ -35,10 +35,10 @@ The list of issues under consideration, divided into substantial ones and those 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
 
-|     No.    |     CCT       |     Issue                                                                                                                                                 |     Assignee                  |                                                                       |
-|------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|
-|    1.     |     [Issue 113](https://github.com/wmo-im/CCT/issues/113)   |Change name of Turkey|       | 
-|    2.     |     [Issue 110](https://github.com/wmo-im/CCT/issues/110)   |Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements|         |
+|     No.    |     CCT      |     Issue                                                                                                                                           |     Assignee                  |   
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
+|     1.     |[Issue 113](https://github.com/wmo-im/CCT/issues/113)|Change name of Turkey|      | 
+|     2.     |[Issue 110](https://github.com/wmo-im/CCT/issues/110)|Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements|       |
 
 
 
