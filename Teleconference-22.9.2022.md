@@ -75,7 +75,7 @@ new issues:
 | 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | x |
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada | |  
 | 6 | Sibylle KREBBER  |  DWD |x|
-| 7 | Abderrazak LEMKHENTER| Météo Maroc  | |
+| 7 | Abderrazak LEMKHENTER| Météo Maroc  |x |
 | 8 | Marian MAJAN   | HMEI | x |
 | 9 | Sébastien VILLAUME |  ECMWF |  x|
 | 10 | Richard WEEDON  | Met office  |   |
