@@ -29,7 +29,9 @@ The list of issues under consideration, divided into substantial ones and those 
 
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |   
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
-|     1.     |   [Issue 108](https://github.com/wmo-im/BUFR4/issues/108)    | New code for occultation sounding |    Marijana      | b
+|     1.     |   [Issue 108](https://github.com/wmo-im/BUFR4/issues/108)    | New code for occultation sounding |    Marijana      | 
+
+
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
 
 |     No.    |     CCT       |     Issue                                                                                                                                                 |     Assignee                  |     Status                                                                     |
