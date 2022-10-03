@@ -28,7 +28,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
 
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |   
-|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|-
+|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
 |     1.     |   [Issue 108](https://github.com/wmo-im/BUFR4/issues/108)    | New code for occultation sounding |    Marijana      | b
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
 
