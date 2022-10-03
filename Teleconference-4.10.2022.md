@@ -21,8 +21,9 @@ The list of issues proposed so far, divided into substantial ones and those with
 
 |     No.    |     GRIB2       |     Issue                                                                            |     Assignee                                                                                     |
 |------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|
-|     1.     |    [Issue 147](https://github.com/wmo-im/GRIB2/issues/147)    |     New parameters and table for vegetation/irrigation/wetland (code Table 4.2 and new Code table 4.239 )    |   Sebastien      |
-
+|     1.     |    [Issue 167](https://github.com/wmo-im/GRIB2/issues/167)    | New section 4 templates to encode 2D wave spectra and wave parameters selected by wave period|   Sebastien      |
+|     2.     |    [Issue 166](https://github.com/wmo-im/GRIB2/issues/166)    | New section 4 templates to encode 2D wave spectra and wave parameters selected by wave period|   Sebastien      |
+|     3.     |    [Issue 157](https://github.com/wmo-im/GRIB2/issues/157)    | New section 4 templates to encode 2D wave spectra and wave parameters selected by wave period|        |
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
