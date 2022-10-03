@@ -1,5 +1,5 @@
 # Task Team on Table Driven Code Forms (TT-TDCF)
-## Teleconference 4.10.2022
+## Teleconference 4.10.2022.
 # Agenda
 1. Opening and approval of agenda
 1. Secretariat updates
@@ -30,23 +30,15 @@ The list of issues under consideration, divided into substantial ones and those 
 
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |   
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
-|     1.     |   [Issue 108](https://github.com/wmo-im/BUFR4/issues/108)    | New code for occultation sounding |    Marijana      | 
+|     1.     |       | New code for occultation sounding |    Simon    | 
 
 
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
 
-|     No.    |     CCT       |     Issue                                                                                                                                                 |     Assignee                  |     Status                                                                     |
-|------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
-|    1.     |     [Issue 84](https://github.com/wmo-im/CCT/issues/84)   |  Add a new entry to C-8 to identify GNOS-2 and MWTS-3 on FY-3E  |  XUE Lei         | branch updated, finalized  |
-|    2.     |     [Issue 85](https://github.com/wmo-im/CCT/issues/85)   |     Add a new entry to C-2 Korean equipment code for WeatheX WxR-301D  |        Marijana    | branch updated, finalized  |
-|    3.     |     [Issue 86](https://github.com/wmo-im/CCT/issues/86)   |     Add a new entry to C-8 to identify rescued satellite instruments, ALTIUS and TMS  |        Marijana    |   branch updated, finalized |
-|    4.     |     [Issue 88](https://github.com/wmo-im/CCT/issues/88)   |     Add new entry to C-5 to identify ALTIUS, EarthCARE and TROPICS  |        Marijana    |  branch updated, Anna to review   |
-|    5.     |     [Issue 82](https://github.com/wmo-im/CCT/issues/82)   | New entry in Common Code Table C12 for DBNet station of Cayenne (French Guiana)     |        Yann |  branch updated, finalized |
-|    6.     |     [Issue 91](https://github.com/wmo-im/CCT/issues/91)   | New entry in CCT C-14     |        Jeff | branch updated, finalized  |
-|    7.     |     [Issue 92](https://github.com/wmo-im/CCT/issues/92)   | New H2O entries in C-14    |        Sebastien |   branch updated, finalized  |
-|    8.     |     [Issue 103](https://github.com/wmo-im/CCT/issues/103)   |  Add new entry to C-5 for SMAP   |        Simon | branch updated  |   |
-|    9.     |     [Issue 104](https://github.com/wmo-im/CCT/issues/104)   | Add new entries to C-8 to identify SMAP instrument on SMAP spacecraft  |        Simon |  branch updated, finalized    |
-|    E 1.     |     [Issue 89](https://github.com/wmo-im/CCT/issues/89)   |    Fix typo in Common Code table C-14   |        Sebastien     | branch updated, finalized |
+|     No.    |     CCT       |     Issue                                                                                                                                                 |     Assignee                  |                                                                       |
+|------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-------------------------------|
+|    1.     |     [Issue 113](https://github.com/wmo-im/CCT/issues/113)   |Change name of Turkey|       | 
+|    2.     |     [Issue 110](https://github.com/wmo-im/CCT/issues/110)   |Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements|         |
 
 
 
