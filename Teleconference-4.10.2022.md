@@ -20,10 +20,9 @@ The team discussed the following proposals. All notes are in the comment section
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
 
 |     No.    |     GRIB2       |     Issue                                                                            |     Assignee                                                                                     |
-|------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|--------------------------------------------------------------------------------|
+|------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|
 |     1.     |    [Issue 147](https://github.com/wmo-im/GRIB2/issues/147)    |     New parameters and table for vegetation/irrigation/wetland (code Table 4.2 and new Code table 4.239 )    |   Sebastien      |
-|     2.     |    [Issue 146](https://github.com/wmo-im/GRIB2/issues/146)    |  New category "Urban area" within discipline 2 "Land Surface Products"    |   Sebastien      | 
-|     3.     |    [Issue 150](https://github.com/wmo-im/GRIB2/issues/150)    | Code Table 4.2: parameters related to energy/water budgets |   Sebastien      |   
+
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
