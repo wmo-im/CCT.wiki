@@ -22,8 +22,8 @@ The list of issues proposed so far, divided into substantial ones and those with
 |     No.    |     GRIB2       |     Issue                                                                            |     Assignee                                                                                     |
 |------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|
 |     1.     |    [Issue 167](https://github.com/wmo-im/GRIB2/issues/167)    | New section 4 templates to encode 2D wave spectra and wave parameters selected by wave period|   Sebastien      |
-|     2.     |    [Issue 166](https://github.com/wmo-im/GRIB2/issues/166)    | New section 4 templates to encode 2D wave spectra and wave parameters selected by wave period|   Sebastien      |
-|     3.     |    [Issue 157](https://github.com/wmo-im/GRIB2/issues/157)    | New section 4 templates to encode 2D wave spectra and wave parameters selected by wave period|        |
+|     2.     |    [Issue 166](https://github.com/wmo-im/GRIB2/issues/166)    | GRIB2_Template_4_91_ProductDefinitionTemplate_en.csv: Possible off-by-one error in description|   Sebastien      |
+|     3.     |    [Issue 157](https://github.com/wmo-im/GRIB2/issues/157)    | Categories 8-12 are defined in Common Code Table 4.1 but are not used in Code Table|        |
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
