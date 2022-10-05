@@ -8,13 +8,11 @@
 1. Review of Common Code Tables proposals
 1. Schedule of FT2023-1
 1. AOB
-
-## Secretariat Updates
-
+# Notes
+- The team discussed the following proposals. All notes are in the comment section of each issue. 
+- Antoine presented new proposal from Eumetsat (issue to be submitted)
 
 ## Fast-track 2023-1 proposals
-The team discussed the following proposals. All notes are in the comment section of each issue. 
-
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
 
