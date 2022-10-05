@@ -21,6 +21,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 |     No.    |     GRIB2       |     Issue                                                                            |     Assignee                                                                                     |
 |------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|
 |     1.     |    [Issue 170](https://github.com/wmo-im/GRIB2/issues/170)    | New Fire parameters in Code Table 4.2, discipline 2, category 4 Fire weather products |   Sebastien      |
+|     2.     |    [Issue 171](https://github.com/wmo-im/GRIB2/issues/171)    | New section 4 templates to encode optical products at a particular wavelength or for a particular wavelength range |   Sebastien      |
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
