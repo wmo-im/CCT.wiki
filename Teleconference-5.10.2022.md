@@ -26,7 +26,7 @@ The list of issues under consideration, divided into substantial ones and those 
 
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |   
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
-|     1.     |    [Issue 170](https://github.com/wmo-im/BUFR4/issues/136)    | Proposal for new BUFR table entries for EPS-SG : MWI, ICI, SCA, IAS 1, MWS |   Antoine    |
+|     1.     |    [Issue 136](https://github.com/wmo-im/BUFR4/issues/136)    | Proposal for new BUFR table entries for EPS-SG : MWI, ICI, SCA, IAS 1, MWS |   Antoine    |
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
