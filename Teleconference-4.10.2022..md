@@ -33,7 +33,7 @@ The list of issues under consideration, divided into substantial ones and those 
 
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |   
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
-|     1.     |[Issue 78](https://github.com/wmo-im/BUFR5/issues/78)|Proposal for BUFRCREX_CodeFlag_en_40.csv|    Simon    | 
+|     1.     |[Issue 78](https://github.com/wmo-im/BUFR4/issues/78)|Proposal for BUFRCREX_CodeFlag_en_40.csv|    Simon    | 
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
