@@ -88,7 +88,7 @@ The list of issues under consideration, divided into substantial ones and those 
 | 9 | Sébastien VILLAUME |  ECMWF | X |
 | 10 | Richard WEEDON  | Met office  |   |
 | 11 | XUE Lei | CMA |X|
-| 12 | Antoine MERLE | EUMETSAT|  |
+| 12 | Antoine MERLE | EUMETSAT| X |
 | 13 | Enrico FUCILE  | WMO Secretariat  |  | 
 | 14 | Anna MILAN  | WMO Secretariat  | X | 
 | 15 | David BERRY  | WMO Secretariat  |  |  
