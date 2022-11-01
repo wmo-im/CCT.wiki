@@ -1,9 +1,8 @@
 # Task Team on Table Driven Code Forms (TT-TDCF)
-## Teleconference 1 ans 2.11.2022.
+## Teleconference 1 and 2.11.2022.
 # Agenda
 1. Opening and approval of agenda
 1. Secretariat updates
-1. Daycli announcement (Denis)
 1. Review of GRIB proposals
 1. Review of BUFR proposals
 1. Review of Common Code Tables proposals
@@ -37,7 +36,12 @@ The list of issues under consideration, divided into substantial ones and those 
 
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |   
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
-|     1.     |[Issue 78](https://github.com/wmo-im/BUFR4/issues/78)|Proposal for BUFRCREX_CodeFlag_en_40.csv|    Simon    | 
+|     1.     |[Issue 132](https://github.com/wmo-im/BUFR4/issues/132) |  New BUFR template for the TROPICS  |    Marijana      |
+|     2.     |[Issue 78](https://github.com/wmo-im/BUFR4/issues/78)|Proposal for BUFRCREX_CodeFlag_en_40.csv|    Simon    | 
+|     3.     |[Issue 136](https://github.com/wmo-im/BUFR4/issues/136)    | Proposal for new BUFR table entries for EPS-SG : MWI, ICI, SCA, IAS 1, MWS |   Simon&Antoine    |
+|     4.     |[Issue 138](https://github.com/wmo-im/BUFR4/issues/139) |  Proposal for new BUFR table entries for FY-4 GIIRS| Xuelei)     |
+|     5.     |[Issue 138](https://github.com/wmo-im/BUFR4/issues/138) |  New BUFR template for Aerosol Optical Depth |    Marijana      |
+
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
