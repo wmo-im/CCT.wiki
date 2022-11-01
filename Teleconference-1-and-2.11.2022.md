@@ -10,7 +10,7 @@
 1. AOB
 
 ## Secretariat Updates
-
+- 
 
 ## Fast-track 2023-1 proposals
 The team discussed the following proposals. All notes are in the comment section of each issue. 
@@ -78,17 +78,21 @@ The list of issues under consideration, divided into substantial ones and those 
 |No.   |  Name |  Agency | November 1 |  
 |---|---|---|---|
 | 1| Jeffrey ATOR  | NOAA  |  |   
-| 2 | Marijana CREPULJA  |  ECMWF |  |   
-| 3 | Simon Stuart ELLIOTT   |  EUMETSAT |  |  
+| 2 | Marijana CREPULJA  |  ECMWF | X |   
+| 3 | Simon Stuart ELLIOTT   |  EUMETSAT | X |  
 | 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  |
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada | |  
-| 6 | Sibylle KREBBER  |  DWD ||
+| 6 | Sibylle KREBBER  |  DWD |X|
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |  |
 | 8 | Marian MAJAN   | HMEI |  |
-| 9 | Sébastien VILLAUME |  ECMWF |  |
+| 9 | Sébastien VILLAUME |  ECMWF | X |
 | 10 | Richard WEEDON  | Met office  |   |
-| 11 | XUE Lei | CMA | |
+| 11 | XUE Lei | CMA |X|
 | 12 | Antoine MERLE | EUMETSAT|  |
 | 13 | Enrico FUCILE  | WMO Secretariat  |  | 
-| 14 | Anna MILAN  | WMO Secretariat  |  | 
+| 14 | Anna MILAN  | WMO Secretariat  | X | 
 | 15 | David BERRY  | WMO Secretariat  |  |  
+
+## Guests
+1. LI Lu
+1. Lennart Robertson
