@@ -77,7 +77,7 @@ The list of issues under consideration, divided into substantial ones and those 
 | 1| Jeffrey ATOR  | NOAA  |  |   
 | 2 | Marijana CREPULJA  |  ECMWF | X |   
 | 3 | Simon Stuart ELLIOTT   |  EUMETSAT | X |  
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |  |
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  | X|
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada | |  
 | 6 | Sibylle KREBBER  |  DWD |X|
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |  |
