@@ -1,5 +1,5 @@
 # Task Team on Table Driven Code Forms (TT-TDCF)
-## Teleconference 4.10.2022.
+## Teleconference 1 ans 2.11.2022.
 # Agenda
 1. Opening and approval of agenda
 1. Secretariat updates
@@ -27,6 +27,10 @@ The list of issues proposed so far, divided into substantial ones and those with
 |     4.     |    [Issue 89](https://github.com/wmo-im/GRIB2/issues/89)    | Surface adjusted wind (UK)        | Richard
 |     5.     |    [Issue 168](https://github.com/wmo-im/GRIB2/issues/168)    | Lost wave parameters in Code Table 4.2 during Fast Track 2019-1      | Sebastien
 |     6.     |    [Issue 169](https://github.com/wmo-im/GRIB2/issues/169)    | New section 4 templates to encode anomalies, significance and other products in relation with a reference period   | Sebastien
+|     7.     |    [Issue 170](https://github.com/wmo-im/GRIB2/issues/170)    | New Fire parameters in Code Table 4.2, discipline 2, category 4 Fire weather products  | Sebastien
+|     8.     |    [Issue 171](https://github.com/wmo-im/GRIB2/issues/171)    | New section 4 templates to encode optical products at a particular wavelength or for a particular wavelength range | Sebastien
+|     9.     |    [Issue 172](https://github.com/wmo-im/GRIB2/issues/172)    | New Parameter entries in Code table 4.2 for Copernicus and Destination Earth projects | Sebastien
+|     10.     |    [Issue 173](https://github.com/wmo-im/GRIB2/issues/173)    | Updates to facilitate needs in modelling for nuclear protection | Tom Kralidis, ECCC; Lennart Robertson, SMHI; Yves Pelletier, ECCC
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
