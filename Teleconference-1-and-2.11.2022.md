@@ -9,9 +9,6 @@
 1. Schedule of FT2023-1
 1. AOB
 
-## Secretariat Updates
-- 
-
 ## Fast-track 2023-1 proposals
 The team discussed the following proposals. All notes are in the comment section of each issue. 
 
