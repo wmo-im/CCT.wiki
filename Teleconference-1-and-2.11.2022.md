@@ -38,6 +38,7 @@ The list of issues under consideration, divided into substantial ones and those 
 |     3.     |[Issue 136](https://github.com/wmo-im/BUFR4/issues/136)    | Proposal for new BUFR table entries for EPS-SG : MWI, ICI, SCA, IAS 1, MWS |   Simon & Antoine    |
 |     4.     |[Issue 138](https://github.com/wmo-im/BUFR4/issues/139) |  Proposal for new BUFR table entries for FY-4 GIIRS| Xuelei     |
 |     5.     |[Issue 138](https://github.com/wmo-im/BUFR4/issues/138) |  New BUFR template for Aerosol Optical Depth |    Marijana      |
+|     6.     |[Issue 16](https://github.com/wmo-im/BUFR4/issues/16) |  New Table D sequence for reporting observations from ocean gliders |      |
 
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
