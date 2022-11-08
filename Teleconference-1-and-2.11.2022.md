@@ -74,7 +74,7 @@ The list of issues under consideration, divided into substantial ones and those 
 # List of participants
 
 |No.   |  Name |  Agency | November 1 |  November 2|
-|---|---|---|---|
+|---|---|---|---|--|
 | 1| Jeffrey ATOR  | NOAA  |  |   |
 | 2 | Marijana CREPULJA  |  ECMWF | X |   X|
 | 3 | Simon Stuart ELLIOTT   |  EUMETSAT | X |  X|
