@@ -19,7 +19,7 @@ The list of issues proposed so far, divided into substantial ones and those with
 |------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|
 |     1.     |    [Issue 167](https://github.com/wmo-im/GRIB2/issues/167)    | New section 4 templates to encode 2D wave spectra and wave parameters selected by wave period|   Sebastien      |
 |     2.     |    [Issue 166](https://github.com/wmo-im/GRIB2/issues/166)    | GRIB2_Template_4_91_ProductDefinitionTemplate_en.csv: Possible off-by-one error in description|   Sebastien      |
-|     3.     |    [Issue 157](https://github.com/wmo-im/GRIB2/issues/157)    | Categories 8-12 are defined in Common Code Table 4.1 but are not used in Code Table|        |
+|     3.     |    [Issue 157](https://github.com/wmo-im/GRIB2/issues/157)    | Categories 8-12 are defined in Common Code Table 4.1 but are not used in Code Table|      Anna  |
 |     4.     |    [Issue 89](https://github.com/wmo-im/GRIB2/issues/89)    | Surface adjusted wind (UK)        | Richard & Mark
 |     5.     |    [Issue 168](https://github.com/wmo-im/GRIB2/issues/168)    | Lost wave parameters in Code Table 4.2 during Fast Track 2019-1      | Sebastien
 |     6.     |    [Issue 169](https://github.com/wmo-im/GRIB2/issues/169)    | New section 4 templates to encode anomalies, significance and other products in relation with a reference period   | Sebastien
