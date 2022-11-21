@@ -49,6 +49,7 @@ The list of issues under consideration, divided into substantial ones and those 
 |     1.     |[Issue 108](https://github.com/wmo-im/CCT/issues/108)| Change name of Turkey|   Anna   | 
 |     2.     |[Issue 110](https://github.com/wmo-im/CCT/issues/110)| Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements|    Anna   |
 |     3.     |[Issue 113](https://github.com/wmo-im/CCT/issues/113)| C08.csv, new entry to identify GEMS and OMPS-limb instruments|   Marijana   | 
+|     4.     |[Issue 114](https://github.com/wmo-im/CCT/issues/114)| CCT-13, New sub-category for aerosol|   Marijana   | 
 
 ## Recommended practice of Github issue management
 * When a new proposal (issue) is created, the issue is generally assigned to the person who makes the proposal and put in "submitted" status.
