@@ -85,7 +85,7 @@ The list of issues under consideration, divided into substantial ones and those 
 | 8 | Marian MAJAN   | HMEI |  ||
 | 9 | Sébastien VILLAUME |  ECMWF |  ||
 | 10 | Richard WEEDON  | Met office  |   ||
-| 11 | XUE Lei | CMA |X|X|
+| 11 | XUE Lei | CMA ||
 | 12 | Antoine MERLE | EUMETSAT|  ||
 | 13 | Enrico FUCILE  | WMO Secretariat  |  | |
 | 14 | Anna MILAN  | WMO Secretariat  |  | |
