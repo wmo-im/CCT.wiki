@@ -75,7 +75,7 @@ The list of issues under consideration, divided into substantial ones and those 
 
 # List of participants
 
-|No.   |  Name |  Agency | December 12 and 13 |  |
+|No.   |  Name |  Agency | December 12 | December 13 |
 |---|---|---|---|--|
 | 1| Jeffrey ATOR  | NOAA  | |   |
 | 2 | Marijana CREPULJA  |  ECMWF | | |
