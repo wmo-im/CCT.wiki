@@ -1,6 +1,6 @@
 * [Home](https://github.com/wmo-im/cct/wiki/Home)
 * [Meetings of ET-Data/TT-TDCF](https://github.com/wmo-im/cct/wiki/Meetings)
-  * [12 & 13.12.2022](https://github.com/wmo-im/CCT/wiki/Teleconference-12-and-13.11.2022)
+  * [12 & 13.12.2022](https://github.com/wmo-im/CCT/wiki/Teleconference-12-and-13-December-2022)
   * [21.11.2022](https://github.com/wmo-im/CCT/wiki/Teleconference-21.11.2022)
   * [1 & 2.11.2022](https://github.com/wmo-im/CCT/wiki/Teleconference-1-and-2.11.2022)
   * [5.10.2022](https://github.com/wmo-im/CCT/wiki/Teleconference-5.10.2022)
