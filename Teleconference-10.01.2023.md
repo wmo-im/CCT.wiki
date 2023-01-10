@@ -52,6 +52,8 @@ The list of issues under consideration, divided into substantial ones and those 
 |     5.     |[Issue 116](https://github.com/wmo-im/CCT/issues/116)| Add new entry in Common Code Table C12 to identify NOAA Satellite Operations Facility as a sub-centre for EUMETSAT |   Simon   |
 
 ## Other Proposals
+|     No.    |     GRIB2       |     Issue                                                                            |     Assignee                                                                                     |
+|------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|
 | 1. |    [Issue 163](https://github.com/wmo-im/GRIB2/issues/163)    | Divide CodeFlag_4_2.csv into multiple files|    Anna
 
 ## Recommended practice of Github issue management
