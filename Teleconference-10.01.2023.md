@@ -26,6 +26,8 @@ The list of issues proposed so far, divided into substantial ones and those with
 |     8.     |    [Issue 171](https://github.com/wmo-im/GRIB2/issues/171)    | New section 4 templates to encode optical products at a particular wavelength or for a particular wavelength range | Sebastien
 |     9.     |    [Issue 172](https://github.com/wmo-im/GRIB2/issues/172)    | New Parameter entries in Code table 4.2 for Copernicus and Destination Earth projects | Sebastien
 | 10.        |    [Issue 174](https://github.com/wmo-im/GRIB2/issues/174)    |Additional Fire Weather field to Code Table 4.2, Discipline 2, Category 4 (Fire Weather Products) |    Andrew Benjamin (NCEP/NOAA)/Jeff Baghet
+| 11.        |    [Issue 163](https://github.com/wmo-im/GRIB2/issues/163)    | Divide CodeFlag_4_2.csv into multiple files|    Anna
+
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
