@@ -56,6 +56,17 @@ The list of issues under consideration, divided into substantial ones and those 
 |------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|
 | 1. |    [Issue 163](https://github.com/wmo-im/GRIB2/issues/163)    | Divide CodeFlag_4_2.csv into multiple files|    Anna
 
+## Face to Face Meeting
+* (Anna) we should discuss options for the focus of the F2F meeting (Simon) will this be all of ET-Data, because this will change the scope and agenda of the meeting
+* other ideas: 
+  ** GeoJSON format
+  ** GRIB3
+  ** GRIB3 using BUFR5 structure?!
+  ** GBON requirements
+  ** WIGOS identifiers/other WIGOS issues
+* Most team members cannot meet in April
+
+
 ## Recommended practice of Github issue management
 * When a new proposal (issue) is created, the issue is generally assigned to the person who makes the proposal and put in "submitted" status.
 * Once the team agrees to the general approach and decides to go to validation status, chair moves the issue to "in validation" status and the Secretariat creates a branch. If further discussion is necessary, the issue is moved to "in discussion" status.
