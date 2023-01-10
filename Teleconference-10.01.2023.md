@@ -26,7 +26,6 @@ The list of issues proposed so far, divided into substantial ones and those with
 |     8.     |    [Issue 171](https://github.com/wmo-im/GRIB2/issues/171)    | New section 4 templates to encode optical products at a particular wavelength or for a particular wavelength range | Sebastien
 |     9.     |    [Issue 172](https://github.com/wmo-im/GRIB2/issues/172)    | New Parameter entries in Code table 4.2 for Copernicus and Destination Earth projects | Sebastien
 | 10.        |    [Issue 174](https://github.com/wmo-im/GRIB2/issues/174)    |Additional Fire Weather field to Code Table 4.2, Discipline 2, Category 4 (Fire Weather Products) |    Andrew Benjamin (NCEP/NOAA)/Jeff Baghet
-| 11.        |    [Issue 163](https://github.com/wmo-im/GRIB2/issues/163)    | Divide CodeFlag_4_2.csv into multiple files|    Anna
 
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
@@ -51,6 +50,10 @@ The list of issues under consideration, divided into substantial ones and those 
 |     3.     |[Issue 113](https://github.com/wmo-im/CCT/issues/113)| C08.csv, new entry to identify GEMS and OMPS-limb instruments|   Marijana   | 
 |     4.     |[Issue 114](https://github.com/wmo-im/CCT/issues/114)| C13.csv, New sub-category for aerosol|   Marijana   | 
 |     5.     |[Issue 116](https://github.com/wmo-im/CCT/issues/116)| Add new entry in Common Code Table C12 to identify NOAA Satellite Operations Facility as a sub-centre for EUMETSAT |   Simon   |
+
+## Other Proposals
+| 1. |    [Issue 163](https://github.com/wmo-im/GRIB2/issues/163)    | Divide CodeFlag_4_2.csv into multiple files|    Anna
+
 ## Recommended practice of Github issue management
 * When a new proposal (issue) is created, the issue is generally assigned to the person who makes the proposal and put in "submitted" status.
 * Once the team agrees to the general approach and decides to go to validation status, chair moves the issue to "in validation" status and the Secretariat creates a branch. If further discussion is necessary, the issue is moved to "in discussion" status.
