@@ -50,6 +50,8 @@ The list of issues under consideration, divided into substantial ones and those 
 |     3.     |[Issue 113](https://github.com/wmo-im/CCT/issues/113)| C08.csv, new entry to identify GEMS and OMPS-limb instruments|   Marijana   | 
 |     4.     |[Issue 114](https://github.com/wmo-im/CCT/issues/114)| C13.csv, New sub-category for aerosol|   Marijana   | 
 |     5.     |[Issue 116](https://github.com/wmo-im/CCT/issues/116)| Add new entry in Common Code Table C12 to identify NOAA Satellite Operations Facility as a sub-centre for EUMETSAT |   Simon   |
+|     6.     |[Issue 122](https://github.com/wmo-im/CCT/issues/122)| for aerosol|   Dave   | 
+
 
 ## Other Proposals
 |     No.    |     GRIB2       |     Issue                                                                            |     Assignee                                                                                     |
