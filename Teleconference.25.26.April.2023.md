@@ -56,16 +56,7 @@ The list of issues under consideration, divided into substantial ones and those 
 * Chair confirms that the proposal is finalized and the associated branch is updated, and moved the issue to the "validated" status.
 
 ## Schedule for FT2023-2
-* One-hour meeting to confirm schedule: September 22, 11-12 UTC
-* Deadline for submission of proposals: October 3
-* Two 2-hour meetings to review new proposals: October 4-5, 12-14 UTC
-* Two 2-hour meetings to conclude the proposals: November 1, 12-14 UTC and November 2, 13:30-15 UTC
-* Two 2-hour meetings to conclude the proposals: November 21, 13-15 UTC 
-* Two 2-hour meetings to finalize remaining issues if necessary : December 12-13, 13-15 UTC
-* Finalize all proposals - mid January 2023
-* National Focal Point review: first of February 2023
-* WMO adoption process:  2023
-* Codes are officially operational: November 2023
+
 
 ## AOB
 
@@ -74,19 +65,19 @@ The list of issues under consideration, divided into substantial ones and those 
 
 |No.   |  Name |  Agency | January 10 |  |
 |---|---|---|---|--|
-| 1| Jeffrey ATOR  | NOAA  | X|   |
-| 2 | Marijana CREPULJA  |  ECMWF |X | |
-| 3 | Simon Stuart ELLIOTT   |  EUMETSAT |X |  |
+| 1| Jeffrey ATOR  | NOAA  | |   |
+| 2 | Marijana CREPULJA  |  ECMWF | | |
+| 3 | Simon Stuart ELLIOTT   |  EUMETSAT | |  |
 | 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |||
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada | |  |
-| 6 | Sibylle KREBBER  |  DWD |X||
-| 7 | Abderrazak LEMKHENTER| Météo Maroc  | X ||
-| 8 | Marian MAJAN   | HMEI | X||
-| 9 | Sébastien VILLAUME |  ECMWF | X ||
+| 6 | Sibylle KREBBER  |  DWD |||
+| 7 | Abderrazak LEMKHENTER| Météo Maroc  |  ||
+| 8 | Marian MAJAN   | HMEI | ||
+| 9 | Sébastien VILLAUME |  ECMWF |  ||
 | 10 | Richard WEEDON  | Met office  |   ||
 | 11 | XUE Lei | CMA |||
-| 12 | Antoine MERLE | EUMETSAT| X ||
+| 12 | Antoine MERLE | EUMETSAT| ||
 | 13 | Enrico FUCILE  | WMO Secretariat  |  | |
-| 14 | Anna MILAN  | WMO Secretariat  | X | |
-| 15 | David BERRY  | WMO Secretariat  | X |
-| 16 | Victor TURPINO (guest)| OceanOPS | X| |  
+| 14 | Anna MILAN  | WMO Secretariat  |  | |
+| 15 | David BERRY  | WMO Secretariat  |  |
+| 16 | Victor TURPINO (guest)| OceanOPS | | |  
