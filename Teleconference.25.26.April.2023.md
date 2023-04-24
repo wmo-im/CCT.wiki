@@ -73,7 +73,7 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 # List of participants
 
-|No.   |  Name |  Agency | January 10 |  |
+|No.   |  Name |  Agency | 25 April | 26 April |
 |---|---|---|---|--|
 | 1| Jeffrey ATOR  | NOAA  | |   |
 | 2 | Marijana CREPULJA  |  ECMWF | | |
@@ -91,3 +91,4 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | 14 | Anna MILAN  | WMO Secretariat  |  | |
 | 15 | David BERRY  | WMO Secretariat  |  |
 | 16 | Victor TURPINO (guest)| OceanOPS | | |  
+| 17 | Ketil Isaksen (guest) | MetNO |||
