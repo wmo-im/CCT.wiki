@@ -10,7 +10,7 @@
 1. Review of Common Code Tables proposals
 1. AOB
 
-## Fast-track 2023-1 proposals
+## Fast-track 2023-2 proposals
 The team discussed the following proposals. All notes are in the comment section of each issue. 
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
@@ -46,13 +46,9 @@ The list of issues under consideration, divided into substantial ones and those 
 
 |     No.    |     CCT      |     Issue                                                                                                                                           |     Assignee                  |   
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
-|     1.     |[Issue 108](https://github.com/wmo-im/CCT/issues/108)| Change name of Turkey|   Anna   | 
-|     2.     |[Issue 110](https://github.com/wmo-im/CCT/issues/110)| Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements|    Anna   |
-|     3.     |[Issue 113](https://github.com/wmo-im/CCT/issues/113)| C08.csv, new entry to identify GEMS and OMPS-limb instruments|   Marijana   | 
-|     4.     |[Issue 114](https://github.com/wmo-im/CCT/issues/114)| C13.csv, New sub-category for aerosol|   Marijana   | 
-|     5.     |[Issue 116](https://github.com/wmo-im/CCT/issues/116)| Add new entry in Common Code Table C12 to identify NOAA Satellite Operations Facility as a sub-centre for EUMETSAT |   Simon   |
-|     6.     |[Issue 122](https://github.com/wmo-im/CCT/issues/122)| C13, 31/8 addition of new entry for data from ocean gliders|   Dave   | 
-
+|     1.     |[Issue 128](https://github.com/wmo-im/CCT/issues/128)| Add NAVIS_EBR| Victor Turpin     | 
+| 2. |[Issue 115](https://github.com/wmo-im/CCT/issues/115)| Add "APEX_D RBR" |Victor Turpin|
+|    3. | [Issue 126](https://github.com/wmo-im/CCT/issues/126)|CCT-02 errors|Anna
 
 ## Other Proposals
 |     No.    |     GRIB2       |     Issue                                                                            |     Assignee                                                                                     |
