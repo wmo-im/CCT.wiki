@@ -3,8 +3,8 @@
 # Agenda
 1. Opening and approval of agenda
 1. Secretariat updates
-   * ET-Data F2F planned for 20-23 September
-   * Schedule of FT2023-2: 
+   * ET-Data F2F planned for 20-22 September
+   * Schedule of FT2023-2 (see below)
 1. Review of GRIB proposals
 1. Review of BUFR proposals
 1. Review of Common Code Tables proposals
@@ -59,12 +59,12 @@ The list of issues under consideration, divided into substantial ones and those 
 https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 ## Meeting schedule
-* Tuesday, 25 April 12h30-14h
-* Wednesday, 16 April 11h - 13h
-* Tuesday, 2 May 12-14h
-* Wednesday, 3 May 11-13h
-* Tuesday, 6 June 12-14h
-* Wednesday, 7 June 11-13h
+* Tuesday, 25 April 12h30-14h UTC
+* Wednesday, 16 April 11h - 13h UTC
+* Tuesday, 2 May 12-14h UTC
+* Wednesday, 3 May 11-13h UTC
+* Tuesday, 6 June 12-14h UTC
+* Wednesday, 7 June 11-13h UTC
 
 
 
