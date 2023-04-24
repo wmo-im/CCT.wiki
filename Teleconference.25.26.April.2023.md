@@ -18,15 +18,8 @@ The list of issues proposed so far, divided into substantial ones and those with
 
 |     No.    |     GRIB2       |     Issue                                                                            |     Assignee                                                                                     |
 |------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|
-|     1.     |    [Issue 167](https://github.com/wmo-im/GRIB2/issues/167)    | New section 4 templates to encode 2D wave spectra and wave parameters selected by wave period|   Sebastien      |
-|     2.     |    [Issue 166](https://github.com/wmo-im/GRIB2/issues/166)    | GRIB2_Template_4_91_ProductDefinitionTemplate_en.csv: Possible off-by-one error in description|   Sebastien      |
-|     3.     |    [Issue 157](https://github.com/wmo-im/GRIB2/issues/157)    | Categories 8-12 are defined in Common Code Table 4.1 but are not used in Code Table|      Anna  |
-|     5.     |    [Issue 168](https://github.com/wmo-im/GRIB2/issues/168)    | Lost wave parameters in Code Table 4.2 during Fast Track 2019-1      | Sebastien
-|     6.     |    [Issue 169](https://github.com/wmo-im/GRIB2/issues/169)    | New section 4 templates to encode anomalies, significance and other products in relation with a reference period   | Sebastien
-|     7.     |    [Issue 170](https://github.com/wmo-im/GRIB2/issues/170)    | New Fire parameters in Code Table 4.2, discipline 2, category 4 Fire weather products  | Sebastien
-|     8.     |    [Issue 171](https://github.com/wmo-im/GRIB2/issues/171)    | New section 4 templates to encode optical products at a particular wavelength or for a particular wavelength range | Sebastien
-|     9.     |    [Issue 172](https://github.com/wmo-im/GRIB2/issues/172)    | New Parameter entries in Code table 4.2 for Copernicus and Destination Earth projects | Sebastien
-| 10.        |    [Issue 174](https://github.com/wmo-im/GRIB2/issues/174)    |Additional Fire Weather field to Code Table 4.2, Discipline 2, Category 4 (Fire Weather Products) |    Andrew Benjamin (NCEP/NOAA)/Jeff Baghet
+|     1.     |    [Issue X](https://github.com/wmo-im/GRIB2/issues/X)||  |
+
 
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
@@ -34,11 +27,9 @@ The list of issues under consideration, divided into substantial ones and those 
 
 |     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |   
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
-|     1.     |[Issue 132](https://github.com/wmo-im/BUFR4/issues/132) |  New BUFR template for the TROPICS  |    Marijana      |
-|     2.     |[Issue 136](https://github.com/wmo-im/BUFR4/issues/136)    | Proposal for new BUFR table entries for EPS-SG : MWI, ICI, SCA, IAS 1, MWS |   Simon & Antoine    |
-|     3.     |[Issue 139](https://github.com/wmo-im/BUFR4/issues/139) |  Proposal for new BUFR table entries for FY-4 GIIRS| Xuelei     |
-|     4.     |[Issue 138](https://github.com/wmo-im/BUFR4/issues/138) |  New BUFR template for Aerosol Optical Depth |    Marijana      |
-|     5.     |[Issue 16](https://github.com/wmo-im/BUFR4/issues/16) |  New Table D sequence for reporting observations from ocean gliders |  Dave    |
+| 1. |[Issue 145](https://github.com/wmo-im/BUFR4/issues/155) |Table D sequence for biogeochemical measurements| Jon Turton|
+| 2. | [Issue 156](https://github.com/wmo-im/BUFR4/issues/156)|Table D Template for SSM/T |Marijana |
+| 3.  |[Issue 157](https://github.com/wmo-im/BUFR4/issues/157) |  Permafrost temperature |    Rodica     |
 
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
@@ -46,15 +37,17 @@ The list of issues under consideration, divided into substantial ones and those 
 
 |     No.    |     CCT      |     Issue                                                                                                                                           |     Assignee                  |   
 |------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
-|     1.     |[Issue 128](https://github.com/wmo-im/CCT/issues/128)| Add NAVIS_EBR| Victor Turpin     | 
-| 2. |[Issue 115](https://github.com/wmo-im/CCT/issues/115)| Add "APEX_D RBR" |Victor Turpin|
-|    3. | [Issue 126](https://github.com/wmo-im/CCT/issues/126)|CCT-02 errors|Anna
+| 1. |[Issue 115](https://github.com/wmo-im/CCT/issues/115)| Add "APEX_D RBR" |Victor Turpin|
+| 2. | [Issue 126](https://github.com/wmo-im/CCT/issues/126)|CCT-02 errors|Anna
+| 3. |[Issue 128](https://github.com/wmo-im/CCT/issues/128)| Add NAVIS_EBR| Victor Turpin     | 
 
 ## Other Proposals
 |     No.    |     GRIB2       |     Issue                                                                            |     Assignee                                                                                     |
 |------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|
 | 1. |    [Issue 163](https://github.com/wmo-im/GRIB2/issues/163)    | Divide CodeFlag_4_2.csv into multiple files|    Anna
-
+| 2. | [Issue 187](https://github.com/wmo-im/GRIB2/issues/187)|map GRIB to ISO 19111 | Anna 
+| 3. | [Issue 175](https://github.com/wmo-im/GRIB2/issues/175)|Registr GRIB with IANA
+| 4. | [Issue 140](https://github.com/wmo-im/BUFR4/issues/140)| Register BUFR with IANA
 
 ## Recommended practice of Github issue management
 * When a new proposal (issue) is created, the issue is generally assigned to the person who makes the proposal and put in "submitted" status.
