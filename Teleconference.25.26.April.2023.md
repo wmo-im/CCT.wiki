@@ -3,8 +3,8 @@
 # Agenda
 1. Opening and approval of agenda
 1. Secretariat updates
-   * ET-Data F2F planned for 
-   * Schedule of FT2023-2
+   * ET-Data F2F planned for 20-23 September
+   * Schedule of FT2023-2: 
 1. Review of GRIB proposals
 1. Review of BUFR proposals
 1. Review of Common Code Tables proposals
@@ -44,9 +44,9 @@ The list of issues under consideration, divided into substantial ones and those 
 ## Other Proposals
 |     No.    |     GRIB2       |     Issue                                                                            |     Assignee                                                                                     |
 |------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|
-| 1. |    [Issue 163](https://github.com/wmo-im/GRIB2/issues/163)    | Divide CodeFlag_4_2.csv into multiple files|    Anna
-| 2. | [Issue 187](https://github.com/wmo-im/GRIB2/issues/187)|map GRIB to ISO 19111 | Anna 
-| 3. | [Issue 175](https://github.com/wmo-im/GRIB2/issues/175)|Registr GRIB with IANA
+| 1. | [Issue 163](https://github.com/wmo-im/GRIB2/issues/163)    | Divide CodeFlag_4_2.csv into multiple files|    Anna
+| 2. | [Issue 187](https://github.com/wmo-im/GRIB2/issues/187)|map GRIB to ISO 19111 | 
+| 3. | [Issue 175](https://github.com/wmo-im/GRIB2/issues/175)|Register GRIB with IANA
 | 4. | [Issue 140](https://github.com/wmo-im/BUFR4/issues/140)| Register BUFR with IANA
 
 ## Recommended practice of Github issue management
@@ -56,6 +56,16 @@ The list of issues under consideration, divided into substantial ones and those 
 * Chair confirms that the proposal is finalized and the associated branch is updated, and moved the issue to the "validated" status.
 
 ## Schedule for FT2023-2
+https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
+
+## Meeting schedule
+* Tuesday, 25 April 12h30-14h
+* Wednesday, 16 April 11h - 13h
+* Tuesday, 2 May 12-14h
+* Wednesday, 3 May 11-13h
+* Tuesday, 6 June 12-14h
+* Wednesday, 7 June 11-13h
+
 
 
 ## AOB
