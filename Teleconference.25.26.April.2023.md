@@ -22,6 +22,8 @@ The team discussed the following proposals. All notes are in the comment section
 |3. | [New section 4 Templates for large ensembles #192](https://github.com/wmo-im/GRIB2/issues/192)|Sebastien|
 |4. | [Code Table 4.2 : new entry for hydrology #193](https://github.com/wmo-im/GRIB2/issues/193)|Sebastien|
 |5. | [Code Table 4.2 : new ocean wave parameters #194](https://github.com/wmo-im/GRIB2/issues/194)| Sebastien|
+|6. | [Code Table 4.2 : new fire parameters #195](https://github.com/wmo-im/GRIB2/issues/195)| Sebastien|
+|7. | [Code Tables 4.1, 4.2 and 4.5: new entries for ERA6 and Destination Earth datasets #196](https://github.com/wmo-im/GRIB2/issues/196)| Sebastien|
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 |No. | BUFR4  Issue     |     Assignee  |
