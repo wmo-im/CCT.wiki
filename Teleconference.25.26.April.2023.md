@@ -14,7 +14,6 @@
 The team discussed the following proposals. All notes are in the comment section of each issue. 
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
-The list of issues proposed so far, divided into substantial ones and those with editorial nature.
 
 |No. | GRIB2  Issue     |     Assignee  |
 |----|------------------|---------------|                                                                                      
@@ -25,7 +24,6 @@ The list of issues proposed so far, divided into substantial ones and those with
 |5. | [Code Table 4.2 : new ocean wave parameters #194](https://github.com/wmo-im/GRIB2/issues/194)| Sebastien|
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
-The list of issues under consideration, divided into substantial ones and those with editorial nature.
 |No. | BUFR4  Issue     |     Assignee  |
 |----|------------------|---------------|
 | 1. |[Update to ELEMENT DESCRIPTOR column contents for 3-10-026 #153](https://github.com/wmo-im/BUFR4/issues/153)|Simon|
@@ -37,21 +35,23 @@ The list of issues under consideration, divided into substantial ones and those 
 | 7. | [BUFR table B descriptors for atmospheric composition #160](https://github.com/wmo-im/BUFR4/issues/160)|Marijana|
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
-The list of issues under consideration, divided into substantial ones and those with editorial nature.
-
-|     No.    |     CCT      |     Issue                                                                                                                                           |     Assignee                  |   
-|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
-| 1. |[Issue 115](https://github.com/wmo-im/CCT/issues/115)| Add "APEX_D RBR" |Victor Turpin|
-| 2. | [Issue 126](https://github.com/wmo-im/CCT/issues/126)|CCT-02 errors|Anna
-| 3. |[Issue 128](https://github.com/wmo-im/CCT/issues/128)| Add NAVIS_EBR| Victor Turpin     | 
+|No. | CCT Issues     |     Assignee  |
+|----|------------------|---------------|
+| 1. |[APEX_D RBR - Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements. #115](https://github.com/wmo-im/CCT/issues/115) |Victor Turpin|
+| 2. | [CCT-02 errors Issue 126](https://github.com/wmo-im/CCT/issues/126)|Anna |
+| 3. |[New entry for CCT C-3 - "Navis_EBR SBE" #128](https://github.com/wmo-im/CCT/issues/128)| Victor Turpin     | 
+| 4. | [CCT 05, new codes for DMSP-F01, DMSP-F02, DMSP-F03, DMSP-F04 #130](https://github.com/wmo-im/CCT/issues/130)| Marijana|
+| 5. | [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129)| Marijana|
 
 ## Other Proposals
-|     No.    |     GRIB2       |     Issue                                                                            |     Assignee                                                                                     |
-|------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|
-| 1. | [Issue 163](https://github.com/wmo-im/GRIB2/issues/163)    | Divide CodeFlag_4_2.csv into multiple files|    Anna
-| 2. | [Issue 187](https://github.com/wmo-im/GRIB2/issues/187)|map GRIB to ISO 19111 | 
-| 3. | [Issue 175](https://github.com/wmo-im/GRIB2/issues/175)|Register GRIB with IANA
-| 4. | [Issue 140](https://github.com/wmo-im/BUFR4/issues/140)| Register BUFR with IANA
+|No. |  Issues     |     Assignee  |
+|----|------------------|---------------|
+| 1. | [Divide CodeFlag_4_2.csv into multiple files #Issue 163](https://github.com/wmo-im/GRIB2/issues/163)|    Anna
+| 2. | [map GRIB to ISO 19111 Issue 187](https://github.com/wmo-im/GRIB2/issues/187)| | 
+| 3. | [Register GRIB with IANA Issue 175](https://github.com/wmo-im/GRIB2/issues/175)||
+| 4. | [Register BUFR with IANA Issue 140](https://github.com/wmo-im/BUFR4/issues/140)| |
+| 5. | [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23)|Anna|
+
 
 ## Recommended practice of Github issue management
 * When a new proposal (issue) is created, the issue is generally assigned to the person who makes the proposal and put in "submitted" status.
