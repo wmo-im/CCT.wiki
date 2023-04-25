@@ -44,6 +44,7 @@ The team discussed the following proposals. All notes are in the comment section
 | 3. |[New entry for CCT C-3 - "Navis_EBR SBE" #128](https://github.com/wmo-im/CCT/issues/128)| Victor Turpin     | 
 | 4. | [CCT 05, new codes for DMSP-F01, DMSP-F02, DMSP-F03, DMSP-F04 #130](https://github.com/wmo-im/CCT/issues/130)| Marijana|
 | 5. | [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129)| Marijana|
+| 6. | [ #131](https://github.com/wmo-im/CCT/issues/131)| |
 
 ## Other Proposals
 |No. |  Issues     |     Assignee  |
