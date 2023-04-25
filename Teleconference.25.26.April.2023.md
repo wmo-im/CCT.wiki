@@ -29,7 +29,7 @@ The team discussed the following proposals. All notes are in the comment section
 | 1. |[Update to ELEMENT DESCRIPTOR column contents for 3-10-026 #153](https://github.com/wmo-im/BUFR4/issues/153)|Simon|
 | 2. |[New Table D sequences for reporting biogeochemical measurements from Argo floats #155](https://github.com/wmo-im/BUFR4/issues/155)| Jon Turton|
 | 3. | [Table D 10, BUFR template for SSM/T satellites #156](https://github.com/wmo-im/BUFR4/issues/156) |Marijana |
-| 4. |[BUFR Table for the variable Permafrost Temperature #157](https://github.com/wmo-im/BUFR4/issues/157) |      |
+| 4. |[BUFR Table for the variable Permafrost Temperature #157](https://github.com/wmo-im/BUFR4/issues/157) |  Marijana    |
 | 5. | [BUFR Table D 10, New BUFR template for Level 1.5 satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158)|Marijana|
 | 6. | [BUFR Table D, New BUFR template for lighting observations from satellite #159](https://github.com/wmo-im/BUFR4/issues/159)|Marijana|
 | 7. | [BUFR table B descriptors for atmospheric composition #160](https://github.com/wmo-im/BUFR4/issues/160)|Marijana|
