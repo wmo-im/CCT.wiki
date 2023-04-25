@@ -64,7 +64,7 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 ## Meeting schedule
 * Tuesday, 25 April 12h30-14h UTC
-* Wednesday, 16 April 11h - 13h UTC
+* Wednesday, 26 April 11h - 13h UTC
 * Tuesday, 2 May 12-14h UTC
 * Wednesday, 3 May 11-13h UTC
 * Tuesday, 6 June 12-14h UTC
@@ -94,5 +94,7 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | 13 | Enrico FUCILE  | WMO Secretariat  |  | |
 | 14 | Anna MILAN  | WMO Secretariat  |  | |
 | 15 | David BERRY  | WMO Secretariat  |  |
-| 16 | Victor TURPINO (guest)| OceanOPS | | |  
-| 17 | Ketil Isaksen (guest) | MetNO |||
+| 16 | Xiaoxia CHEN  | WMO Secretariat  |  |
+| 17 | Victor TURPINO (guest)| OceanOPS | | |  
+| 18 | Ketil Isaksen (guest) | MetNO |||
+
