@@ -16,21 +16,25 @@ The team discussed the following proposals. All notes are in the comment section
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 The list of issues proposed so far, divided into substantial ones and those with editorial nature.
 
-|     No.    |     GRIB2       |     Issue                                                                            |     Assignee                                                                                     |
-|------------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------|
-|     1.     |    [Issue X](https://github.com/wmo-im/GRIB2/issues/X)||  |
-
-
+|No. | GRIB2  Issue     |     Assignee  |
+|----|------------------|---------------|                                                                                      
+|1.|[Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173)|Marijana|
+|2. | [New section 4 templates for advanced surface tiling #191](https://github.com/wmo-im/GRIB2/issues/191) |Sebastien|
+|3. | [New section 4 Templates for large ensembles #192](https://github.com/wmo-im/GRIB2/issues/192)|Sebastien|
+|4. | [Code Table 4.2 : new entry for hydrology #193](https://github.com/wmo-im/GRIB2/issues/193)|Sebastien|
+|5. | [Code Table 4.2 : new ocean wave parameters #194](https://github.com/wmo-im/GRIB2/issues/194)| Sebastien|
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
-
-|     No.    |     BUFR4       |     Issue                                                                                                                                           |     Assignee                  |   
-|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------|
-| 1. |[Issue 145](https://github.com/wmo-im/BUFR4/issues/155) |Table D sequence for biogeochemical measurements| Jon Turton|
-| 2. | [Issue 156](https://github.com/wmo-im/BUFR4/issues/156)|Table D Template for SSM/T |Marijana |
-| 3.  |[Issue 157](https://github.com/wmo-im/BUFR4/issues/157) |  Permafrost temperature |    Rodica     |
-
+|No. | BUFR4  Issue     |     Assignee  |
+|----|------------------|---------------|
+| 1. |[Update to ELEMENT DESCRIPTOR column contents for 3-10-026 #153](https://github.com/wmo-im/BUFR4/issues/153)|Simon|
+| 2. |[New Table D sequences for reporting biogeochemical measurements from Argo floats #155](https://github.com/wmo-im/BUFR4/issues/155)| Jon Turton|
+| 3. | [Table D 10, BUFR template for SSM/T satellites #156](https://github.com/wmo-im/BUFR4/issues/156) |Marijana |
+| 4. |[BUFR Table for the variable Permafrost Temperature #157](https://github.com/wmo-im/BUFR4/issues/157) |      |
+| 5. | [BUFR Table D 10, New BUFR template for Level 1.5 satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158)|Marijana|
+| 6. | [BUFR Table D, New BUFR template for lighting observations from satellite #159](https://github.com/wmo-im/BUFR4/issues/159)|Marijana|
+| 7. | [BUFR table B descriptors for atmospheric composition #160](https://github.com/wmo-im/BUFR4/issues/160)|Marijana|
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 The list of issues under consideration, divided into substantial ones and those with editorial nature.
