@@ -34,9 +34,9 @@ The team discussed the following proposals. All notes are in the comment section
 | 3. |[BUFR Table for the variable Permafrost Temperature #157](https://github.com/wmo-im/BUFR4/issues/157) |  Marijana    |
 | 4. | [BUFR Table D, New BUFR template for lighting observations from satellite #159](https://github.com/wmo-im/BUFR4/issues/159)|Marijana|
 | 5. | [Proposal for new BUFR table entries for EPS-SG (EUMETSAT) : IASI-NG Level 2 and VII Level 2 #161](https://github.com/wmo-im/BUFR4/issues/161) |  Simon, Antoine   |
-| 6. | [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158)|Marijana To discuss on 2 May  |
-| 7. | [BUFR table B descriptors for atmospheric composition #160](https://github.com/wmo-im/BUFR4/issues/160)|Marijana To discuss on 2 May|
-| 8. | [Table D 10, BUFR template for DMSP satellites #156](https://github.com/wmo-im/BUFR4/issues/156) |Marijana To discuss on 2 May |
+| 6. | [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158)|Marijana   |
+| 7. | [BUFR table B descriptors for atmospheric composition #160](https://github.com/wmo-im/BUFR4/issues/160)|Marijana |
+| 8. | [Table D 10, BUFR template for DMSP satellites #156](https://github.com/wmo-im/BUFR4/issues/156) |Marijana |
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 |No. | CCT Issues     |     Assignee  |
