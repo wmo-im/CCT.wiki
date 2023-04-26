@@ -30,27 +30,27 @@ The team discussed the following proposals. All notes are in the comment section
 |No. | BUFR4  Issue     |     Assignee  |Status|
 |----|------------------|---------------|------|
 | 1. |[Update to ELEMENT DESCRIPTOR column contents for 3-10-026 #153](https://github.com/wmo-im/BUFR4/issues/153)|Simon|in validation
-| 2. |[New Table D sequences for reporting biogeochemical measurements from Argo floats #155](https://github.com/wmo-im/BUFR4/issues/155)| Jon Turton|
-| 3. |[BUFR Table for the variable Permafrost Temperature #157](https://github.com/wmo-im/BUFR4/issues/157) |  Marijana    |
-| 4. | [BUFR Table D, New BUFR template for lighting observations from satellite #159](https://github.com/wmo-im/BUFR4/issues/159)|Marijana|
-| 5. | [Proposal for new BUFR table entries for EPS-SG (EUMETSAT) : IASI-NG Level 2 and VII Level 2 #161](https://github.com/wmo-im/BUFR4/issues/161) |  Simon, Antoine   |
-| 6. | [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158)|Marijana   |
-| 7. | [BUFR table B descriptors for atmospheric composition #160](https://github.com/wmo-im/BUFR4/issues/160)|Marijana |
-| 8. | [Table D 10, BUFR template for DMSP satellites #156](https://github.com/wmo-im/BUFR4/issues/156) |Marijana |
+| 2. |[New Table D sequences for reporting biogeochemical measurements from Argo floats #155](https://github.com/wmo-im/BUFR4/issues/155)| Jon Turton| in validation
+| 3. |[BUFR Table for the variable Permafrost Temperature #157](https://github.com/wmo-im/BUFR4/issues/157) |  Marijana    |submitted, need to define details
+| 4. | [BUFR Table D, New BUFR template for lighting observations from satellite #159](https://github.com/wmo-im/BUFR4/issues/159)|Marijana|in discussion
+| 5. | [Proposal for new BUFR table entries for EPS-SG (EUMETSAT) : IASI-NG Level 2 and VII Level 2 #161](https://github.com/wmo-im/BUFR4/issues/161) |  Simon, Antoine   | in discussion
+| 6. | [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158)|Marijana   |submitted,not discussed
+| 7. | [BUFR table B descriptors for atmospheric composition #160](https://github.com/wmo-im/BUFR4/issues/160)|Marijana |submitted,not discusssed
+| 8. | [Table D 10, BUFR template for DMSP satellites #156](https://github.com/wmo-im/BUFR4/issues/156) |Marijana |submitted, not discussed
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 |No. | CCT Issues     |     Assignee  |
 |----|------------------|---------------|
-| 1. |[APEX_D RBR - Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements. #115](https://github.com/wmo-im/CCT/issues/115) |Victor Turpin|
-| 2. | [CCT-02 errors Issue 126](https://github.com/wmo-im/CCT/issues/126)|Anna |
-| 3. |[New entry for CCT C-3 - "Navis_EBR SBE" #128](https://github.com/wmo-im/CCT/issues/128)| Victor Turpin     | 
-| 4. | [CCT 05, new codes for DMSP-F01, DMSP-F02, DMSP-F03, DMSP-F04 #130](https://github.com/wmo-im/CCT/issues/130)| Marijana|
-| 5. | [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129)| Marijana|
-| 6. | [CCT 08, new codes for GIIRS series, AGRI series and GHI on FY-4 #131](https://github.com/wmo-im/CCT/issues/131)| Shirley Xuelei
+| 1. |[APEX_D RBR - Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements. #115](https://github.com/wmo-im/CCT/issues/115) |Victor Turpin|submitted, not discussed|
+| 2. | [CCT-02 errors Issue 126](https://github.com/wmo-im/CCT/issues/126)|Anna |submitted, not discussed|
+| 3. |[New entry for CCT C-3 - "Navis_EBR SBE" #128](https://github.com/wmo-im/CCT/issues/128)| Victor Turpin     | submitted, not discussed|
+| 4. | [CCT 05, new codes for DMSP-F01, DMSP-F02, DMSP-F03, DMSP-F04 #130](https://github.com/wmo-im/CCT/issues/130)| Marijana|submitted, not discussed|
+| 5. | [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129)| Marijana|submitted, not discussed|
+| 6. | [CCT 08, new codes for GIIRS series, AGRI series and GHI on FY-4 #131](https://github.com/wmo-im/CCT/issues/131)| Shirley Xuelei| in discussion|
 
 ## Other Proposals
-|No. |  Issues     |     Assignee  |
-|----|------------------|---------------|
+|No. |  Issues     |     Assignee  | Status|
+|----|------------------|---------------|---|
 | 1. | [Divide CodeFlag_4_2.csv into multiple files #Issue 163](https://github.com/wmo-im/GRIB2/issues/163)|    Anna
 | 2. | [map GRIB to ISO 19111 Issue 187](https://github.com/wmo-im/GRIB2/issues/187)| | 
 | 3. | [Register GRIB with IANA Issue 175](https://github.com/wmo-im/GRIB2/issues/175)||
