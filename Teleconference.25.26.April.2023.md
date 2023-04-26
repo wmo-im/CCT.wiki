@@ -39,8 +39,8 @@ The team discussed the following proposals. All notes are in the comment section
 | 8. | [Table D 10, BUFR template for DMSP satellites #156](https://github.com/wmo-im/BUFR4/issues/156) |Marijana |submitted, not discussed
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
-|No. | CCT Issues     |     Assignee  |
-|----|------------------|---------------|
+|No. | CCT Issues     |     Assignee  |Status|
+|----|------------------|---------------|-----|
 | 1. |[APEX_D RBR - Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements. #115](https://github.com/wmo-im/CCT/issues/115) |Victor Turpin|submitted, not discussed|
 | 2. | [CCT-02 errors Issue 126](https://github.com/wmo-im/CCT/issues/126)|Anna |submitted, not discussed|
 | 3. |[New entry for CCT C-3 - "Navis_EBR SBE" #128](https://github.com/wmo-im/CCT/issues/128)| Victor Turpin     | submitted, not discussed|
