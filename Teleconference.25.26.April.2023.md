@@ -15,9 +15,9 @@ The team discussed the following proposals. All notes are in the comment section
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 
-|No. | GRIB2  Issue     |     Assignee  |
-|----|------------------|---------------|                                                                                      
-|1.|[Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173)|Marijana|
+|No. | GRIB2  Issue     |     Assignee  |Status|
+|----|------------------|---------------|------|                                                                                      
+|1.|[Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173)|Marijana|not discussed|
 |2. | [New section 4 templates for advanced surface tiling #191](https://github.com/wmo-im/GRIB2/issues/191) |Sebastien|
 |3. | [New section 4 Templates for large ensembles #192](https://github.com/wmo-im/GRIB2/issues/192)|Sebastien|
 |4. | [Code Table 4.2 : new entry for hydrology #193](https://github.com/wmo-im/GRIB2/issues/193)|Sebastien|
