@@ -17,19 +17,19 @@ The team discussed the following proposals. All notes are in the comment section
 
 |No. | GRIB2  Issue     |     Assignee  |Status|
 |----|------------------|---------------|------|                                                                                      
-|1.|[Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173)|Marijana|not discussed|
-|2. | [New section 4 templates for advanced surface tiling #191](https://github.com/wmo-im/GRIB2/issues/191) |Sebastien|
-|3. | [New section 4 Templates for large ensembles #192](https://github.com/wmo-im/GRIB2/issues/192)|Sebastien|
-|4. | [Code Table 4.2 : new entry for hydrology #193](https://github.com/wmo-im/GRIB2/issues/193)|Sebastien|
-|5. | [Code Table 4.2 : new ocean wave parameters #194](https://github.com/wmo-im/GRIB2/issues/194)| Sebastien|
-|6. | [Code Table 4.2 : new fire parameters #195](https://github.com/wmo-im/GRIB2/issues/195)| Sebastien|
-|7. | [Code Tables 4.1, 4.2 and 4.5: new entries for ERA6 and Destination Earth datasets #196](https://github.com/wmo-im/GRIB2/issues/196)| Sebastien|
-|8. | [New section 3 grid template: The HEALPix grid #197](https://github.com/wmo-im/GRIB2/issues/197)| Sebastien|
+|1.|[Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173)|Marijana|not discussed at meeting|
+|2. | [New section 4 templates for advanced surface tiling #191](https://github.com/wmo-im/GRIB2/issues/191) |Sebastien|in discussion
+|3. | [New section 4 Templates for large ensembles #192](https://github.com/wmo-im/GRIB2/issues/192)|Sebastien|in discussion? not discussed at meeting?
+|4. | [Code Table 4.2 : new entry for hydrology #193](https://github.com/wmo-im/GRIB2/issues/193)|Sebastien|submitted? not discussed at meeting?
+|5. | [Code Table 4.2 : new ocean wave parameters #194](https://github.com/wmo-im/GRIB2/issues/194)| Sebastien|in discussion
+|6. | [Code Table 4.2 : new fire parameters #195](https://github.com/wmo-im/GRIB2/issues/195)| Sebastien|submitted
+|7. | [Code Tables 4.1, 4.2 and 4.5: new entries for ERA6 and Destination Earth datasets #196](https://github.com/wmo-im/GRIB2/issues/196)| Sebastien|in discussion
+|8. | [New section 3 grid template: The HEALPix grid #197](https://github.com/wmo-im/GRIB2/issues/197)| Sebastien|submitted
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
-|No. | BUFR4  Issue     |     Assignee  |
-|----|------------------|---------------|
-| 1. |[Update to ELEMENT DESCRIPTOR column contents for 3-10-026 #153](https://github.com/wmo-im/BUFR4/issues/153)|Simon|
+|No. | BUFR4  Issue     |     Assignee  |Status|
+|----|------------------|---------------|------|
+| 1. |[Update to ELEMENT DESCRIPTOR column contents for 3-10-026 #153](https://github.com/wmo-im/BUFR4/issues/153)|Simon|in validation
 | 2. |[New Table D sequences for reporting biogeochemical measurements from Argo floats #155](https://github.com/wmo-im/BUFR4/issues/155)| Jon Turton|
 | 3. |[BUFR Table for the variable Permafrost Temperature #157](https://github.com/wmo-im/BUFR4/issues/157) |  Marijana    |
 | 4. | [BUFR Table D, New BUFR template for lighting observations from satellite #159](https://github.com/wmo-im/BUFR4/issues/159)|Marijana|
