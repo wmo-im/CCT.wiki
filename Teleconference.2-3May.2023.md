@@ -82,24 +82,23 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 |No.   |  Name |  Agency | 2 May | 3 May |
 |---|---|---|---|--|
-| 1| Jeffrey ATOR  | NOAA  ||  |
-| 2 | Marijana CREPULJA  |  ECMWF ||  |
-| 3 | Simon Stuart ELLIOTT   |  EUMETSAT | | |
+| 1| Jeffrey ATOR | NOAA  ||  |
+| 2 | Marijana CREPULJA |  ECMWF ||  |
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT | | |
 | 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |||
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada || |
-| 6 | Sibylle KREBBER  |  DWD |||
+| 6 | Sibylle KREBBER |  DWD |||
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
-| 8 | Marian MAJAN   | HMEI | ||
+| 8 | Marian MAJAN | HMEI | ||
 | 9 | Sébastien VILLAUME |  ECMWF |||
-| 10 | Richard WEEDON  | UK Met office  | ||
+| 10 | Richard WEEDON | UK Met office  | ||
 | 11 | XUE Lei | CMA |||
-| 12 | Enrico FUCILE  | WMO Secretariat  |  | |
+| 17 | Antoine MERLE | EUMETSAT| ||
+| 18 | Victor TURPIN | OceanOPS | | |  
+| 19 | Ketil ISAKSEN | MetNO |||
+| 20 | Jon TURTON |UK Met Office |||
+| 21 | Lennart ROBERTSON |SMHI|||
 | 13 | Anna MILAN  | WMO Secretariat  |  | |
-| 14 | David BERRY  | WMO Secretariat  |  |
-| 15 | Xiaoxia CHEN  | WMO Secretariat  |||
-| 16 | Rodica NITU  | WMO Secretariat  |||
-| 17 | Antoine MERLE (guest)| EUMETSAT| ||
-| 18 | Victor TURPIN (guest)| OceanOPS | | |  
-| 19 | Ketil ISAKSEN(guest) | MetNO |||
-| 20 | Jon TURTON (guest)|UK Met Office |||
-| 21 | Lennart ROBERTSON (guest)|SMHI|||
+| 14 | David BERRY | WMO Secretariat  |  |
+| 15 | Xiaoxia CHEN | WMO Secretariat  |||
+| 16 | Rodica NITU | WMO Secretariat  |||
