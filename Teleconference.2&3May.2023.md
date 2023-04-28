@@ -96,9 +96,10 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | 17 | Antoine MERLE | EUMETSAT| ||
 | 18 | Victor TURPIN | OceanOPS | | |  
 | 19 | Ketil ISAKSEN | MetNO |||
-| 20 | Jon TURTON |UK Met Office |||
-| 21 | Lennart ROBERTSON |SMHI|||
-| 13 | Anna MILAN  | WMO Secretariat  |  | |
-| 14 | David BERRY | WMO Secretariat  |  |
-| 15 | Xiaoxia CHEN | WMO Secretariat  |||
-| 16 | Rodica NITU | WMO Secretariat  |||
+| 20 | Pål Harald Sannes |MetNO|||
+| 21 | Jon TURTON |UK Met Office |||
+| 22 | Lennart ROBERTSON |SMHI|||
+| 23 | Anna MILAN  | WMO Secretariat  |  | |
+| 24 | David BERRY | WMO Secretariat  |  |
+| 25 | Xiaoxia CHEN | WMO Secretariat  |||
+| 26 | Rodica NITU | WMO Secretariat  |||
