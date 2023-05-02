@@ -84,24 +84,24 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 |No.   |  Name |  Agency | 2 May | 3 May |
 |---|---|---|---|--|
-| 1| Jeffrey ATOR | NOAA  ||  |
-| 2 | Marijana CREPULJA |  ECMWF ||  |
-| 3 | Simon Stuart ELLIOTT |  EUMETSAT | | |
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |||
+| 1| Jeffrey ATOR | NOAA  |X|  |
+| 2 | Marijana CREPULJA |  ECMWF |X|  |
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X | |
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X||
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada || |
-| 6 | Sibylle KREBBER |  DWD |||
+| 6 | Sibylle KREBBER |  DWD |X||
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
 | 8 | Marian MAJAN | HMEI | ||
-| 9 | Sébastien VILLAUME |  ECMWF |||
+| 9 | Sébastien VILLAUME |  ECMWF |X||
 | 10 | Richard WEEDON | UK Met office  | ||
 | 11 | XUE Lei | CMA |||
-| 17 | Antoine MERLE | EUMETSAT| ||
+| 17 | Antoine MERLE | EUMETSAT|X ||
 | 18 | Victor TURPIN | OceanOPS | | |  
-| 19 | Ketil ISAKSEN | MetNO |||
-| 20 | Pål Harald Sannes |MetNO|||
+| 19 | Ketil ISAKSEN | MetNO |X||
+| 20 | Pål Harald Sannes |MetNO|X||
 | 21 | Jon TURTON |UK Met Office |||
 | 22 | Lennart ROBERTSON |SMHI|||
-| 23 | Anna MILAN  | WMO Secretariat  |  | |
+| 23 | Anna MILAN  | WMO Secretariat  |X | |
 | 24 | David BERRY | WMO Secretariat  |  |
 | 25 | Xiaoxia CHEN | WMO Secretariat  |||
 | 26 | Rodica NITU | WMO Secretariat  |||
