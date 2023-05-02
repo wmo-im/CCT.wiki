@@ -49,6 +49,7 @@ The team discussed the following proposals. All notes are in the comment section
 | 4. | [CCT 05, new codes for DMSP-F01, DMSP-F02, DMSP-F03, DMSP-F04 #130](https://github.com/wmo-im/CCT/issues/130)| Marijana|submitted, not discussed|
 | 5. | [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129)| Marijana|submitted, not discussed|
 | 6. | [CCT 08, new codes for GIIRS series, AGRI series and GHI on FY-4 #131](https://github.com/wmo-im/CCT/issues/131)| Shirley Xuelei| in discussion|
+| 7. | [CCT 13, new international data sub-category for MW temperature/humidity sounding #132](https://github.com/wmo-im/CCT/issues/132)|Sibylle|submitted
 
 ## Other Proposals
 |No. |  Issues     |     Assignee  | Status|
