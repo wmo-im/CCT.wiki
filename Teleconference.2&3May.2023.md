@@ -36,18 +36,18 @@ The team discussed the following proposals. All notes are in the comment section
 | 5. | [Proposal for new BUFR table entries for EPS-SG (EUMETSAT) : IASI-NG Level 2 and VII Level 2 #161](https://github.com/wmo-im/BUFR4/issues/161) |  Simon, Antoine   | in discussion*
 | 6. | [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158)|Marijana   |in discussion*
 | 7. | [BUFR table B descriptors for atmospheric composition #160](https://github.com/wmo-im/BUFR4/issues/160)|Marijana |in discussion*
-| 8. | [Table D 10, BUFR template for DMSP satellites #156](https://github.com/wmo-im/BUFR4/issues/156) |Marijana |submitted, not discussed
-| 9. | [Table D 10, new BUFR Template for representation of UAS  #163](https://github.com/wmo-im/BUFR4/issues/163) |Marijana |submitted, not discussed
-| 10. | [BUFR table D and B, new entries for ground-based microwave radiometer data  #162](https://github.com/wmo-im/BUFR4/issues/162) |Sibylle |submitted, not discussed
+| 8. | [Table D 10, BUFR template for DMSP satellites #156](https://github.com/wmo-im/BUFR4/issues/156) |Marijana |in discussion*
+| 9. | [Table D 10, new BUFR Template for representation of UAS  #163](https://github.com/wmo-im/BUFR4/issues/163) |Marijana |in discussion*
+| 10. | [BUFR table D and B, new entries for ground-based microwave radiometer data  #162](https://github.com/wmo-im/BUFR4/issues/162) |Sibylle |in discussion*
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 |No. | CCT Issues     |     Assignee  |Status|
 |----|------------------|---------------|-----|
-| 1. |[APEX_D RBR - Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements. #115](https://github.com/wmo-im/CCT/issues/115) |Victor Turpin|submitted, not discussed|
+| 1. |[APEX_D RBR - Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements. #115](https://github.com/wmo-im/CCT/issues/115) |Victor Turpin| submitted, not discussed|
 | 2. | [CCT-02 errors Issue 126](https://github.com/wmo-im/CCT/issues/126)|Anna |submitted, not discussed|
 | 3. |[New entry for CCT C-3 - "Navis_EBR SBE" #128](https://github.com/wmo-im/CCT/issues/128)| Victor Turpin     | submitted, not discussed|
-| 4. | [CCT 05, new codes for DMSP-F01, DMSP-F02, DMSP-F03, DMSP-F04 #130](https://github.com/wmo-im/CCT/issues/130)| Marijana|submitted, not discussed|
-| 5. | [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129)| Marijana|submitted, not discussed|
+| 4. | [CCT 05, new codes for DMSP-F01, DMSP-F02, DMSP-F03, DMSP-F04 #130](https://github.com/wmo-im/CCT/issues/130)| Marijana| submitted, not discussed|
+| 5. | [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129)| Marijana| submitted, not discussed|
 | 6. | [CCT 08, new codes for GIIRS series, AGRI series and GHI on FY-4 #131](https://github.com/wmo-im/CCT/issues/131)| Shirley Xuelei| in discussion|
 | 7. | [CCT 13, new international data sub-category for MW temperature/humidity sounding #132](https://github.com/wmo-im/CCT/issues/132)|Sibylle|submitted
 
