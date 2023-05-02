@@ -38,6 +38,7 @@ The team discussed the following proposals. All notes are in the comment section
 | 7. | [BUFR table B descriptors for atmospheric composition #160](https://github.com/wmo-im/BUFR4/issues/160)|Marijana |submitted,not discusssed
 | 8. | [Table D 10, BUFR template for DMSP satellites #156](https://github.com/wmo-im/BUFR4/issues/156) |Marijana |submitted, not discussed
 | 9. | [Table D 10, new BUFR Template for representation of UAS  #163](https://github.com/wmo-im/BUFR4/issues/163) |Marijana |submitted, not discussed
+| 10. | [BUFR table D and B, new entries for ground-based microwave radiometer data  #162](https://github.com/wmo-im/BUFR4/issues/162) |Sibylle |submitted, not discussed
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 |No. | CCT Issues     |     Assignee  |Status|
