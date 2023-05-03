@@ -20,7 +20,7 @@ The team discussed the following proposals. All notes are in the comment section
 |1.|[Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173)|Marijana/Lennart|in progress*|
 |2. | [New section 4 templates for advanced surface tiling #191](https://github.com/wmo-im/GRIB2/issues/191) |Sebastien| in discussion
 |3. | [New section 4 Templates for large ensembles #192](https://github.com/wmo-im/GRIB2/issues/192)|Sebastien|in discussion
-|4. | [Code Table 4.2 : new entry for hydrology #193](https://github.com/wmo-im/GRIB2/issues/193)|Sebastien|submitted? not discussed at meeting?
+|4. | [Code Table 4.2 : new entry for hydrology #193](https://github.com/wmo-im/GRIB2/issues/193)|Sebastien|in discussion
 |5. | [Code Table 4.2 : new ocean wave parameters #194](https://github.com/wmo-im/GRIB2/issues/194)| Sebastien| in discussion
 |6. | [Code Table 4.2 : new fire parameters #195](https://github.com/wmo-im/GRIB2/issues/195)| Sebastien| submitted
 |7. | [Code Tables 4.1, 4.2 and 4.5: new entries for ERA6 and Destination Earth datasets #196](https://github.com/wmo-im/GRIB2/issues/196)| Sebastien| in discussion
@@ -50,7 +50,7 @@ The team discussed the following proposals. All notes are in the comment section
 | 4. | [CCT 05, new codes for DMSP-F01, DMSP-F02, DMSP-F03, DMSP-F04 #130](https://github.com/wmo-im/CCT/issues/130)| Marijana| in discussion*|
 | 5. | [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129)| Marijana| in discussion*
 | 6. | [CCT 08, new codes for GIIRS series, AGRI series and GHI on FY-4 #131](https://github.com/wmo-im/CCT/issues/131)| Shirley Xuelei| in discussion*|
-| 7. | [CCT 13, new international data sub-category for MW temperature/humidity sounding #132](https://github.com/wmo-im/CCT/issues/132)|Sibylle|in discussion
+| 7. | [CCT 13, new international data sub-category for MW temperature/humidity sounding #132](https://github.com/wmo-im/CCT/issues/132)|Sibylle|in discussion*
 
 ## Other Proposals
 |No. |  Issues     |     Assignee  | Status|
