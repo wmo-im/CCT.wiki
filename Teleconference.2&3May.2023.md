@@ -44,13 +44,13 @@ The team discussed the following proposals. All notes are in the comment section
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 |No. | CCT Issues     |     Assignee  |Status|
 |----|------------------|---------------|-----|
-| 1. |[APEX_D RBR - Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements. #115](https://github.com/wmo-im/CCT/issues/115) |Victor Turpin| submitted, not discussed|
-| 2. | [CCT-02 errors Issue 126](https://github.com/wmo-im/CCT/issues/126)|Anna |submitted, not discussed|
-| 3. |[New entry for CCT C-3 - "Navis_EBR SBE" #128](https://github.com/wmo-im/CCT/issues/128)| Victor Turpin     | submitted, not discussed|
-| 4. | [CCT 05, new codes for DMSP-F01, DMSP-F02, DMSP-F03, DMSP-F04 #130](https://github.com/wmo-im/CCT/issues/130)| Marijana| submitted, not discussed|
-| 5. | [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129)| Marijana| submitted, not discussed|
-| 6. | [CCT 08, new codes for GIIRS series, AGRI series and GHI on FY-4 #131](https://github.com/wmo-im/CCT/issues/131)| Shirley Xuelei| in discussion|
-| 7. | [CCT 13, new international data sub-category for MW temperature/humidity sounding #132](https://github.com/wmo-im/CCT/issues/132)|Sibylle|submitted
+| 1. |[APEX_D RBR - Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements. #115](https://github.com/wmo-im/CCT/issues/115) |Victor Turpin| in validation*|
+| 2. | [CCT-02 errors Issue 126](https://github.com/wmo-im/CCT/issues/126)|Anna |in validation*|
+| 3. |[New entry for CCT C-3 - "Navis_EBR SBE" #128](https://github.com/wmo-im/CCT/issues/128)| Victor Turpin     | in validation*|
+| 4. | [CCT 05, new codes for DMSP-F01, DMSP-F02, DMSP-F03, DMSP-F04 #130](https://github.com/wmo-im/CCT/issues/130)| Marijana| in discussion*|
+| 5. | [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129)| Marijana| in discussion*
+| 6. | [CCT 08, new codes for GIIRS series, AGRI series and GHI on FY-4 #131](https://github.com/wmo-im/CCT/issues/131)| Shirley Xuelei| in discussion*|
+| 7. | [CCT 13, new international data sub-category for MW temperature/humidity sounding #132](https://github.com/wmo-im/CCT/issues/132)|Sibylle|in discussion
 
 ## Other Proposals
 |No. |  Issues     |     Assignee  | Status|
