@@ -25,6 +25,7 @@ The team discussed the following proposals. All notes are in the comment section
 |6. | [Code Table 4.2 : new fire parameters #195](https://github.com/wmo-im/GRIB2/issues/195)| Sebastien| submitted
 |7. | [Code Tables 4.1, 4.2 and 4.5: new entries for ERA6 and Destination Earth datasets #196](https://github.com/wmo-im/GRIB2/issues/196)| Sebastien| in discussion
 |8. | [New section 3 grid template: The HEALPix grid #197](https://github.com/wmo-im/GRIB2/issues/197)| Sebastien| submitted
+|9. | [Code Table 4.2, discipline 0, category 19: new entries for persistent contrails #198](https://github.com/wmo-im/GRIB2/issues/198)|Sibylle| in discussion*
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 |No. | BUFR4  Issue     |     Assignee  |Status|
