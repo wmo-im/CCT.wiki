@@ -96,7 +96,7 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 ## WMO Secretariat
 |  Name | 6 June | 7 June |
-|---|---|---|---|
+|---|---|---|
 | Anna MILAN  |||
 | David BERRY |||
 | Xiaoxia CHEN |||
