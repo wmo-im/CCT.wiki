@@ -89,7 +89,7 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | 1| Jeffrey ATOR | NOAA  |X|  X|
 | 2 | Marijana CREPULJA |  ECMWF |X|  X|
 | 3 | Simon Stuart ELLIOTT |  EUMETSAT |X | X|
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X||
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X|X|
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada || |
 | 6 | Sibylle KREBBER |  DWD |X|X|
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
