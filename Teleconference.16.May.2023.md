@@ -1,0 +1,20 @@
+# Task Team on Table Driven Code Forms (TT-TDCF)
+Ad hoc meeting for permafrost issue
+## Teleconference 
+
+# Agenda
+1. Opening and approval of agenda
+1. [BUFR Table for the variable Permafrost Temperature #157](https://github.com/wmo-im/BUFR4/issues/157)
+
+# Notes
+
+# List of participants
+
+| Name | Agency | 16 May 
+|---|---|---|
+Jeffrey ATOR | NOAA  ||  
+Marijana CREPULJA |  ECMWF ||
+Sibylle KREBBER |  DWD ||
+Ketil ISAKSEN | MetNO ||  
+Pål Harald SANNES | MetNO ||
+Anna MILAN  | WMO Secretariat  ||
