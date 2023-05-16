@@ -1,6 +1,7 @@
 * [Home](https://github.com/wmo-im/cct/wiki/Home)
 * [Meetings of ET-Data/TT-TDCF](https://github.com/wmo-im/cct/wiki/Meetings)
   * [6 and 7 June 2023](https://github.com/wmo-im/CCT/wiki/Teleconference.6.7.June.2023)
+  * [16 May 2023 for permafrost](wiki/Teleconference.16.May.2023.permafrost)
   * [2 and 3 May 2023](https://github.com/wmo-im/CCT/wiki/Teleconference.2&3May.2023)
   * [25 and 26 April 2023](https://github.com/wmo-im/CCT/wiki/Teleconference.25.26.April.2023)
   * [10.01.2023](https://github.com/wmo-im/CCT/wiki/Teleconference-10.01.2023)
