@@ -12,10 +12,10 @@ Ad hoc meeting for permafrost issue
 
 | Name | Agency | 16 May 
 |---|---|---|
-Jeffrey ATOR | NOAA  ||  
-Marijana CREPULJA |  ECMWF ||
-Sibylle KREBBER |  DWD ||
-Ketil ISAKSEN | MetNO ||  
-Pål Harald SANNES | MetNO ||
-Anna MILAN  | WMO Secretariat  ||
-Rodica NITU  | WMO Secretariat  ||
+Jeffrey ATOR | NOAA  |X|  
+Marijana CREPULJA |  ECMWF |X|
+Sibylle KREBBER |  DWD |X|
+Ketil ISAKSEN | MetNO |X|  
+Pål Harald SANNES | MetNO |X|
+Anna MILAN  | WMO Secretariat  |X|
+Rodica NITU  | WMO Secretariat  |X|
