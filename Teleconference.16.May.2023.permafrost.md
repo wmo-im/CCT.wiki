@@ -18,3 +18,4 @@ Sibylle KREBBER |  DWD ||
 Ketil ISAKSEN | MetNO ||  
 Pål Harald SANNES | MetNO ||
 Anna MILAN  | WMO Secretariat  ||
+Rodica NITU  | WMO Secretariat  ||
