@@ -4,9 +4,10 @@ Ad hoc meeting for permafrost issue
 
 # Agenda
 1. Opening and approval of agenda
-1. [BUFR Table for the variable Permafrost Temperature #157](https://github.com/wmo-im/BUFR4/issues/157)
+1. [BUFR Table for the variable Permafrost Temperature #157](https://github.com/wmo-im/BUFR4/issues/157). See notes in issue
 
 # Notes
+
 
 # List of participants
 
