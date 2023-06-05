@@ -24,6 +24,8 @@ No. [Issue name and link] (Assignee), Status
 1. [Code Tables 4.1, 4.2 and 4.5: new entries for ERA6 and Destination Earth datasets #196](https://github.com/wmo-im/GRIB2/issues/196) (Sebastien), in discussion
 1. [New section 3 grid template: The HEALPix grid #197](https://github.com/wmo-im/GRIB2/issues/197) (Sebastien), in discussion
 1. [Code Table 4.2, discipline 0, category 19: new entries for persistent contrails #198](https://github.com/wmo-im/GRIB2/issues/198) (Sibylle), in discussion
+1. [Code Table 1.3 : adding Destination Earth entries #199](https://github.com/wmo-im/GRIB2/issues/199) (Sebastien), new
+1. [Missing code table entry in 4.59, typo in template 4.78, #200](https://github.com/wmo-im/GRIB2/issues/200) (Sibylle), new
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 1. [Update to ELEMENT DESCRIPTOR column contents for 3-10-026 #153](https://github.com/wmo-im/BUFR4/issues/153) (Simon), in validation
