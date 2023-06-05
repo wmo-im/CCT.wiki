@@ -47,8 +47,7 @@ No. [Issue name and link] (Assignee), Status
 1. [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129) (Marijana), in discussion
 1. [CCT 08, new codes for GIIRS series, AGRI series and GHI on FY-4 #131](https://github.com/wmo-im/CCT/issues/131) (Xue lei), in discussion
 1. [CCT 13, new international data sub-category for MW temperature/humidity sounding #132](https://github.com/wmo-im/CCT/issues/132) (Sibylle), in discussion
-1. [4 New entries for CCT C-3: [PROVOR_V - Jumbo SBE / PROVOR_V - Jumbo - RBR / PROVOR_III - Jumbo SBE / PROVOR_III - Jumbo RBR] #133](https://github.com/wmo-im/CCT/issues/133) (Victor), new
-1. [4 new entries for CCT C-3: [SOLO_BGC SBE / SOLO_BGC RBR / SOLO_BGC_MRV SBE / SOLO_BGC_MRV RBR] #134] (https://github.com/wmo-im/CCT/issues/134) (Victor), new
+1. [4 new entries for CCT C-3 for water temperature sensors #134](https://github.com/wmo-im/CCT/issues/134) (Victor), new
 1. [CCT 02 correct special character set in entry 173 #135](https://github.com/wmo-im/CCT/issues/136) (Anna), new
 1. [new entry in CCT-1 and CCT-11 #136](https://github.com/wmo-im/CCT/issues/136) (Jeff), new
 1. [CCT 5, Sentinal satellites](https://github.com/wmo-im/CCT/issues/137), new
