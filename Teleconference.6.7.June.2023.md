@@ -44,6 +44,7 @@ No. [Issue name and link] (Assignee), Status
 1. [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129) (Marijana), in discussion
 1. [CCT 08, new codes for GIIRS series, AGRI series and GHI on FY-4 #131](https://github.com/wmo-im/CCT/issues/131) (Xue lei), in discussion
 1. [CCT 13, new international data sub-category for MW temperature/humidity sounding #132](https://github.com/wmo-im/CCT/issues/132) (Sibylle), in discussion
+1. [CCT 5, Sentinal satellites](https://github.com/wmo-im/CCT/issues/137), new
 
 ## Other Proposals
 1. [Divide CodeFlag_4_2.csv into multiple files #Issue 163](https://github.com/wmo-im/GRIB2/issues/163) (Anna), in discussion
