@@ -44,13 +44,14 @@ No. [Issue name and link] (Assignee), Status
 1. [APEX_D RBR - Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements. #115](https://github.com/wmo-im/CCT/issues/115) (Victor Turpin), in validation*
 1. [CCT-02 errors Issue 126](https://github.com/wmo-im/CCT/issues/126) (Anna), in validation
 1. [New entry for CCT C-3 - "Navis_EBR SBE" #128](https://github.com/wmo-im/CCT/issues/128) (Victor Turpin), in validation*
-1. [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129) (Marijana), in discussion
-1. [CCT 08, new codes for GIIRS series, AGRI series and GHI on FY-4 #131](https://github.com/wmo-im/CCT/issues/131) (Xue lei), in discussion
-1. [CCT 13, new international data sub-category for MW temperature/humidity sounding #132](https://github.com/wmo-im/CCT/issues/132) (Sibylle), in discussion
+1. [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129) (Marijana), in discussion*
+1. #130 (Marijana), in validation*
+1. [CCT 08, new codes for GIIRS series, AGRI series and GHI on FY-4 #131](https://github.com/wmo-im/CCT/issues/131) (Xue lei), in discussion*
+1. [CCT 13, new international data sub-category for MW temperature/humidity sounding #132](https://github.com/wmo-im/CCT/issues/132) (Sibylle), in discussion*
 1. [4 new entries for CCT C-3 for water temperature sensors #134](https://github.com/wmo-im/CCT/issues/134) (Victor), in validation*
-1. [CCT 02 correct special character set in entry 173 #135](https://github.com/wmo-im/CCT/issues/136) (Anna), new
-1. [new entry in CCT-1 and CCT-11 #136](https://github.com/wmo-im/CCT/issues/136) (Jeff), new
-1. [CCT 5, Sentinal satellites](https://github.com/wmo-im/CCT/issues/137), new
+1. [CCT 02 correct special character set in entry 173 #135](https://github.com/wmo-im/CCT/issues/135) (Anna), new*
+1. [new entry in CCT-1 and CCT-11 #136](https://github.com/wmo-im/CCT/issues/136) (Jeff), in validation*
+1. [CCT 5, Sentinal satellites](https://github.com/wmo-im/CCT/issues/137), in discussion*
 
 
 ## Other Proposals
