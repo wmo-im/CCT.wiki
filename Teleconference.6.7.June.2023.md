@@ -79,33 +79,34 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 ## TT-TDCF Members
 |No.   |  Name |  Agency | 6 June | 7 June |
 |---|---|---|---|--|
-| 1 | Jeffrey ATOR | NOAA  |||
-| 2 | Marijana CREPULJA |  ECMWF |||
-| 3 | Simon Stuart ELLIOTT |  EUMETSAT |||
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |||
+| 1 | Jeffrey ATOR | NOAA  |X||
+| 2 | Marijana CREPULJA |  ECMWF |X||
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X||
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X||
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada || |
 | 6 | Sibylle KREBBER |  DWD |||
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
-| 8 | Marian MAJAN | HMEI | ||
+| 8 | Marian MAJAN | HMEI |X||
 | 9 | Richard WEEDON | UK Met office  | ||
-| 10 | XUE Lei | CMA |||
+| 10 | XUE Lei | CMA |X||
 
 ## Collaborators/Guests
 |  Name |  Agency | 6 June | 7 June |
 |---|---|---|--|
-| Sébastien VILLAUME | ECMWF |||
-| Antoine MERLE | EUMETSAT|||
-| Mark Hedley  |UK MET||
-| Victor TURPIN | OceanOPS | | |  
+| Sébastien VILLAUME | ECMWF |X||
+| Antoine MERLE | EUMETSAT|X||
+| Mark Hedley  |UK MET|||
+| Victor TURPIN | OceanOPS|X||  
 | Ketil ISAKSEN | MetNO |||
 | Pål Harald Sannes |MetNO|||
 | Jon TURTON |UK Met Office |||
 | Lennart ROBERTSON |SMHI|||
+| Jakub Beer | HMEI|X||
 
 ## WMO Secretariat
 |  Name | 6 June | 7 June |
 |---|---|---|
-| Anna MILAN  |||
+| Anna MILAN  |X||
 | David BERRY |||
 | Xiaoxia CHEN |||
 | Rodica NITU |||
