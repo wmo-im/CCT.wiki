@@ -32,9 +32,9 @@ No. [Issue name and link] (Assignee), Status
 1. [New Table D sequences for reporting biogeochemical measurements from Argo floats #155](https://github.com/wmo-im/BUFR4/issues/155) (Jon Turton), in validation*
 1. [Table D 10, BUFR template for DMSP satellites #156](https://github.com/wmo-im/BUFR4/issues/156) (Marijana), in discussion*
 1. [BUFR Table for the variable Permafrost Temperature #157](https://github.com/wmo-im/BUFR4/issues/157) (Marijana), in discussion*
-1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) (Marijana), in discussion
-1. [BUFR Table D, New BUFR template for lighting observations from satellite #159](https://github.com/wmo-im/BUFR4/issues/159) (Marijana), in discussion
-1. [BUFR table B descriptors for atmospheric composition #160](https://github.com/wmo-im/BUFR4/issues/160) (Marijana), in discussion
+1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) (Marijana), in discussion*
+1. [BUFR Table D, New BUFR template for lighting observations from satellite #159](https://github.com/wmo-im/BUFR4/issues/159) (Marijana), in discussion*
+1. [BUFR table B descriptors for atmospheric composition #160](https://github.com/wmo-im/BUFR4/issues/160) (Marijana), in discussion*
 1. [Proposal for new BUFR table entries for EPS-SG (EUMETSAT) : IASI-NG Level 2 and VII Level 2 #161](https://github.com/wmo-im/BUFR4/issues/161) (Simon, Antoine), in discussion*
 1. [BUFR table D and B, new entries for ground-based microwave radiometer data  #162](https://github.com/wmo-im/BUFR4/issues/162)  (Sibylle), in discussion
 1. [Table D 10, new BUFR Template for representation of UAS  #163](https://github.com/wmo-im/BUFR4/issues/163) (Marijana), in discussion
@@ -60,6 +60,10 @@ No. [Issue name and link] (Assignee), Status
 1. [Register GRIB with IANA Issue 175](https://github.com/wmo-im/GRIB2/issues/175)
 1. [Register BUFR with IANA Issue 140](https://github.com/wmo-im/BUFR4/issues/140)
 1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) (Anna)
+
+## Notes
+* 6 June 2023: Anna noted that the FT2023-1 was approved last Friday; Team reviewed CCT and BUFR issues;
+
 
 
 ## Recommended practice of GitHub issue management
