@@ -15,16 +15,16 @@ The team discussed the following proposals. All notes are in the comment section
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 No. [Issue name and link] (Assignee), Status
-1. [Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173)(Marijana/Lennart), in progress
-1. [New section 4 templates for advanced surface tiling #191](https://github.com/wmo-im/GRIB2/issues/191) (Sebastien), in discussion
-1. [New section 4 Templates for large ensembles #192](https://github.com/wmo-im/GRIB2/issues/192) (Sebastien),in discussion
-1. [Code Table 4.2 : new entry for hydrology #193](https://github.com/wmo-im/GRIB2/issues/193) (Sebastien), in discussion
-1. [Code Table 4.2 : new ocean wave parameters #194](https://github.com/wmo-im/GRIB2/issues/194) (Sebastien), in discussion
+1. [Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173)(Marijana/Lennart), in progress*
+1. [New section 4 templates for advanced surface tiling #191](https://github.com/wmo-im/GRIB2/issues/191) (Sebastien), in discussion*
+1. [New section 4 Templates for large ensembles #192](https://github.com/wmo-im/GRIB2/issues/192) (Sebastien),in discussion*
+1. [Code Table 4.2 : new entry for hydrology #193](https://github.com/wmo-im/GRIB2/issues/193) (Sebastien), in discussion*
+1. [Code Table 4.2 : new ocean wave parameters #194](https://github.com/wmo-im/GRIB2/issues/194) (Sebastien), in discussion*
 1. [Code Table 4.2 : new fire parameters #195](https://github.com/wmo-im/GRIB2/issues/195) (Sebastien), in discussion
-1. [Code Tables 4.1, 4.2 and 4.5: new entries for ERA6 and Destination Earth datasets #196](https://github.com/wmo-im/GRIB2/issues/196) (Sebastien), in discussion
+1. [Code Tables 4.1, 4.2 and 4.5: new entries for ERA6 and Destination Earth datasets #196](https://github.com/wmo-im/GRIB2/issues/196) (Sebastien), in discussion*
 1. [New section 3 grid template: The HEALPix grid #197](https://github.com/wmo-im/GRIB2/issues/197) (Sebastien), in discussion
-1. [Code Table 4.2, discipline 0, category 19: new entries for persistent contrails #198](https://github.com/wmo-im/GRIB2/issues/198) (Sibylle), in discussion
-1. [Code Table 1.3 : adding Destination Earth entries #199](https://github.com/wmo-im/GRIB2/issues/199) (Sebastien), new
+1. [Code Table 4.2, discipline 0, category 19: new entries for persistent contrails #198](https://github.com/wmo-im/GRIB2/issues/198) (Sibylle), in discussion*
+1. [Code Table 1.3 : adding Destination Earth entries #199](https://github.com/wmo-im/GRIB2/issues/199) (Sebastien), in discussion*
 1. [Missing code table entry in 4.59, typo in template 4.78, #200](https://github.com/wmo-im/GRIB2/issues/200) (Sibylle), new
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
@@ -36,8 +36,8 @@ No. [Issue name and link] (Assignee), Status
 1. [BUFR Table D, New BUFR template for lighting observations from satellite #159](https://github.com/wmo-im/BUFR4/issues/159) (Marijana), in discussion*
 1. [BUFR table B descriptors for atmospheric composition #160](https://github.com/wmo-im/BUFR4/issues/160) (Marijana), in discussion*
 1. [Proposal for new BUFR table entries for EPS-SG (EUMETSAT) : IASI-NG Level 2 and VII Level 2 #161](https://github.com/wmo-im/BUFR4/issues/161) (Simon, Antoine), in discussion*
-1. [BUFR table D and B, new entries for ground-based microwave radiometer data  #162](https://github.com/wmo-im/BUFR4/issues/162)  (Sibylle), in discussion
-1. [Table D 10, new BUFR Template for representation of UAS  #163](https://github.com/wmo-im/BUFR4/issues/163) (Marijana), in discussion
+1. [BUFR table D and B, new entries for ground-based microwave radiometer data  #162](https://github.com/wmo-im/BUFR4/issues/162)  (Sibylle), in discussion*
+1. [Table D 10, new BUFR Template for representation of UAS  #163](https://github.com/wmo-im/BUFR4/issues/163) (Marijana), in discussion*
 1. [Code table 042004, wave spectra](https://github.com/wmo-im/BUFR4/issues/166), in discussion* 
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
@@ -86,8 +86,8 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 |---|---|---|---|--|
 | 1 | Jeffrey ATOR | NOAA  |X|X|
 | 2 | Marijana CREPULJA |  ECMWF |X|X|
-| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X||
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X||
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X|X|
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X|X|
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada || |
 | 6 | Sibylle KREBBER |  DWD |||
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
