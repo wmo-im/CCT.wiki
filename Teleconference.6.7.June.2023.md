@@ -76,7 +76,7 @@ No. [Issue name and link] (Assignee), Status
 https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 ## Meeting schedule
-* Do we need to schedule another meeting for June or early July? 
+* Potentially 11 July if needed; 
 
 ## AOB
 
