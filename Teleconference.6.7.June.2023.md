@@ -84,34 +84,34 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 ## TT-TDCF Members
 |No.   |  Name |  Agency | 6 June | 7 June |
 |---|---|---|---|--|
-| 1 | Jeffrey ATOR | NOAA  |X||
-| 2 | Marijana CREPULJA |  ECMWF |X||
+| 1 | Jeffrey ATOR | NOAA  |X|X|
+| 2 | Marijana CREPULJA |  ECMWF |X|X|
 | 3 | Simon Stuart ELLIOTT |  EUMETSAT |X||
 | 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X||
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada || |
 | 6 | Sibylle KREBBER |  DWD |||
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
-| 8 | Marian MAJAN | HMEI |X||
+| 8 | Marian MAJAN | HMEI |X|X|
 | 9 | Richard WEEDON | UK Met office  | ||
-| 10 | XUE Lei | CMA |X||
+| 10 | XUE Lei | CMA |X|X|
 
 ## Collaborators/Guests
 |  Name |  Agency | 6 June | 7 June |
 |---|---|---|--|
-| Sébastien VILLAUME | ECMWF |X||
-| Antoine MERLE | EUMETSAT|X||
+| Sébastien VILLAUME | ECMWF |X|X|
+| Antoine MERLE | EUMETSAT|X|X|
 | Mark Hedley  |UK MET|||
 | Victor TURPIN | OceanOPS|X||  
 | Ketil ISAKSEN | MetNO |||
-| Pål Harald Sannes |MetNO|||
+| Pål Harald Sannes |MetNO||X|
 | Jon TURTON |UK Met Office |||
-| Lennart ROBERTSON |SMHI|||
-| Jakub Beer | HMEI|X||
+| Lennart ROBERTSON |SMHI||X|
+| Jakub Beer | HMEI|X|X|
 
 ## WMO Secretariat
 |  Name | 6 June | 7 June |
 |---|---|---|
-| Anna MILAN  |X||
+| Anna MILAN  |X|X|
 | David BERRY |||
 | Xiaoxia CHEN |||
 | Rodica NITU |||
