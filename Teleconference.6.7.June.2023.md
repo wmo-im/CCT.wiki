@@ -64,7 +64,7 @@ No. [Issue name and link] (Assignee), Status
 
 ## Notes
 * 6 June 2023: Anna noted that the FT2023-1 was approved last Friday; Team reviewed CCT and BUFR issues;
-
+* 7 June 2023: Team reviewed GRIB issues; 
 
 
 ## Recommended practice of GitHub issue management
