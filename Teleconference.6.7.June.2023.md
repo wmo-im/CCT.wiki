@@ -56,7 +56,7 @@ No. [Issue name and link] (Assignee), Status
 
 ## Other Proposals
 1. [Divide CodeFlag_4_2.csv into multiple files #Issue 163](https://github.com/wmo-im/GRIB2/issues/163) (Anna), in discussion
-1. [map GRIB to ISO 19111 Issue 187](https://github.com/wmo-im/GRIB2/issues/187) 
+1. [map GRIB to ISO 19111 Issue 187](https://github.com/wmo-im/GRIB2/issues/187)* 
 1. [Register GRIB with IANA Issue 175](https://github.com/wmo-im/GRIB2/issues/175)
 1. [Register BUFR with IANA Issue 140](https://github.com/wmo-im/BUFR4/issues/140)
 1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) (Anna)
