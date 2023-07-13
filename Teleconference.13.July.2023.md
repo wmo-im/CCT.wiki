@@ -25,6 +25,7 @@ No. [Issue name and link] (Assignee), Status
 1. [New section 3 grid template: The HEALPix grid #197](https://github.com/wmo-im/GRIB2/issues/197) (Sebastien)
 1. [Code Table 4.2, discipline 0, category 19: new entries for persistent contrails #198](https://github.com/wmo-im/GRIB2/issues/198) (Sibylle)
 1. [Code Table 1.3 : adding Destination Earth entries #199](https://github.com/wmo-im/GRIB2/issues/199) (Sebastien)
+2. [new section 4 for encoding quantiles of post-processed products #201](https://github.com/wmo-im/GRIB2/issues/201) (Sebastien), new
 1. [Missing code table entry in 4.59, typo in template 4.78, #200](https://github.com/wmo-im/GRIB2/issues/200) (Sibylle), new
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
