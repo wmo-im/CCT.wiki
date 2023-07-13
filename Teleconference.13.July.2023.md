@@ -41,19 +41,19 @@ No. [Issue name and link] (Assignee), Status
 1. [Code table 042004, wave spectra](https://github.com/wmo-im/BUFR4/issues/166), in discussion* 
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
-1. [APEX_D RBR - Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements. #115](https://github.com/wmo-im/CCT/issues/115) (Victor Turpin), 
-1. [CCT-02 errors Issue 126](https://github.com/wmo-im/CCT/issues/126) (Anna), 
-1. [New entry for CCT C-3 - "Navis_EBR SBE" #128](https://github.com/wmo-im/CCT/issues/128) (Victor Turpin), 
-1. [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129) (Marijana), 
-1. [CCT 05, new codes #130](https://github.com/wmo-im/CCT/issues/130), (Marijana), 
-1. [CCT 08, new codes for GIIRS series, AGRI series and GHI on FY-4 #131](https://github.com/wmo-im/CCT/issues/131) (Xue lei), 
-1. [CCT 13, new international data sub-category for MW temperature/humidity sounding #132](https://github.com/wmo-im/CCT/issues/132) (Sibylle), 
-1. [4 new entries for CCT C-3 for water temperature sensors #134](https://github.com/wmo-im/CCT/issues/134) (Victor), 
-1. [new entry in CCT-1 and CCT-11 #136](https://github.com/wmo-im/CCT/issues/136) (Jeff), 
-1. [CCT 5, Sentinel satellites](https://github.com/wmo-im/CCT/issues/137),(ESA) 
-1. [CCT 05, new codes for FY-3F and FY-3G](https://github.com/wmo-im/CCT/issues/143), (Xue lei) 
-1. [CCT-11, update with new entries for centre definition](https://github.com/wmo-im/CCT/issues/144), (Marijana) 
-1. [CCT-3 and CCT-4 request by Japan](https://github.com/wmo-im/CCT/issues/145), (Anna)
+1. [APEX_D RBR - Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements. #115](https://github.com/wmo-im/CCT/issues/115) (Victor Turpin)
+1. [CCT-02 errors Issue 126](https://github.com/wmo-im/CCT/issues/126) (Anna)
+1. [New entry for CCT C-3 - "Navis_EBR SBE" #128](https://github.com/wmo-im/CCT/issues/128) (Victor Turpin) 
+1. [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129) (Marijana) 
+1. [CCT 05, new codes #130](https://github.com/wmo-im/CCT/issues/130)(Marijana)
+1. [CCT 08, new codes for GIIRS series, AGRI series and GHI on FY-4 #131](https://github.com/wmo-im/CCT/issues/131) (Xue lei) 
+1. [CCT 13, new international data sub-category for MW temperature/humidity sounding #132](https://github.com/wmo-im/CCT/issues/132) (Sibylle)
+1. [4 new entries for CCT C-3 for water temperature sensors #134](https://github.com/wmo-im/CCT/issues/134) (Victor) 
+1. [new entry in CCT-1 and CCT-11 #136](https://github.com/wmo-im/CCT/issues/136) (Jeff)
+1. [CCT 5, Sentinel satellites](https://github.com/wmo-im/CCT/issues/137) (ESA) 
+1. [CCT 05, new codes for FY-3F and FY-3G](https://github.com/wmo-im/CCT/issues/143) (Xue lei) 
+1. [CCT-11, update with new entries for centre definition](https://github.com/wmo-im/CCT/issues/144) (Marijana) 
+1. [CCT-3 and CCT-4 request by Japan](https://github.com/wmo-im/CCT/issues/145) (Anna)
 
 ## Other Proposals
 1. [Divide CodeFlag_4_2.csv into multiple files #Issue 163](https://github.com/wmo-im/GRIB2/issues/163) (Anna), in discussion
