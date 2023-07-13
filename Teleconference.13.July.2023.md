@@ -50,10 +50,10 @@ No. [Issue name and link] (Assignee), Status
 1. [CCT 13, new international data sub-category for MW temperature/humidity sounding #132](https://github.com/wmo-im/CCT/issues/132) (Sibylle), 
 1. [4 new entries for CCT C-3 for water temperature sensors #134](https://github.com/wmo-im/CCT/issues/134) (Victor), 
 1. [new entry in CCT-1 and CCT-11 #136](https://github.com/wmo-im/CCT/issues/136) (Jeff), 
-1. [CCT 5, Sentinal satellites](https://github.com/wmo-im/CCT/issues/137), 
-1. [CCT 05, new codes for FY-3F and FY-3G](https://github.com/wmo-im/CCT/issues/143), 
-1. [CCT-11, update with new entries for centre definition](https://github.com/wmo-im/CCT/issues/144), 
-1. [CCT-3 and CCT-4 request by Japan](https://github.com/wmo-im/CCT/issues/145), 
+1. [CCT 5, Sentinel satellites](https://github.com/wmo-im/CCT/issues/137),(ESA) 
+1. [CCT 05, new codes for FY-3F and FY-3G](https://github.com/wmo-im/CCT/issues/143), (Xue lei) 
+1. [CCT-11, update with new entries for centre definition](https://github.com/wmo-im/CCT/issues/144), (Marijana) 
+1. [CCT-3 and CCT-4 request by Japan](https://github.com/wmo-im/CCT/issues/145), (Anna)
 
 ## Other Proposals
 1. [Divide CodeFlag_4_2.csv into multiple files #Issue 163](https://github.com/wmo-im/GRIB2/issues/163) (Anna), in discussion
