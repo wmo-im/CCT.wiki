@@ -11,7 +11,7 @@
 1. AOB
 
 ## Fast-track 2023-2 proposals
-The team discussed the following proposals. All notes are in the comment section of each issue. Issues with "*" were discussed during meeting.
+_All notes are in the comment section of each issue. Issues with "*" were discussed during meeting._
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 No. [Issue name and link] (Assignee), Status
