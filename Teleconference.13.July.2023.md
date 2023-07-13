@@ -84,7 +84,7 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 # List of participants
 ## TT-TDCF Members
-|No.   |  Name |  Agency | 6 June | 7 June |
+|No.   |  Name |  Agency | 13 July |  |
 |---|---|---|---|--|
 | 1 | Jeffrey ATOR | NOAA  |X|X|
 | 2 | Marijana CREPULJA |  ECMWF |X|X|
@@ -98,9 +98,9 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | 10 | XUE Lei | CMA |X|X|
 
 ## Collaborators/Guests
-|  Name |  Agency | 6 June | 7 June |
+|  Name |  Agency | 13 July |  |
 |---|---|---|--|
-| Sébastien VILLAUME | ECMWF |X|X|
+| Sébastien VILLAUME | ECMWF |||
 | Antoine MERLE | EUMETSAT|X|X|
 | Mark Hedley  |UK MET|||
 | Victor TURPIN | OceanOPS|X||  
@@ -111,9 +111,9 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | Jakub Beer | HMEI|X|X|
 
 ## WMO Secretariat
-|  Name | 6 June | 7 June |
+|  Name | 13 July | |
 |---|---|---|
-| Anna MILAN  |X|X|
+| Anna MILAN  |||
 | David BERRY |||
 | Xiaoxia CHEN |||
 | Rodica NITU |||
