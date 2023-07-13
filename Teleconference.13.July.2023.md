@@ -41,8 +41,8 @@ No. [Issue name and link] (Assignee), Status
 1. [Code table 042004, wave spectra](https://github.com/wmo-im/BUFR4/issues/166), in discussion* 
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
-1. [APEX_D RBR - Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements. #115](https://github.com/wmo-im/CCT/issues/115) (Victor Turpin), in validation*
-1. [CCT-02 errors Issue 126](https://github.com/wmo-im/CCT/issues/126) (Anna), in validation
+1. [APEX_D RBR - Additions to Common Code Table C-3 Instrument make and type for water temperature profile measurements. #115](https://github.com/wmo-im/CCT/issues/115) (Victor Turpin), *
+1. [CCT-02 errors Issue 126](https://github.com/wmo-im/CCT/issues/126) (Anna), 
 1. [New entry for CCT C-3 - "Navis_EBR SBE" #128](https://github.com/wmo-im/CCT/issues/128) (Victor Turpin), in validation*
 1. [CCT 08, new code for SSH instrument #129](https://github.com/wmo-im/CCT/issues/129) (Marijana), in discussion*
 1. #130 (Marijana), in validation*
