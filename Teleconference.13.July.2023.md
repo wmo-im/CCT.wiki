@@ -78,7 +78,7 @@ No. [Issue name and link] (Assignee), Status
 https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 ## Meeting schedule
-* Potentially 11 July if needed; 
+*  
 
 ## AOB
 
