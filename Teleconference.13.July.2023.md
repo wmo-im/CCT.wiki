@@ -39,7 +39,7 @@ No. [Issue name and link] (Assignee), Status
 1. [Proposal for new BUFR table entries for EPS-SG (EUMETSAT) : IASI-NG Level 2 and VII Level 2 #161](https://github.com/wmo-im/BUFR4/issues/161) (Simon, Antoine)
 1. [BUFR table D and B, new entries for ground-based microwave radiometer data  #162](https://github.com/wmo-im/BUFR4/issues/162)  (Sibylle)
 1. [Table D 10, new BUFR Template for representation of UAS  #163](https://github.com/wmo-im/BUFR4/issues/163) (Marijana)
-1. [Table D 10, new BUFR Template for representation of UAS  #164](https://github.com/wmo-im/BUFR4/issues/164) (Marijana)
+1. [Errors in provisional copy of Table D 3 15 023 #164](https://github.com/wmo-im/BUFR4/issues/164) (Anna)
 1. [Code table 042004, wave spectra #166](https://github.com/wmo-im/BUFR4/issues/166)
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
