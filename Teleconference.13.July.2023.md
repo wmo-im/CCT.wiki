@@ -84,31 +84,31 @@ https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 # List of participants
 ## TT-TDCF Members
-|No.   |  Name |  Agency | 13 July |  |
+|No.   |  Name |  Agency | 13 July |  
 |---|---|---|---|--|
-| 1 | Jeffrey ATOR | NOAA  |X|X|
-| 2 | Marijana CREPULJA |  ECMWF |X|X|
-| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X|X|
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X|X|
-| 5 | Tom KRALIDIS |  Environment and Climate Change Canada || |
-| 6 | Sibylle KREBBER |  DWD |||
-| 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
-| 8 | Marian MAJAN | HMEI |X|X|
-| 9 | Richard WEEDON | UK Met office  | ||
-| 10 | XUE Lei | CMA |X|X|
+| 1 | Jeffrey ATOR | NOAA  |X|
+| 2 | Marijana CREPULJA |  ECMWF |X|
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X|
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X|
+| 5 | Tom KRALIDIS |  Environment and Climate Change Canada || 
+| 6 | Sibylle KREBBER |  DWD ||
+| 7 | Abderrazak LEMKHENTER| Météo Maroc  ||
+| 8 | Marian MAJAN | HMEI |X|
+| 9 | Richard WEEDON | UK Met office  | |
+| 10 | XUE Lei | CMA |X|
 
 ## Collaborators/Guests
-|  Name |  Agency | 13 July |  |
+|  Name |  Agency | 13 July |  
 |---|---|---|--|
-| Sébastien VILLAUME | ECMWF |||
-| Antoine MERLE | EUMETSAT|X|X|
-| Mark Hedley  |UK MET|||
-| Victor TURPIN | OceanOPS|X||  
-| Ketil ISAKSEN | MetNO |||
-| Pål Harald Sannes |MetNO||X|
-| Jon TURTON |UK Met Office |||
-| Lennart ROBERTSON |SMHI||X|
-| Jakub Beer | HMEI|X|X|
+| Sébastien VILLAUME | ECMWF ||
+| Antoine MERLE | EUMETSAT|X|
+| Mark Hedley  |UK MET||
+| Victor TURPIN | OceanOPS|X|  
+| Ketil ISAKSEN | MetNO ||
+| Pål Harald Sannes |MetNO|
+| Jon TURTON |UK Met Office |
+| Lennart ROBERTSON |SMHI||
+| Jakub Beer | HMEI|X|
 
 ## WMO Secretariat
 |  Name | 13 July | |
