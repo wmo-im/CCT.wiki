@@ -11,7 +11,7 @@
 1. AOB
 
 ## Fast-track 2023-2 proposals
-_All notes are in the comment section of each issue. Issues with "*" were discussed during meeting._
+_All notes are in the comment section of each issue._
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 No. [Issue name and link] (Assignee), Status
@@ -66,6 +66,7 @@ No. [Issue name and link] (Assignee), Status
 
 
 ## Notes
+The team reviewed all proposals for FT2023-2. See notes in issue comments. 
 
 ## Recommended practice of GitHub issue management
 * When a new proposal (issue) is created, the issue is added to the XYZ proposal for amendments project, assigned to the person who makes the proposal and put in "submitted" status.
