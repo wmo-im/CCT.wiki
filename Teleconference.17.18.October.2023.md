@@ -1,0 +1,68 @@
+# Task Team on Table Driven Code Forms (TT-TDCF)
+## Teleconference 
+* 17 and 18 October 12-14h UTC
+
+# Agenda
+1. Opening and approval of agenda
+1. Secretariat updates
+1. Review of GRIB proposals
+1. Review of BUFR proposals
+1. Review of Common Code Tables proposals
+1. AOB
+
+## Fast-track 2024-1 proposals
+_All notes are in the comment section of each issue._
+
+### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
+No. [Issue name and link] (Assignee), Status
+
+### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
+No. [Issue name and link] (Assignee), Status
+
+### [CCT](https://github.com/wmo-im/CCT/projects/2)
+No. [Issue name and link] (Assignee), Status
+
+## Other Proposals
+1. [Divide CodeFlag_4_2.csv into multiple files #Issue 163](https://github.com/wmo-im/GRIB2/issues/163) (Anna), in discussion
+1. [map GRIB to ISO 19111 Issue 187](https://github.com/wmo-im/GRIB2/issues/187) 
+1. [Register GRIB with IANA Issue 175](https://github.com/wmo-im/GRIB2/issues/175)
+1. [Register BUFR with IANA Issue 140](https://github.com/wmo-im/BUFR4/issues/140)
+1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) (Anna)
+
+
+## Notes
+
+## Schedule for FT2024-1
+https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
+
+## Meeting schedule
+
+
+## AOB
+
+# List of participants
+## TT-TDCF Members
+|No.   |  Name |  Agency | 17 Oct |  18 Oct|
+|---|---|---|---|--|
+| 1 | Jeffrey ATOR | NOAA  |||
+| 2 | Marijana CREPULJA (lead)|  ECMWF |||
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT |||
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |||
+| 5 | Tom KRALIDIS |  Environment and Climate Change Canada |||
+| 6 | Sibylle KREBBER |  DWD |||
+| 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
+| 8 | Marian MAJAN | HMEI |||
+| 10 | XUE Lei | CMA |||
+
+## Collaborators/Guests
+|  Name |  Agency | 17 Oct | 18 Oct|
+|---|---|---|--|
+| Sébastien VILLAUME | ECMWF |||
+| Antoine MERLE | EUMETSAT|||
+| Jakub Beer | HMEI|||
+| Lennart ROBERTSON |SMHI|||
+
+## WMO Secretariat
+|  Name | 17 Oct | 18 Oct|
+|---|---|---|
+| Anna MILAN  |||
