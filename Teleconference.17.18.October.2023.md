@@ -2,7 +2,7 @@
 ## Teleconference 
 * 17 and 18 October 12-14h UTC
 
-# Agenda
+# Agenda (draft)
 1. Opening and approval of agenda
 1. Secretariat updates
 1. Revisit actions from last meeting 
