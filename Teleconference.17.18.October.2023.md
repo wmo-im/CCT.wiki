@@ -11,6 +11,9 @@
 1. Review of Common Code Tables proposals
 1. AOB
 
+## Notes
+
+
 ## Fast-track 2024-1 proposals
 _All notes are in the comment section of each issue._
 
@@ -31,10 +34,21 @@ No. [Issue name and link] (Assignee), Status
 1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) (Anna)
 
 
-## Notes
 
 ## Schedule for FT2024-1
-https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
+*   **15 Dec** - Complete validations of proposals
+*   **15 Jan** - Finalize all proposals
+    *   Validate and document (in issues) all proposals
+    *   _2-week window to prepare amendments_
+*   **1 Feb** - National Focal Point (NFP) review
+    *   submit amendments for endorsement and review
+    *   _2-month window for National Focal Point (NFP) review_
+*   **1 April ** - WMO Adoption Procedure
+    *   _1.5-month window for final WMO adoption and publication_
+*   **15 May ** - operational date (we are planning on releasing the machine-readable codes earlier)
+
+see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
+
 
 ## Meeting schedule
 * 17 and 18 October 2023
