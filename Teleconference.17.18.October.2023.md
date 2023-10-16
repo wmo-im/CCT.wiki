@@ -37,7 +37,10 @@ No. [Issue name and link] (Assignee), Status
 https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 ## Meeting schedule
-
+* 17 and 18 October 2023
+* 21 and 22 November 2023
+* 12 December 2023
+* ? January 2024
 
 ## AOB
 
