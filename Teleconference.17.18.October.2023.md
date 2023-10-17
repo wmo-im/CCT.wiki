@@ -12,13 +12,23 @@
 1. AOB
 
 ## Notes
-
+### Tuesday
+ - Marijana opened the meeting
+ - The team revisited actions from the last meeting
+ - Sebastien talked about options for drought index codes GRIB2/issues/221
+ - Lennart discussed recent changes to the GRIB2/issues/173
+ - The team discussed the plan for updating GRIB code table 4.2 and prefers to have the table change in between fast-track proposal - 
+ - Jeff Ator introduced new ocean and ice parameters GRIB2/issues/222
+ - Sebastien introduced GRIB2/issues/224, GRIB2/issues/225, GRIB2/issues/226
+ - Chris and Martin introduced their request for mapping GRIB definition template 3.1 to OGC/ISO standards
+ 
+### Wednesday
 
 ## Fast-track 2024-1 proposals
 _All notes are in the comment section of each issue._
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
-1. [Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173)
+1. [Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173)* (Lennart/Sebastien)
 1. [Encoding of Drought indexes as defined by WMO Issue 221](https://github.com/wmo-im/GRIB2/issues/221)
 1. [new ocean and ice parameters in Code Table 4.2, Discipline 10 Issue 222](https://github.com/wmo-im/GRIB2/issues/222)
 1. [new probability templates for large ensemble Issue 224](https://github.com/wmo-im/GRIB2/issues/224)
@@ -75,7 +85,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 |---|---|---|---|--|
 | 1 | Jeffrey ATOR | NOAA  |X||
 | 2 | Marijana CREPULJA (lead)|  ECMWF |X||
-| 3 | Simon Stuart ELLIOTT |  EUMETSAT |||
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X||
 | 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X||
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada |||
 | 6 | Sibylle KREBBER |  DWD |X||
@@ -90,8 +100,8 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | Antoine MERLE | EUMETSAT|X||
 | Jakub Beer | HMEI|X||
 | Lennart ROBERTSON |SMHI|X||
-| Chris Little| |X||
-| Martin Desruisseaux||X|
+| Chris Little| UK Met |X||
+| Martin Desruisseaux | GEOMATYS/OGC |X|
 
 ## WMO Secretariat
 |  Name | 17 Oct | 18 Oct|
