@@ -18,7 +18,13 @@
 _All notes are in the comment section of each issue._
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
-No. [Issue name and link] (Assignee), Status
+1. [Encoding of Drought indexes as defined by WMO](https://github.com/wmo-im/GRIB2/issues/221)
+1. [new ocean and ice parameters in Code Table 4.2, Discipline 10](https://github.com/wmo-im/GRIB2/issues/222)
+1. [new probability templates for large ensemble](https://github.com/wmo-im/GRIB2/issues/224)
+1. [new templates for probability forecasts based on focal statistics ](https://github.com/wmo-im/GRIB2/issues/225)
+1. [new section 4 template for further statistics on probabilities based on focal statistics](https://github.com/wmo-im/GRIB2/issues/226)
+
+
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier](https://github.com/wmo-im/BUFR4/issues/182)
