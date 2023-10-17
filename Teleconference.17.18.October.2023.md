@@ -18,6 +18,7 @@
 _All notes are in the comment section of each issue._
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
+1. [Updates to facilitate needs in modelling for nuclear protection](https://github.com/wmo-im/GRIB2/issues/173)
 1. [Encoding of Drought indexes as defined by WMO Issue 221](https://github.com/wmo-im/GRIB2/issues/221)
 1. [new ocean and ice parameters in Code Table 4.2, Discipline 10 Issue 222](https://github.com/wmo-im/GRIB2/issues/222)
 1. [new probability templates for large ensemble Issue 224](https://github.com/wmo-im/GRIB2/issues/224)
