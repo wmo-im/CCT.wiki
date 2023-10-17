@@ -17,10 +17,10 @@
  - The team revisited actions from the last meeting
  - Sebastien talked about options for drought index codes GRIB2/issues/221
  - Lennart discussed recent changes to the GRIB2/issues/173
- - The team discussed the plan for updating GRIB code table 4.2 and prefers to have the table change in between fast-track proposal - 
+ - The team discussed the plan for updating GRIB code table 4.2 and prefers to have the table change in between fast-track proposal 
  - Jeff Ator introduced new ocean and ice parameters GRIB2/issues/222
  - Sebastien introduced GRIB2/issues/224, GRIB2/issues/225, GRIB2/issues/226
- - Chris and Martin introduced their request for mapping GRIB definition template 3.1 to OGC/ISO standards
+ - Chris and Martin introduced their request for [map GRIB to ISO 19111 Issue 187](https://github.com/wmo-im/GRIB2/issues/187); a decision on how to move forward - see notes
  
 ### Wednesday
 
@@ -45,7 +45,6 @@ _All notes are in the comment section of each issue._
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 1. [CCT 08 request to identify TANSO-FTS2 instrument Issue 164](https://github.com/wmo-im/CCT/issues/164) 
 1. [CCT 05 request to identify TANSO satellite Issue 163](https://github.com/wmo-im/CCT/issues/163)
-
 
 ## Other Proposals
 1. [Divide CodeFlag_4_2.csv into multiple files #Issue 163](https://github.com/wmo-im/GRIB2/issues/163) (Anna), in discussion
