@@ -43,7 +43,7 @@ _All notes are in the comment section of each issue._
 1. [Proposal for BUFRCREX_CodeFlag_en_40.csv #78](https://github.com/wmo-im/BUFR4/issues/78) - Simon - in validation
 1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Marijana - in discussion
 1. [Code table 042017 new quality flags for wave spectra #166](https://github.com/wmo-im/BUFR4/issues/166) - Marijana - in validation
-1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna/Sibylle? - in discussion for INFCOM-3
+1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180] - Anna/Sibylle? - in discussion for INFCOM-3
 1. [Update BUFRCREX_TableB_en_04.csv: Lidar L2b classification type #181](https://github.com/wmo-im/BUFR4/issues/181 - Marijana - in validation 
 1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier #182](https://github.com/wmo-im/BUFR4/issues/182) - Marijana - new
 1. [Fix notes CSVs for Table D Category 1 Issue 183](https://github.com/wmo-im/BUFR4/issues/183) - Anna - GitHub cleanup
