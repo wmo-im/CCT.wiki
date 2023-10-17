@@ -24,7 +24,9 @@ No. [Issue name and link] (Assignee), Status
 No. [Issue name and link] (Assignee), Status
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
-No. [Issue name and link] (Assignee), Status
+1. [CCT 08 request to identify TANSO-FTS2 instrument](https://github.com/wmo-im/CCT/issues/164)
+1. [CCT 05 request to identify TANSO satellite](https://github.com/wmo-im/CCT/issues/163)
+
 
 ## Other Proposals
 1. [Divide CodeFlag_4_2.csv into multiple files #Issue 163](https://github.com/wmo-im/GRIB2/issues/163) (Anna), in discussion
