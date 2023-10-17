@@ -28,14 +28,16 @@
 _All notes are in the comment section of each issue._
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
-1. [Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173)* (Lennart/Sebastien)
-1. [Encoding of Drought indexes as defined by WMO Issue 221](https://github.com/wmo-im/GRIB2/issues/221)
-1. [new ocean and ice parameters in Code Table 4.2, Discipline 10 Issue 222](https://github.com/wmo-im/GRIB2/issues/222)
-1. [new probability templates for large ensemble Issue 224](https://github.com/wmo-im/GRIB2/issues/224)
-1. [new templates for probability forecasts based on focal statistics Issue 225](https://github.com/wmo-im/GRIB2/issues/225)
-1. [new section 4 template for further statistics on probabilities based on focal statistics Issue 226](https://github.com/wmo-im/GRIB2/issues/226)
-
-
+1. [Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173) (Lennart/Sebastien)*, in discussion
+1. [new entry for "Convectively-induced turbulence" in Code Table 4.2 #218](https://github.com/wmo-im/GRIB2/issues/218) (Jeff), in validation
+1. [Additional entry of length or number of octets in GRIB2_Template_ csv-files #219](https://github.com/wmo-im/GRIB2/issues/219) (Sybille), in discussion
+1. [Code Table 4.2 : adding new parameters #220](https://github.com/wmo-im/GRIB2/issues/220) (Sebastien), preliminary, in discussion
+1. [Encoding of Drought indexes as defined by WMO Issue 221](https://github.com/wmo-im/GRIB2/issues/221) (Sebastien)*, preliminary, in discussion
+1. [new ocean and ice parameters in Code Table 4.2, Discipline 10 Issue 222](https://github.com/wmo-im/GRIB2/issues/222) (Jeff)*, in validation
+1. [new probability templates for large ensemble Issue 224](https://github.com/wmo-im/GRIB2/issues/224) (Sebastien)*, in discussion
+1. [new templates for probability forecasts based on focal statistics Issue 225](https://github.com/wmo-im/GRIB2/issues/225) (Sebastien)*, , in discussion
+1. [new section 4 template for further statistics on probabilities based on focal statistics Issue 226](https://github.com/wmo-im/GRIB2/issues/226) (Sebastien)*, in discussion
+1. [new hydrology parameters in code Table 4.2 #227](https://github.com/wmo-im/GRIB2/issues/227) (Sebastien), new
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier Issue 182](https://github.com/wmo-im/BUFR4/issues/182)
