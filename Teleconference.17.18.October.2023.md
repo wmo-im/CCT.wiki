@@ -5,7 +5,7 @@
 # Agenda (draft)
 1. Opening and approval of agenda
 1. Secretariat updates
-1. Revisit [actions](https://github.com/wmo-im/CCT/wiki/20.to.22.September.2023#actions)from last meeting 
+1. Revisit [actions](https://github.com/wmo-im/CCT/wiki/20.to.22.September.2023#actions) from last meeting 
 1. Review of GRIB proposals
 1. Review of BUFR proposals
 1. Review of Common Code Tables proposals
@@ -72,25 +72,26 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 ## TT-TDCF Members
 |No.   |  Name |  Agency | 17 Oct |  18 Oct|
 |---|---|---|---|--|
-| 1 | Jeffrey ATOR | NOAA  |||
-| 2 | Marijana CREPULJA (lead)|  ECMWF |||
+| 1 | Jeffrey ATOR | NOAA  |X||
+| 2 | Marijana CREPULJA (lead)|  ECMWF |X||
 | 3 | Simon Stuart ELLIOTT |  EUMETSAT |||
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |||
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X||
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada |||
-| 6 | Sibylle KREBBER |  DWD |||
+| 6 | Sibylle KREBBER |  DWD |X||
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
 | 8 | Marian MAJAN | HMEI |||
-| 10 | XUE Lei | CMA |||
+| 10 | XUE Lei | CMA |X||
 
 ## Collaborators/Guests
 |  Name |  Agency | 17 Oct | 18 Oct|
 |---|---|---|--|
-| Sébastien VILLAUME | ECMWF |||
-| Antoine MERLE | EUMETSAT|||
-| Jakub Beer | HMEI|||
-| Lennart ROBERTSON |SMHI|||
+| Sébastien VILLAUME | ECMWF |X||
+| Antoine MERLE | EUMETSAT|X||
+| Jakub Beer | HMEI|X||
+| Lennart ROBERTSON |SMHI|X||
+
 
 ## WMO Secretariat
 |  Name | 17 Oct | 18 Oct|
 |---|---|---|
-| Anna MILAN  |||
+| Anna MILAN  |X||
