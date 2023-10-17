@@ -21,7 +21,6 @@ _All notes are in the comment section of each issue._
 No. [Issue name and link] (Assignee), Status
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
-
 1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier](https://github.com/wmo-im/BUFR4/issues/182)
 1. [New BUFR entries for representing ASCAT in BUFR](https://github.com/wmo-im/BUFR4/issues/184)
 1. [Fix notes CSVs for Table D Category 1](https://github.com/wmo-im/BUFR4/issues/183)
