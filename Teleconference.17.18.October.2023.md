@@ -35,20 +35,24 @@ _All notes are in the comment section of each issue._
 1. [Encoding of Drought indexes as defined by WMO Issue 221](https://github.com/wmo-im/GRIB2/issues/221) (Sebastien)*, preliminary, in discussion
 1. [new ocean and ice parameters in Code Table 4.2, Discipline 10 Issue 222](https://github.com/wmo-im/GRIB2/issues/222) (Jeff)*, in validation
 1. [new probability templates for large ensemble Issue 224](https://github.com/wmo-im/GRIB2/issues/224) (Sebastien)*, in discussion
-1. [new templates for probability forecasts based on focal statistics Issue 225](https://github.com/wmo-im/GRIB2/issues/225) (Sebastien)*, , in discussion
+1. [new templates for probability forecasts based on focal statistics Issue 225](https://github.com/wmo-im/GRIB2/issues/225) (Sebastien)*, in discussion
 1. [new section 4 template for further statistics on probabilities based on focal statistics Issue 226](https://github.com/wmo-im/GRIB2/issues/226) (Sebastien)*, in discussion
 1. [new hydrology parameters in code Table 4.2 #227](https://github.com/wmo-im/GRIB2/issues/227) (Sebastien), new
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
-1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier Issue 182](https://github.com/wmo-im/BUFR4/issues/182)
-1. [New BUFR entries for representing ASCAT in BUFR Issue 184](https://github.com/wmo-im/BUFR4/issues/184)
-1. [Fix notes CSVs for Table D Category 1 Issue 183](https://github.com/wmo-im/BUFR4/issues/183)
+1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) (Marianna), in discussion
+1. [Code table 042017 new quality flags for wave spectra #166](https://github.com/wmo-im/BUFR4/issues/166) (Marianna), in validation
+1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) (Sibylle), in discussion for INFCOM-3
+1. [Update BUFRCREX_TableB_en_04.csv: Lidar L2b classification type #181](https://github.com/wmo-im/BUFR4/issues/181) (Marijana) in validation 
+1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier #182](https://github.com/wmo-im/BUFR4/issues/182) (Marianna), new
+1. [Fix notes CSVs for Table D Category 1 Issue 183](https://github.com/wmo-im/BUFR4/issues/183) (Anna), GitHub cleanup
+1. [New BUFR entries for representing ASCAT in BUFR #184](https://github.com/wmo-im/BUFR4/issues/184) (Marianna), new
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 1. [CCT 08 request to identify TANSO-FTS2 instrument Issue 164](https://github.com/wmo-im/CCT/issues/164) 
 1. [CCT 05 request to identify TANSO satellite Issue 163](https://github.com/wmo-im/CCT/issues/163)
 
-## Other Proposals
+## Other issues
 1. [Divide CodeFlag_4_2.csv into multiple files #Issue 163](https://github.com/wmo-im/GRIB2/issues/163) (Anna), in discussion
 1. [map GRIB to ISO 19111 Issue 187](https://github.com/wmo-im/GRIB2/issues/187) 
 1. [Register GRIB with IANA Issue 175](https://github.com/wmo-im/GRIB2/issues/175)
