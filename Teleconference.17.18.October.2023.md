@@ -90,7 +90,8 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | Antoine MERLE | EUMETSAT|X||
 | Jakub Beer | HMEI|X||
 | Lennart ROBERTSON |SMHI|X||
-
+| Chris Little| |X||
+| Martin Desruisseaux||X|
 
 ## WMO Secretariat
 |  Name | 17 Oct | 18 Oct|
