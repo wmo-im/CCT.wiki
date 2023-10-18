@@ -33,6 +33,7 @@
 - Xue Lei introduced CCT issue 166
   - Team discussed how represent radiosondes that were reused and a new issue can be opened to address this if needed 
 - Sebastien showed his approach in GRIB issue 221
+- COB - Marijana asked if all proposals were in GitHub and the team confirmed
 
 ## Fast-track 2024-1 proposals
 _All notes are in the comment section of each issue._
