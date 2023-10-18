@@ -25,6 +25,7 @@
 ### Wednesday
 - Marijana opened the meeting
 - Giannokos and Sebastien, from Geosphere, introduced  BUFR issue #184
+- Lennart responded to the comments on GRIB issue 173
 
 ## Fast-track 2024-1 proposals
 _All notes are in the comment section of each issue._
@@ -113,8 +114,8 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | Sébastien VILLAUME | ECMWF |X|X|
 | Antoine MERLE | EUMETSAT|X|X|
 | Jakub Beer | HMEI|X|X|
-| Lennart ROBERTSON |SMHI|X||
-| Chris Little| UK Met |X||
+| Lennart ROBERTSON |SMHI|X|X|
+| Chris Little| UK Met |X|X|
 | Martin Desruisseaux | GEOMATYS/OGC |X|
 | Sebastien HANS |Geosphere||X|
 | Giannokos APOSTOLOS|Geosphere||X|
