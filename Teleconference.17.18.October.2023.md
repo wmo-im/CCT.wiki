@@ -27,10 +27,11 @@
 - Giannokos and Sebastien, from Geosphere, introduced  BUFR issue #184
 - Lennart responded to the comments on GRIB issue 173
 - Sebastien introduced GRIB2 issue 227
-- team looked at issue 78 -
-- Marijana briefly noted thata BUFR issue 158 is 
+- team briefly looked at BUFR issue 78
+- Marijana provided a status on BUFR issue 158
 - Marijana introduced CCT issues 163 and 164, there was a discussion on practices for introducing proposals codes for instruments/satellites maintained by satellite agencies
-- Xue Lei introduced CCT issue 166, noting that there was a discussion how to represent radiosondes that were reused; 
+- Xue Lei introduced CCT issue 166
+  - Team discussed how represent radiosondes that were reused and a new issue can be opened to address this if needed 
 - Sebastien showed his approach in GRIB issue 221
 
 ## Fast-track 2024-1 proposals
@@ -71,8 +72,8 @@ _All notes are in the comment section of each issue._
 ## Other issues
 1. [Divide CodeFlag_4_2.csv into multiple files #163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi - in discussion
 1. [map GRIB to ISO 19111 #187](https://github.com/wmo-im/GRIB2/issues/187)
-1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175) - close?
-1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - close?
+1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175) - close? - keep open until decision is made
+1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - close? - keep open until decision is made
 1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) - Anna
 1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna 
 
