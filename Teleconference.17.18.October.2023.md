@@ -2,7 +2,7 @@
 ## Teleconference 
 * 17 and 18 October 12-14h UTC
 
-# Agenda (draft)
+# Agenda
 1. Opening and approval of agenda
 1. Secretariat updates
 1. Revisit [actions](https://github.com/wmo-im/CCT/wiki/20.to.22.September.2023#actions) from last meeting 
