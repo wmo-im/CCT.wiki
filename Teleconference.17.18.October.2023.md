@@ -27,6 +27,7 @@
 - Giannokos and Sebastien, from Geosphere, introduced  BUFR issue #184
 - Lennart responded to the comments on GRIB issue 173
 - Sebastien introduced GRIB2 issue 227
+- team looked at issue 78 -
 
 ## Fast-track 2024-1 proposals
 _All notes are in the comment section of each issue._
@@ -41,10 +42,10 @@ _All notes are in the comment section of each issue._
 1. [new probability templates for large ensemble #224](https://github.com/wmo-im/GRIB2/issues/224) - Sebastien - in discussion*
 1. [new templates for probability forecasts based on focal statistics #225](https://github.com/wmo-im/GRIB2/issues/225) - Sebastien - in discussion*
 1. [new section 4 template for further statistics on probabilities based on focal statistics #226](https://github.com/wmo-im/GRIB2/issues/226) - Sebastien - in discussion*
-1. [new hydrology parameters in code Table 4.2 #227](https://github.com/wmo-im/GRIB2/issues/227) - Sebastien - new
+1. [new hydrology parameters in code Table 4.2 #227](https://github.com/wmo-im/GRIB2/issues/227) - Sebastien - in validation*
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
-1. [Proposal for BUFRCREX_CodeFlag_en_40.csv #78](https://github.com/wmo-im/BUFR4/issues/78) - Simon - in validation
+1. [Proposal for BUFRCREX_CodeFlag_en_40.csv #78](https://github.com/wmo-im/BUFR4/issues/78) - Simon - in validation*
 1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Marijana - in discussion
 1. [Code table 042017 new quality flags for wave spectra #166](https://github.com/wmo-im/BUFR4/issues/166) - Marijana - in validation
 1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna/Sibylle? - in discussion for INFCOM-3
