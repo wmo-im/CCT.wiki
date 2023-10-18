@@ -23,6 +23,8 @@
  - Chris and Martin introduced their request for [map GRIB to ISO 19111 Issue 187](https://github.com/wmo-im/GRIB2/issues/187); a decision on how to move forward - see notes
  
 ### Wednesday
+- Marijana opened the meeting
+- Giannokos, from Geosphere, introduced  BUFR issue #184
 
 ## Fast-track 2024-1 proposals
 _All notes are in the comment section of each issue._
@@ -95,27 +97,29 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 ## TT-TDCF Members
 |No.   |  Name |  Agency | 17 Oct |  18 Oct|
 |---|---|---|---|--|
-| 1 | Jeffrey ATOR | NOAA  |X||
-| 2 | Marijana CREPULJA (lead)|  ECMWF |X||
-| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X||
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X||
+| 1 | Jeffrey ATOR | NOAA  |X|X|
+| 2 | Marijana CREPULJA (lead)|  ECMWF |X|X|
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X|X|
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X|X|
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada |||
-| 6 | Sibylle KREBBER |  DWD |X||
+| 6 | Sibylle KREBBER |  DWD |X|X|
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
 | 8 | Marian MAJAN | HMEI |||
-| 10 | XUE Lei | CMA |X||
+| 10 | XUE Lei | CMA |X|X|
 
 ## Collaborators/Guests
 |  Name |  Agency | 17 Oct | 18 Oct|
 |---|---|---|--|
-| Sébastien VILLAUME | ECMWF |X||
-| Antoine MERLE | EUMETSAT|X||
-| Jakub Beer | HMEI|X||
+| Sébastien VILLAUME | ECMWF |X|X|
+| Antoine MERLE | EUMETSAT|X|X|
+| Jakub Beer | HMEI|X|X|
 | Lennart ROBERTSON |SMHI|X||
 | Chris Little| UK Met |X||
 | Martin Desruisseaux | GEOMATYS/OGC |X|
+| Sebastien HANS |Geosphere||X|
+| Giannokos APOSTOLOS|Geosphere||X|
 
 ## WMO Secretariat
 |  Name | 17 Oct | 18 Oct|
 |---|---|---|
-| Anna MILAN  |X||
+| Anna MILAN  |X|X|
