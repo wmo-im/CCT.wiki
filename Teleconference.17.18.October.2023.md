@@ -32,11 +32,11 @@ _All notes are in the comment section of each issue._
 1. [new entry for "Convectively-induced turbulence" in Code Table 4.2 #218](https://github.com/wmo-im/GRIB2/issues/218) - Jeff - in validation
 1. [Additional entry of length or number of octets in GRIB2_Template_ csv-files #219](https://github.com/wmo-im/GRIB2/issues/219) - Sybille - in discussion
 1. [Code Table 4.2 : adding new parameters #220](https://github.com/wmo-im/GRIB2/issues/220) - Sebastien - preliminary, in discussion
-1. [Encoding of Drought indexes as defined by WMO Issue 221](https://github.com/wmo-im/GRIB2/issues/221) - Sebastien - preliminary, in discussion*
-1. [new ocean and ice parameters in Code Table 4.2, Discipline 10 Issue 222](https://github.com/wmo-im/GRIB2/issues/222) (Jeff)*, in validation
-1. [new probability templates for large ensemble Issue 224](https://github.com/wmo-im/GRIB2/issues/224) - Sebastien - in discussion*
-1. [new templates for probability forecasts based on focal statistics Issue 225](https://github.com/wmo-im/GRIB2/issues/225) - Sebastien - in discussion*
-1. [new section 4 template for further statistics on probabilities based on focal statistics Issue 226](https://github.com/wmo-im/GRIB2/issues/226) - Sebastien - in discussion*
+1. [Encoding of Drought indexes as defined by WMO #221](https://github.com/wmo-im/GRIB2/issues/221) - Sebastien - preliminary, in discussion*
+1. [new ocean and ice parameters in Code Table 4.2, Discipline 10 #222](https://github.com/wmo-im/GRIB2/issues/222) (Jeff)*, in validation
+1. [new probability templates for large ensemble #224](https://github.com/wmo-im/GRIB2/issues/224) - Sebastien - in discussion*
+1. [new templates for probability forecasts based on focal statistics #225](https://github.com/wmo-im/GRIB2/issues/225) - Sebastien - in discussion*
+1. [new section 4 template for further statistics on probabilities based on focal statistics #226](https://github.com/wmo-im/GRIB2/issues/226) - Sebastien - in discussion*
 1. [new hydrology parameters in code Table 4.2 #227](https://github.com/wmo-im/GRIB2/issues/227) - Sebastien - new
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
@@ -46,7 +46,7 @@ _All notes are in the comment section of each issue._
 1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna/Sibylle? - in discussion for INFCOM-3
 1. [Update BUFRCREX_TableB_en_04.csv: Lidar L2b classification type #181](https://github.com/wmo-im/BUFR4/issues/181) - Marijana - in validation 
 1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier #182](https://github.com/wmo-im/BUFR4/issues/182) - Marijana - new
-1. [Fix notes CSVs for Table D Category 1 Issue 183](https://github.com/wmo-im/BUFR4/issues/183) - Anna - GitHub cleanup
+1. [Fix notes CSVs for Table D Category 1 #183](https://github.com/wmo-im/BUFR4/issues/183) - Anna - GitHub cleanup
 1. [New BUFR entries for representing ASCAT in BUFR #184](https://github.com/wmo-im/BUFR4/issues/184) - Marijana - new
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
@@ -56,15 +56,17 @@ _All notes are in the comment section of each issue._
 1. [CCT 08, new entry to identify TEMPO instrument #160](https://github.com/wmo-im/CCT/issues/160) - Marijana/Simon - in discussion
 1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161) - Marijana/Simon - in discussion
 1. [CCT 05 request to identify GOSAT-2 #163](https://github.com/wmo-im/CCT/issues/163) - Marijana/Simon - new
-1. [CCT 08 request to identify TANSO-FTS2 instrument Issue 164](https://github.com/wmo-im/CCT/issues/164) - Marijana/Simon - new
+1. [CCT 08 request to identify TANSO-FTS2 instrument #164](https://github.com/wmo-im/CCT/issues/164) - Marijana/Simon - new
+1. [CCT 02, new entries to identify RadiosondeSoundingSystems of China #166](https://github.com/wmo-im/CCT/issues/166) - Shirley-Xuelei - new
 
 ## Other issues
 1. [Divide CodeFlag_4_2.csv into multiple files #Issue 163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi - in discussion
-1. [map GRIB to ISO 19111 Issue 187](https://github.com/wmo-im/GRIB2/issues/187)
-1. [Register GRIB with IANA Issue 175](https://github.com/wmo-im/GRIB2/issues/175) - close?
-1. [Register BUFR with IANA Issue 140](https://github.com/wmo-im/BUFR4/issues/140) - close?
+1. [map GRIB to ISO 19111 #187](https://github.com/wmo-im/GRIB2/issues/187)
+1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175) - close?
+1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - close?
 1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) - Anna
 1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna 
+
 
 ## Schedule for FT2024-1
 *   **15 Dec** - Complete validations of proposals
