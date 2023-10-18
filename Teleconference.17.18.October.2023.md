@@ -60,7 +60,7 @@ _All notes are in the comment section of each issue._
 1. [CCT 02, new entries to identify RadiosondeSoundingSystems of China #166](https://github.com/wmo-im/CCT/issues/166) - Shirley-Xuelei - new
 
 ## Other issues
-1. [Divide CodeFlag_4_2.csv into multiple files #Issue 163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi - in discussion
+1. [Divide CodeFlag_4_2.csv into multiple files #163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi - in discussion
 1. [map GRIB to ISO 19111 #187](https://github.com/wmo-im/GRIB2/issues/187)
 1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175) - close?
 1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - close?
