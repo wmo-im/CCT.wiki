@@ -26,6 +26,7 @@
 - Marijana opened the meeting
 - Giannokos and Sebastien, from Geosphere, introduced  BUFR issue #184
 - Lennart responded to the comments on GRIB issue 173
+- Sebastien introduced GRIB2 issue 227
 
 ## Fast-track 2024-1 proposals
 _All notes are in the comment section of each issue._
