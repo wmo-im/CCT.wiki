@@ -24,7 +24,7 @@
  
 ### Wednesday
 - Marijana opened the meeting
-- Giannokos, from Geosphere, introduced  BUFR issue #184
+- Giannokos and Sebastien, from Geosphere, introduced  BUFR issue #184
 
 ## Fast-track 2024-1 proposals
 _All notes are in the comment section of each issue._
