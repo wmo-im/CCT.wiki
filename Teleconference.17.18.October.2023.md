@@ -52,8 +52,8 @@ _All notes are in the comment section of each issue._
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 1. [CCT 02 code value errors? #126](https://github.com/wmo-im/CCT/issues/126) - Anna - in discussion
 1. [CCT-1 and CCT-11, new entry for AWI #158](https://github.com/wmo-im/CCT/issues/158) - Sibylle - in validation
-1. [CCT 05, new entries to identify TEMPO satellite #159](https://github.com/wmo-im/CCT/issues/159) - Marijana/Simon - new
-1. [CCT 08, new entry to identify TEMPO instrument #160](https://github.com/wmo-im/CCT/issues/160) - Marijana/Simon - new
+1. [CCT 05, new entries to identify TEMPO satellite #159](https://github.com/wmo-im/CCT/issues/159) - Marijana/Simon - in discussion
+1. [CCT 08, new entry to identify TEMPO instrument #160](https://github.com/wmo-im/CCT/issues/160) - Marijana/Simon - in discussion
 1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161) - Marijana/Simon - new
 1. [CCT 05 request to identify GOSAT-2 #163](https://github.com/wmo-im/CCT/issues/163) - Marijana/Simon - new
 1. [CCT 08 request to identify TANSO-FTS2 instrument Issue 164](https://github.com/wmo-im/CCT/issues/164) - Marijana/Simon - new
