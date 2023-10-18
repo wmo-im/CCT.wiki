@@ -29,6 +29,8 @@
 - Sebastien introduced GRIB2 issue 227
 - team looked at issue 78 -
 - BUFR issue 158
+- Marijana introduced CCT issues 163 and 164, there was a discussion on practices for introducing proposals codes for instruments/satellites maintained by satellite agencies
+- Xue Lei introduced CCT issue 166, noting that there was a discussion how to represent radiosondes that were reused; 
 
 
 ## Fast-track 2024-1 proposals
