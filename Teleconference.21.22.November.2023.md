@@ -32,6 +32,7 @@ _All notes are in the comment section of each issue._
 1. [new templates for probability forecasts based on focal statistics #225](https://github.com/wmo-im/GRIB2/issues/225) - Sebastien - in discussion
 1. [new section 4 template for further statistics on probabilities based on focal statistics #226](https://github.com/wmo-im/GRIB2/issues/226) - Sebastien - in discussion
 1. [new hydrology parameters in code Table 4.2 #227](https://github.com/wmo-im/GRIB2/issues/227) - Sebastien - in validation
+1. [new fire weather parameter in Code Table 4.2, Discipline 2 #229](https://github.com/wmo-im/GRIB2/issues/229) - Jeff - NEW
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 1. [Proposal for BUFRCREX_CodeFlag_en_40.csv #78](https://github.com/wmo-im/BUFR4/issues/78) - Simon - in validation
