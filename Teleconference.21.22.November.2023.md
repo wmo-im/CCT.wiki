@@ -87,29 +87,29 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 ## TT-TDCF Members
 |No.   |  Name |  Agency | 21 Nov |  22 Nov|
 |---|---|---|---|--|
-| 1 | Jeffrey ATOR | NOAA  |||
-| 2 | Marijana CREPULJA (lead)|  ECMWF |||
-| 3 | Simon Stuart ELLIOTT |  EUMETSAT |||
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |||
+| 1 | Jeffrey ATOR | NOAA  |X||
+| 2 | Marijana CREPULJA (lead)|  ECMWF |X||
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X||
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X||
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada |||
-| 6 | Sibylle KREBBER |  DWD |||
+| 6 | Sibylle KREBBER |  DWD |x||
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
 | 8 | Marian MAJAN | HMEI |||
-| 10 | XUE Lei | CMA |||
+| 10 | XUE Lei | CMA |X||
 
 ## Collaborators/Guests
 |  Name |  Agency | 21 | 22|
 |---|---|---|--|
-| Sébastien VILLAUME | ECMWF |||
-| Antoine MERLE | EUMETSAT|||
+| Sébastien VILLAUME | ECMWF |X||
+| Antoine MERLE | EUMETSAT|X||
 | Jakub Beer | HMEI|||
-| Lennart ROBERTSON |SMHI|||
+| Lennart ROBERTSON |SMHI|X||
 | Chris Little| UK Met |||
 | Martin Desruisseaux | GEOMATYS/OGC |||
-| Sebastien HANS |Geosphere|||
-| Giannokos APOSTOLOS|Geosphere|||
+| Sebastien HANS |Geosphere|X||
+| Giannokos APOSTOLOS|Geosphere|X||
 
 ## WMO Secretariat
 |  Name | 21 | 22|
 |---|---|---|
-| Anna MILAN  |||
+| Anna MILAN  |X||
