@@ -16,6 +16,7 @@
 - (Anna) - Provisional copy of the MoC vI.2 on the community website: https://community.wmo.int/en/activity-areas/wis/wis-manuals
 - team discussed proposals
   - BUFR #184
+  - GRIB #173
  
 ### Wednesday
 ## Fast-track 2024-1 proposals
