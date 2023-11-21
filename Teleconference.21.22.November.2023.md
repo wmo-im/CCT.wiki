@@ -12,6 +12,8 @@
 
 ## Notes
 ### Tuesday
+- Marijana opened the meeting... 
+- (Anna) - Provisional copy of the MoC vI.2 on the community website: https://community.wmo.int/en/activity-areas/wis/wis-manuals
  
 ### Wednesday
 ## Fast-track 2024-1 proposals
