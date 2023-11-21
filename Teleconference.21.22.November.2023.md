@@ -35,10 +35,9 @@ _All notes are in the comment section of each issue._
 1. [Proposal for BUFRCREX_CodeFlag_en_40.csv #78](https://github.com/wmo-im/BUFR4/issues/78) - Simon - in validation
 1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Marijana - in discussion
 1. [Code table 042017 new quality flags for wave spectra #166](https://github.com/wmo-im/BUFR4/issues/166) - Marijana - in validation
-1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna/Sibylle? - in discussion for INFCOM-3
+1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - no work yet, to prepare for INFCOM-3
 1. [Update BUFRCREX_TableB_en_04.csv: Lidar L2b classification type #181](https://github.com/wmo-im/BUFR4/issues/181) - Marijana - in validation 
 1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier #182](https://github.com/wmo-im/BUFR4/issues/182) - Marijana - in validation
-1. [Fix notes CSVs for Table D Category 1 #183](https://github.com/wmo-im/BUFR4/issues/183) - Anna - GitHub cleanup
 1. [New BUFR entries for representing ASCAT in BUFR #184](https://github.com/wmo-im/BUFR4/issues/184) - Marijana - in discussion
 1. [Request for amendment to BUFR Table D, to create a new BUFR template suitable for the distribution of XCTD data #185](https://github.com/wmo-im/BUFR4/issues/185) - NEW
 
@@ -51,6 +50,7 @@ _All notes are in the comment section of each issue._
 1. [CCT 05 request to identify GOSAT-2 #163](https://github.com/wmo-im/CCT/issues/163) - Marijana/Simon - in discussion
 1. [CCT 08 request to identify TANSO-FTS2 instrument #164](https://github.com/wmo-im/CCT/issues/164) - Marijana/Simon - in discussion
 1. [CCT 02, new entries to identify RadiosondeSoundingSystems of China #166](https://github.com/wmo-im/CCT/issues/166) - Shirley-Xuelei - in validation
+1. [Add new CCT 13 entry for radio occultation data from non-satellites #168](https://github.com/wmo-im/CCT/issues/168) - Jeff - NEW
 
 ## Other issues
 1. [Divide CodeFlag_4_2.csv into multiple files #163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi - in discussion
@@ -58,7 +58,8 @@ _All notes are in the comment section of each issue._
 1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175) - close? - keep open until decision is made
 1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - close? - keep open until decision is made
 1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) - Anna
-1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna 
+1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna
+1. [CCT 05 request to add entry to identify AWS, ESA's Arctic Weather Satellite #167](https://github.com/wmo-im/CCT/issues/167) - Simon - NEW 
 
 
 ## Schedule for FT2024-1
