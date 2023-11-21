@@ -22,7 +22,7 @@ _All notes are in the comment section of each issue._
 1. [new entry for "Convectively-induced turbulence" in Code Table 4.2 #218](https://github.com/wmo-im/GRIB2/issues/218) - Jeff - in validation
 1. [Additional entry of length or number of octets in GRIB2_Template_ csv-files #219](https://github.com/wmo-im/GRIB2/issues/219) - Sybille - in discussion
 1. [Code Table 4.2 : adding new parameters #220](https://github.com/wmo-im/GRIB2/issues/220) - Sebastien - preliminary, in discussion
-1. [Encoding of Drought indexes as defined by WMO #221](https://github.com/wmo-im/GRIB2/issues/221) - Sebastien - preliminary, in discussion*
+1. [Encoding of Drought indexes as defined by WMO #221](https://github.com/wmo-im/GRIB2/issues/221) - Sebastien - preliminary, in discussion
 1. [new ocean and ice parameters in Code Table 4.2, Discipline 10 #222](https://github.com/wmo-im/GRIB2/issues/222) (Jeff), in validation
 1. [new probability templates for large ensemble #224](https://github.com/wmo-im/GRIB2/issues/224) - Sebastien - in discussion
 1. [new templates for probability forecasts based on focal statistics #225](https://github.com/wmo-im/GRIB2/issues/225) - Sebastien - in discussion
