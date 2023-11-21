@@ -38,6 +38,7 @@ _All notes are in the comment section of each issue._
 1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier #182](https://github.com/wmo-im/BUFR4/issues/182) - Marijana - in validation
 1. [Fix notes CSVs for Table D Category 1 #183](https://github.com/wmo-im/BUFR4/issues/183) - Anna - GitHub cleanup
 1. [New BUFR entries for representing ASCAT in BUFR #184](https://github.com/wmo-im/BUFR4/issues/184) - Marijana - in discussion
+1. [Request for amendment to BUFR Table D, to create a new BUFR template suitable for the distribution of XCTD data #185](https://github.com/wmo-im/BUFR4/issues/185) - NEW
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 1. [CCT 02 code value errors? #126](https://github.com/wmo-im/CCT/issues/126) - Anna - in discussion
