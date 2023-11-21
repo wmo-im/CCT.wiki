@@ -15,8 +15,8 @@
 - Marijana opened the meeting
 - (Anna) - Provisional copy of the MoC vI.2 on the community website: https://community.wmo.int/en/activity-areas/wis/wis-manuals
 - team discussed proposals
-  - BUFR #184
-  - GRIB #173
+  - BUFR issue 184
+  - GRIB issues 173, 220, 221, 222, 224, 225. 226. 227
  
 ### Wednesday
 ## Fast-track 2024-1 proposals
