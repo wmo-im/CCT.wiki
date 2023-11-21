@@ -25,7 +25,6 @@ _All notes are in the comment section of each issue._
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 1. [Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173) - Lennart/Sebastien- in discussion
 1. [new entry for "Convectively-induced turbulence" in Code Table 4.2 #218](https://github.com/wmo-im/GRIB2/issues/218) - Jeff - in validation
-1. [Additional entry of length or number of octets in GRIB2_Template_ csv-files #219](https://github.com/wmo-im/GRIB2/issues/219) - Sybille - in discussion
 1. [Code Table 4.2 : adding new parameters #220](https://github.com/wmo-im/GRIB2/issues/220) - Sebastien - preliminary, in discussion
 1. [Encoding of Drought indexes as defined by WMO #221](https://github.com/wmo-im/GRIB2/issues/221) - Sebastien - preliminary, in discussion
 1. [new ocean and ice parameters in Code Table 4.2, Discipline 10 #222](https://github.com/wmo-im/GRIB2/issues/222) (Jeff), in validation
@@ -63,6 +62,7 @@ _All notes are in the comment section of each issue._
 1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - close? - keep open until decision is made
 1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) - Anna
 1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna
+1. [Additional entry of length or number of octets in GRIB2_Template_ csv-files #219](https://github.com/wmo-im/GRIB2/issues/219) - Sybille - to discuss between fast-tracks
 
 
 ## Schedule for FT2024-1
