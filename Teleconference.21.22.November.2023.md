@@ -17,6 +17,8 @@
 - team discussed proposals
   - BUFR issue 184
   - GRIB issues 173, 220, 221, 222, 224, 225. 226. 227
+ - BUFR 78, 166, 180, 181, 182, 185
+ - CCT 158, 160, 161, 163, 164, 166, 167, 168
  
 ### Wednesday
 ## Fast-track 2024-1 proposals
