@@ -1,6 +1,6 @@
 # Task Team on Table Driven Code Forms (TT-TDCF)
 ## Teleconference 
-* 21 and 22 November 12-14h UTC
+* 21 and 29 November 12-14h UTC
 
 # Agenda
 1. Opening and approval of agenda
@@ -84,6 +84,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 
 ## Meeting schedule
+* 29 November 2023
 * 15 December 2023
 * ? January 2024
 
@@ -91,7 +92,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 # List of participants
 ## TT-TDCF Members
-|No.   |  Name |  Agency | 21 Nov |  22 Nov|
+|No.   |  Name |  Agency | 21 Nov |  29 Nov|
 |---|---|---|---|--|
 | 1 | Jeffrey ATOR | NOAA  |X||
 | 2 | Marijana CREPULJA (lead)|  ECMWF |X||
@@ -104,7 +105,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | 10 | XUE Lei | CMA |X||
 
 ## Collaborators/Guests
-|  Name |  Agency | 21 | 22|
+|  Name |  Agency | 21 | 29|
 |---|---|---|--|
 | Sébastien VILLAUME | ECMWF |X||
 | Antoine MERLE | EUMETSAT|X||
@@ -116,6 +117,6 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | Giannokos APOSTOLOS|Geosphere|X||
 
 ## WMO Secretariat
-|  Name | 21 | 22|
+|  Name | 21 | 29|
 |---|---|---|
 | Anna MILAN  |X||
