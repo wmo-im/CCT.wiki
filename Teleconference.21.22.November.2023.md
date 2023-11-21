@@ -74,7 +74,6 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 
 ## Meeting schedule
-* 21 and 22 November 2023
 * 15 December 2023
 * ? January 2024
 
