@@ -8,6 +8,7 @@
 1. Review of GRIB proposals
 1. Review of BUFR proposals
 1. Review of Common Code Tables proposals
+1. Review other proposals (if time permits)
 1. AOB
 
 ## Notes
@@ -21,6 +22,16 @@
  - CCT 158, 160, 161, 163, 164, 166, 167, 168
  
 ### Wednesday (29 November)
+_draft notes_
+
+- Meeting opens
+- Secretariat announcements
+- Review issues for fast-track that are not validated yet
+  - GRIB
+  - BUFR
+  - CCT
+- Review other issues
+- Close of meeting
 
 ## Fast-track 2024-1 proposals
 _All notes are in the comment section of each issue._
@@ -48,7 +59,6 @@ _All notes are in the comment section of each issue._
 1. [Request for amendment to BUFR Table D, to create a new BUFR template suitable for the distribution of XCTD data #185](https://github.com/wmo-im/BUFR4/issues/185) - in validation
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
-1. [CCT 02 code value errors? #126](https://github.com/wmo-im/CCT/issues/126) - Anna - in discussion
 1. [CCT-1 and CCT-11, new entry for AWI #158](https://github.com/wmo-im/CCT/issues/158) - Sibylle - validated
 1. [CCT 05, new entries to identify TEMPO satellite #159](https://github.com/wmo-im/CCT/issues/159) - Marijana/Simon - validated
 1. [CCT 08, new entry to identify TEMPO instrument #160](https://github.com/wmo-im/CCT/issues/160) - Marijana/Simon - validated
@@ -61,6 +71,7 @@ _All notes are in the comment section of each issue._
 
 ## Other issues to discuss
 1. [Create C06.csv #170](https://github.com/wmo-im/CCT/blob/162-move-cct-06-into-the-github-repository-units/C06.csv)
+1. [CCT 02 code value errors? #126](https://github.com/wmo-im/CCT/issues/126) - Anna - in discussion
 1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna
 
 ## Other issues to discuss IF needed
