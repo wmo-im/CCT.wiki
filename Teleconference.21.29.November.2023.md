@@ -52,7 +52,6 @@ _All notes are in the comment section of each issue._
 1. [Proposal for BUFRCREX_CodeFlag_en_40.csv #78](https://github.com/wmo-im/BUFR4/issues/78) - Simon - in validation
 1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Marijana - in validation
 1. [Code table 042017 new quality flags for wave spectra #166](https://github.com/wmo-im/BUFR4/issues/166) - Marijana - in validation
-1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - no work yet, to prepare for INFCOM-3
 1. [Update BUFRCREX_TableB_en_04.csv: Lidar L2b classification type #181](https://github.com/wmo-im/BUFR4/issues/181) - Marijana - validated 
 1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier #182](https://github.com/wmo-im/BUFR4/issues/182) - Marijana - in validation
 1. [New BUFR entries for representing ASCAT in BUFR #184](https://github.com/wmo-im/BUFR4/issues/184) - Marijana - in validation
@@ -81,6 +80,7 @@ _All notes are in the comment section of each issue._
 1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) - Anna
 1. [map GRIB to ISO 19111 #187](https://github.com/wmo-im/GRIB2/issues/187) - dependant on codes registry publication
 1. [Additional entry of length or number of octets in GRIB2_Template_ csv-files #219](https://github.com/wmo-im/GRIB2/issues/219) - Sybille - to discuss between fast-tracks
+1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - no work yet, to prepare for INFCOM-3
 
 
 ## Schedule for FT2024-1
