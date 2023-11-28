@@ -11,7 +11,7 @@
 1. AOB
 
 ## Notes
-### Tuesday
+### Tuesday (21 November)
 - Marijana opened the meeting
 - (Anna) - Provisional copy of the MoC vI.2 on the community website: https://community.wmo.int/en/activity-areas/wis/wis-manuals
 - team discussed proposals
@@ -20,21 +20,22 @@
  - BUFR 78, 166, 180, 181, 182, 185
  - CCT 158, 160, 161, 163, 164, 166, 167, 168
  
-### Wednesday
+### Wednesday (29 November)
+
 ## Fast-track 2024-1 proposals
 _All notes are in the comment section of each issue._
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
-1. [Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173) - Lennart/Sebastien- in discussion
-1. [new entry for "Convectively-induced turbulence" in Code Table 4.2 #218](https://github.com/wmo-im/GRIB2/issues/218) - Jeff - in validation
-1. [Code Table 4.2 : adding new parameters #220](https://github.com/wmo-im/GRIB2/issues/220) - Sebastien - preliminary, in discussion
-1. [Encoding of Drought indexes as defined by WMO #221](https://github.com/wmo-im/GRIB2/issues/221) - Sebastien - preliminary, in discussion
-1. [new ocean and ice parameters in Code Table 4.2, Discipline 10 #222](https://github.com/wmo-im/GRIB2/issues/222) (Jeff), in validation
-1. [new probability templates for large ensemble #224](https://github.com/wmo-im/GRIB2/issues/224) - Sebastien - in discussion
-1. [new templates for probability forecasts based on focal statistics #225](https://github.com/wmo-im/GRIB2/issues/225) - Sebastien - in discussion
-1. [new section 4 template for further statistics on probabilities based on focal statistics #226](https://github.com/wmo-im/GRIB2/issues/226) - Sebastien - in discussion
-1. [new hydrology parameters in code Table 4.2 #227](https://github.com/wmo-im/GRIB2/issues/227) - Sebastien - in validation
-1. [new fire weather parameter in Code Table 4.2, Discipline 2 #229](https://github.com/wmo-im/GRIB2/issues/229) - Jeff - NEW
+1. [Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173) - Lennart/Sebastien- in validation
+1. [new entry for "Convectively-induced turbulence" in Code Table 4.2 #218](https://github.com/wmo-im/GRIB2/issues/218) - Jeff - validated
+1. [Code Table 4.2 : adding new parameters #220](https://github.com/wmo-im/GRIB2/issues/220) - Sebastien - preliminary, in validation
+1. [Encoding of Drought indexes as defined by WMO #221](https://github.com/wmo-im/GRIB2/issues/221) - Sebastien - in validation
+1. [new ocean and ice parameters in Code Table 4.2, Discipline 10 #222](https://github.com/wmo-im/GRIB2/issues/222) - (Jeff) - validated
+1. [new probability templates for large ensemble #224](https://github.com/wmo-im/GRIB2/issues/224) - Sebastien - in validation
+1. [new templates for probability forecasts based on focal statistics #225](https://github.com/wmo-im/GRIB2/issues/225) - Sebastien - in validation
+1. [new section 4 template for further statistics on probabilities based on focal statistics #226](https://github.com/wmo-im/GRIB2/issues/226) - Sebastien - in validation
+1. [new hydrology parameters in code Table 4.2 #227](https://github.com/wmo-im/GRIB2/issues/227) - Sebastien - validated
+1. [new fire weather parameter in Code Table 4.2, Discipline 2 #229](https://github.com/wmo-im/GRIB2/issues/229) - Jeff - in validation
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 1. [Proposal for BUFRCREX_CodeFlag_en_40.csv #78](https://github.com/wmo-im/BUFR4/issues/78) - Simon - in validation
