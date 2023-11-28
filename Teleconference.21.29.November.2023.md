@@ -28,7 +28,7 @@ _All notes are in the comment section of each issue._
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 1. [Updates to facilitate needs in modelling for nuclear protection #173](https://github.com/wmo-im/GRIB2/issues/173) - Lennart/Sebastien- in validation
 1. [new entry for "Convectively-induced turbulence" in Code Table 4.2 #218](https://github.com/wmo-im/GRIB2/issues/218) - Jeff - validated
-1. [Code Table 4.2 : adding new parameters #220](https://github.com/wmo-im/GRIB2/issues/220) - Sebastien - preliminary, in validation
+1. [Code Table 4.2 : adding new parameters #220](https://github.com/wmo-im/GRIB2/issues/220) - Sebastien - in validation
 1. [Encoding of Drought indexes as defined by WMO #221](https://github.com/wmo-im/GRIB2/issues/221) - Sebastien - in validation
 1. [new ocean and ice parameters in Code Table 4.2, Discipline 10 #222](https://github.com/wmo-im/GRIB2/issues/222) - (Jeff) - validated
 1. [new probability templates for large ensemble #224](https://github.com/wmo-im/GRIB2/issues/224) - Sebastien - in validation
@@ -39,25 +39,25 @@ _All notes are in the comment section of each issue._
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 1. [Proposal for BUFRCREX_CodeFlag_en_40.csv #78](https://github.com/wmo-im/BUFR4/issues/78) - Simon - in validation
-1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Marijana - in discussion
+1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Marijana - in validation
 1. [Code table 042017 new quality flags for wave spectra #166](https://github.com/wmo-im/BUFR4/issues/166) - Marijana - in validation
 1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - no work yet, to prepare for INFCOM-3
-1. [Update BUFRCREX_TableB_en_04.csv: Lidar L2b classification type #181](https://github.com/wmo-im/BUFR4/issues/181) - Marijana - in validation 
+1. [Update BUFRCREX_TableB_en_04.csv: Lidar L2b classification type #181](https://github.com/wmo-im/BUFR4/issues/181) - Marijana - validated 
 1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier #182](https://github.com/wmo-im/BUFR4/issues/182) - Marijana - in validation
-1. [New BUFR entries for representing ASCAT in BUFR #184](https://github.com/wmo-im/BUFR4/issues/184) - Marijana - in discussion
-1. [Request for amendment to BUFR Table D, to create a new BUFR template suitable for the distribution of XCTD data #185](https://github.com/wmo-im/BUFR4/issues/185) - NEW
+1. [New BUFR entries for representing ASCAT in BUFR #184](https://github.com/wmo-im/BUFR4/issues/184) - Marijana - in validation
+1. [Request for amendment to BUFR Table D, to create a new BUFR template suitable for the distribution of XCTD data #185](https://github.com/wmo-im/BUFR4/issues/185) - in validation
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 1. [CCT 02 code value errors? #126](https://github.com/wmo-im/CCT/issues/126) - Anna - in discussion
-1. [CCT-1 and CCT-11, new entry for AWI #158](https://github.com/wmo-im/CCT/issues/158) - Sibylle - in validation
-1. [CCT 05, new entries to identify TEMPO satellite #159](https://github.com/wmo-im/CCT/issues/159) - Marijana/Simon - in discussion
-1. [CCT 08, new entry to identify TEMPO instrument #160](https://github.com/wmo-im/CCT/issues/160) - Marijana/Simon - in discussion
+1. [CCT-1 and CCT-11, new entry for AWI #158](https://github.com/wmo-im/CCT/issues/158) - Sibylle - validated
+1. [CCT 05, new entries to identify TEMPO satellite #159](https://github.com/wmo-im/CCT/issues/159) - Marijana/Simon - validated
+1. [CCT 08, new entry to identify TEMPO instrument #160](https://github.com/wmo-im/CCT/issues/160) - Marijana/Simon - validated
 1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161) - Marijana/Simon - in discussion
-1. [CCT 05 request to identify GOSAT-2 #163](https://github.com/wmo-im/CCT/issues/163) - Marijana/Simon - in discussion
-1. [CCT 08 request to identify TANSO-FTS2 instrument #164](https://github.com/wmo-im/CCT/issues/164) - Marijana/Simon - in discussion
-1. [CCT 02, new entries to identify RadiosondeSoundingSystems of China #166](https://github.com/wmo-im/CCT/issues/166) - Shirley-Xuelei - in validation
-1. [CCT 05 request to add entry to identify AWS, ESA's Arctic Weather Satellite #167](https://github.com/wmo-im/CCT/issues/167) -Simon - NEW 
-1. [Add new CCT 13 entry for radio occultation data from non-satellites #168](https://github.com/wmo-im/CCT/issues/168) - Jeff - NEW
+1. [CCT 05 request to identify GOSAT-2 #163](https://github.com/wmo-im/CCT/issues/163) - Marijana/Simon - in validation
+1. [CCT 08 request to identify TANSO-FTS2 instrument #164](https://github.com/wmo-im/CCT/issues/164) - Marijana/Simon - in validation
+1. [CCT 02, new entries to identify RadiosondeSoundingSystems of China #166](https://github.com/wmo-im/CCT/issues/166) - Shirley-Xuelei - validated
+1. [CCT 05 request to add entry to identify AWS, ESA's Arctic Weather Satellite #167](https://github.com/wmo-im/CCT/issues/167) -Simon - in validation 
+1. [Add new CCT 13 entry for radio occultation data from non-satellites #168](https://github.com/wmo-im/CCT/issues/168) - Jeff - validated
 
 ## Other issues
 1. [Divide CodeFlag_4_2.csv into multiple files #163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi - on pause until in between fast-tracks
