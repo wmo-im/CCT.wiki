@@ -70,7 +70,7 @@ _All notes are in the comment section of each issue._
 1. [CCT 05 request to add entry to identify SWOT, CNES/NASA's Surface Water and Ocean Topography satellite #169](https://github.com/wmo-im/CCT/issues/169) - Simon - NEW
 
 ## Other issues to discuss
-1. [Create C06.csv #170](https://github.com/wmo-im/CCT/blob/162-move-cct-06-into-the-github-repository-units/C06.csv)
+1. [Move CCT-06 into the GitHub repository (Units) #162](https://github.com/wmo-im/CCT/issues/162)
 1. [CCT 02 code value errors? #126](https://github.com/wmo-im/CCT/issues/126) - Anna - in discussion
 1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna
 
