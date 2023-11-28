@@ -73,6 +73,9 @@ _All notes are in the comment section of each issue._
 1. [Move CCT-06 into the GitHub repository (Units) #162](https://github.com/wmo-im/CCT/issues/162)
 1. [CCT 02 code value errors? #126](https://github.com/wmo-im/CCT/issues/126) - Anna - in discussion
 1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna
+1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) - closed
+1. [[Publish BUFR, GRIB and CCT codes to the WMO Codes Registry](https://github.com/wmo-im/CCT/issues/171#top)
+#171] - NEW
 
 ## Other issues to discuss IF needed
 1. [Divide CodeFlag_4_2.csv into multiple files #163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi - on pause until in between fast-tracks
