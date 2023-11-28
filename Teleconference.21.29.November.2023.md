@@ -59,13 +59,16 @@ _All notes are in the comment section of each issue._
 1. [CCT 05 request to add entry to identify AWS, ESA's Arctic Weather Satellite #167](https://github.com/wmo-im/CCT/issues/167) -Simon - in validation 
 1. [Add new CCT 13 entry for radio occultation data from non-satellites #168](https://github.com/wmo-im/CCT/issues/168) - Jeff - validated
 
-## Other issues
+## Other issues to discuss
+1. [Create C06.csv #170](https://github.com/wmo-im/CCT/blob/162-move-cct-06-into-the-github-repository-units/C06.csv)
+1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna
+
+## Other issues to discuss IF needed
 1. [Divide CodeFlag_4_2.csv into multiple files #163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi - on pause until in between fast-tracks
-1. [map GRIB to ISO 19111 #187](https://github.com/wmo-im/GRIB2/issues/187) - dependant on codes registry publication
 1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175) - close? - keep open until decision is made
 1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - close? - keep open until decision is made
 1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) - Anna
-1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna
+1. [map GRIB to ISO 19111 #187](https://github.com/wmo-im/GRIB2/issues/187) - dependant on codes registry publication
 1. [Additional entry of length or number of octets in GRIB2_Template_ csv-files #219](https://github.com/wmo-im/GRIB2/issues/219) - Sybille - to discuss between fast-tracks
 
 
@@ -85,7 +88,6 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 
 ## Meeting schedule
-* 29 November 2023
 * 15 December 2023
 * ? January 2024
 
