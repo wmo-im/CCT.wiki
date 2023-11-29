@@ -25,11 +25,12 @@
 _draft notes_
 
 - Meeting opens
-- Secretariat announcements
+- Secretariat announcements - Anna checked in with to make sure they could access the FT2023-2 machine-readable-codes
 - Review issues for fast-track that are not validated yet
-  - GRIB
-  - BUFR
-  - CCT
+  - CCT: #167, 169, 167, Sibylle introduced new proposal from Eumetnet (issue to be registered) for CCT-13; there was discussion about the real need for identifying re-used radiosondes, but team accepts proposal.
+  - GRIB: #173, 220, 221, 224, 225, 226, 227, 229
+  - BUFR: #78, 158, 166, 182, 184, 185
+ 
 - Review other issues
 - Close of meeting
 
