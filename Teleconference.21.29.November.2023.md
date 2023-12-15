@@ -102,7 +102,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 
 ## Meeting schedule
-* 15 December 2023
+* [15 December 2023](https://github.com/wmo-im/CCT/wiki/Teleconference.15.December.2023)
 * ? January 2024
 
 ## AOB
