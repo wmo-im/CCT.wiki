@@ -47,7 +47,7 @@ _All notes are in the comment section of each issue._
 1. [CCT 02, new entries to identify RadiosondeSoundingSystems of China #166](https://github.com/wmo-im/CCT/issues/166) - Shirley-Xuelei - validated
 1. [CCT 05 request to add entry to identify AWS, ESA's Arctic Weather Satellite #167](https://github.com/wmo-im/CCT/issues/167) -Simon - in validation 
 1. [Add new CCT 13 entry for radio occultation data from non-satellites #168](https://github.com/wmo-im/CCT/issues/168) - Jeff - validated
-1. [CCT 05 request to add entry to identify SWOT, CNES/NASA's Surface Water and Ocean Topography satellite #169](https://github.com/wmo-im/CCT/issues/169) - Simon - NEW
+1. [CCT 05 request to add entry to identify SWOT, CNES/NASA's Surface Water and Ocean Topography satellite #169](https://github.com/wmo-im/CCT/issues/169) - Simon - in progress
 
 ## Other issues to discuss
 1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) - closed ==> [Publish BUFR, GRIB and CCT codes to the WMO Codes Registry #171](https://github.com/wmo-im/CCT/issues/171) - NEW
