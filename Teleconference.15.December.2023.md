@@ -14,7 +14,7 @@
 ## Notes
 - the meeting was opened by the chair, Marijana... 
 - Secretariat updates: (Anna) schedule a meeting in January?
-- Review proprosals that are not yet validated
+- Review proposals that are not yet validated
 
 ## Fast-track 2024-1 proposals
 _All notes are in the comment section of each issue._
