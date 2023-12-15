@@ -49,8 +49,8 @@ _All notes are in the comment section of each issue._
 1. [CCT 05 request to add entry to identify AWS, ESA's Arctic Weather Satellite #167](https://github.com/wmo-im/CCT/issues/167) -Simon - in validation 
 1. [Add new CCT 13 entry for radio occultation data from non-satellites #168](https://github.com/wmo-im/CCT/issues/168) - Jeff - validated
 1. [CCT 05 request to add entry to identify SWOT, CNES/NASA's Surface Water and Ocean Topography satellite #169](https://github.com/wmo-im/CCT/issues/169) - Simon - in progress
-1. (CCT-8 : EUMETSAT : EPS Sterna Radiometer (MWR) - AWS 1 new entry #172)[https://github.com/wmo-im/CCT/issues/172] - Antoine - in validation
-1. (CCT-8 : EUMETSAT : Microwave Radiometer (MW radiometer) - SWOT new entry #173)[https://github.com/wmo-im/CCT/issues/173] - Antoine - in validation
+1. [CCT-8 : EUMETSAT : EPS Sterna Radiometer (MWR) - AWS 1 new entry #172](https://github.com/wmo-im/CCT/issues/172) - Antoine - in validation
+1. [CCT-8 : EUMETSAT : Microwave Radiometer (MW radiometer) - SWOT new entry #173](https://github.com/wmo-im/CCT/issues/173) - Antoine - in validation
 
 ## Other issues to discuss if time is available/as needed
 1. (Fix CSV notes for Table D Category 1)[https://github.com/wmo-im/BUFR4/issues/183] - Anna - editorial update
