@@ -69,9 +69,9 @@ _All notes are in the comment section of each issue._
 *   **1 Feb** - National Focal Point (NFP) review
     *   submit amendments for endorsement and review
     *   _2-month window for National Focal Point (NFP) review_
-*   **1 April ** - WMO Adoption Procedure
+*   **1 April** - WMO Adoption Procedure
     *   _1.5-month window for final WMO adoption and publication_
-*   **15 May ** - operational date (we are planning on releasing the machine-readable codes earlier)
+*   **15 May** - operational date (we are planning on releasing the machine-readable codes earlier)
 
 see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
