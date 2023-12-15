@@ -51,6 +51,7 @@ _All notes are in the comment section of each issue._
 1. [CCT 05 request to add entry to identify SWOT, CNES/NASA's Surface Water and Ocean Topography satellite #169](https://github.com/wmo-im/CCT/issues/169) - Simon - in progress
 
 ## Other issues to discuss if time is available/as needed
+1. (Fix CSV notes for Table D Category 1)[https://github.com/wmo-im/BUFR4/issues/183] - Anna - editorial update
 1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) - closed ==> [Publish BUFR, GRIB and CCT codes to the WMO Codes Registry #171](https://github.com/wmo-im/CCT/issues/171) - NEW
 1. [Move CCT-06 into the GitHub repository (Units) #162](https://github.com/wmo-im/CCT/issues/162) - Anna
 1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna
