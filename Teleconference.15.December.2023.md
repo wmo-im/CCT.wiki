@@ -1,6 +1,6 @@
 # Task Team on Table Driven Code Forms (TT-TDCF)
 ## Teleconference 
-* 15 December 12-14h UTC
+* 15 December 13-15h UTC
 
 # Agenda
 1. Opening and approval of agenda
