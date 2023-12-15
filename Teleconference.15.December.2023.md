@@ -93,10 +93,10 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | 2 | Marijana CREPULJA (lead)|  ECMWF ||
 | 3 | Simon Stuart ELLIOTT |  EUMETSAT ||
 | 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  ||
-| 5 | Tom KRALIDIS |  Environment and Climate Change Canada |||
+| 5 | Tom KRALIDIS |  Environment and Climate Change Canada ||
 | 6 | Sibylle KREBBER |  DWD ||
-| 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
-| 8 | Marian MAJAN | HMEI |||
+| 7 | Abderrazak LEMKHENTER| Météo Maroc  ||
+| 8 | Marian MAJAN | HMEI ||
 | 10 | XUE Lei | CMA ||
 
 ## Collaborators/Guests
