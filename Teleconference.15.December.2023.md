@@ -90,8 +90,8 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 |No.   |  Name |  Agency | 15 Dec|
 |---|---|---|---|
 | 1 | Jeffrey ATOR | NOAA  ||
-| 2 | Marijana CREPULJA (lead)|  ECMWF ||
-| 3 | Simon Stuart ELLIOTT |  EUMETSAT ||
+| 2 | Marijana CREPULJA (lead)|  ECMWF |X|
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X|
 | 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  ||
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada ||
 | 6 | Sibylle KREBBER |  DWD ||
@@ -103,7 +103,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 |  Name |  Agency | 15 Dec|
 |---|---|---|
 | Sébastien VILLAUME | ECMWF ||
-| Antoine MERLE | EUMETSAT||
+| Antoine MERLE | EUMETSAT|X|
 | Jakub Beer | HMEI||
 | Lennart ROBERTSON |SMHI||
 | Chris Little| UK Met ||
