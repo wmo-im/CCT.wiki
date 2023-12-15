@@ -12,9 +12,8 @@
 1. AOB
 
 ## Notes
-- the meeting was opened by the chair, Marijana... 
-- Secretariat updates: (Anna) schedule a meeting in January?
-- Review proposals that are not yet validated
+- The meeting was opened by the chair, Marijana
+- the team reviewed the open BUFR and CCT proposals. 
 
 ## Fast-track 2024-1 proposals
 _All notes are in the comment section of each issue._
@@ -32,13 +31,12 @@ _All notes are in the comment section of each issue._
 1. [new fire weather parameter in Code Table 4.2, Discipline 2 #229](https://github.com/wmo-im/GRIB2/issues/229) - Jeff - in validation
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
-1. [Proposal for BUFRCREX_CodeFlag_en_40.csv #78](https://github.com/wmo-im/BUFR4/issues/78) - Simon - in validation
-1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Marijana - moved to 2024-2
+1. [Proposal for BUFRCREX_CodeFlag_en_40.csv #78](https://github.com/wmo-im/BUFR4/issues/78) - Simon - validated
 1. [Code table 042017 new quality flags for wave spectra #166](https://github.com/wmo-im/BUFR4/issues/166) - Marijana - validated
 1. [Update BUFRCREX_TableB_en_04.csv: Lidar L2b classification type #181](https://github.com/wmo-im/BUFR4/issues/181) - Marijana - validated 
-1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier #182](https://github.com/wmo-im/BUFR4/issues/182) - Marijana - in validation
-1. [New BUFR entries for representing ASCAT in BUFR #184](https://github.com/wmo-im/BUFR4/issues/184) - Marijana - in validation
-1. [Request for amendment to BUFR Table D, to create a new BUFR template suitable for the distribution of XCTD data #185](https://github.com/wmo-im/BUFR4/issues/185) - in validation
+1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier #182](https://github.com/wmo-im/BUFR4/issues/182) - Marijana -validated
+1. [New BUFR entries for representing ASCAT in BUFR #184](https://github.com/wmo-im/BUFR4/issues/184) - Marijana - validated
+1. [Request for amendment to BUFR Table D, to create a new BUFR template suitable for the distribution of XCTD data #185](https://github.com/wmo-im/BUFR4/issues/185) - validated
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 1. [CCT-1 and CCT-11, new entry for AWI #158](https://github.com/wmo-im/CCT/issues/158) - Sibylle - validated
@@ -62,7 +60,7 @@ _All notes are in the comment section of each issue._
 1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - no work yet, to prepare for INFCOM-3
 1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175) - keep open until decision is made
 1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - keep open until decision is made
-
+1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Marijana - moved to 2024-2
 
 ## Schedule for FT2024-1
 *   **15 Dec** - Complete validations of proposals
