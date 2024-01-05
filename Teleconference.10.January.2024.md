@@ -37,16 +37,16 @@ _All notes are in the comment section of each issue._
 1. [Request for amendment to BUFR Table D, to create a new BUFR template suitable for the distribution of XCTD data #185](https://github.com/wmo-im/BUFR4/issues/185) - validated but proposal summary needs to be updated
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
-1. [CCT-1 and CCT-11, new entry for AWI #158](https://github.com/wmo-im/CCT/issues/158) - Sibylle - validated
-1. [CCT 05, new entries to identify TEMPO satellite #159](https://github.com/wmo-im/CCT/issues/159) - Marijana/Simon - validated
-1. [CCT 08, new entry to identify TEMPO instrument #160](https://github.com/wmo-im/CCT/issues/160) - Marijana/Simon - validated
+1. [CCT-1 and CCT-11, new entry for AWI #158](https://github.com/wmo-im/CCT/issues/158) - Sibylle - DONE
+1. [CCT 05, new entries to identify TEMPO satellite #159](https://github.com/wmo-im/CCT/issues/159) - Marijana/Simon - DONE
+1. [CCT 08, new entry to identify TEMPO instrument #160](https://github.com/wmo-im/CCT/issues/160) - Marijana/Simon - DONE
 1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161) - Marijana/Simon - in discussion
-1. [CCT 05 request to identify GOSAT-2 #163](https://github.com/wmo-im/CCT/issues/163) - Marijana/Simon - validated
-1. [CCT 08 request to identify TANSO-FTS2 instrument #164](https://github.com/wmo-im/CCT/issues/164) - Marijana/Simon - validated
-1. [CCT 02, new entries to identify RadiosondeSoundingSystems of China #166](https://github.com/wmo-im/CCT/issues/166) - Shirley-Xuelei - validated
+1. [CCT 05 request to identify GOSAT-2 #163](https://github.com/wmo-im/CCT/issues/163) - Marijana/Simon - DONE
+1. [CCT 08 request to identify TANSO-FTS2 instrument #164](https://github.com/wmo-im/CCT/issues/164) - Marijana/Simon - DONE
+1. [CCT 02, new entries to identify RadiosondeSoundingSystems of China #166](https://github.com/wmo-im/CCT/issues/166) - Shirley-Xuelei - DONE
 1. [CCT 05 request to add entry to identify AWS, ESA's Arctic Weather Satellite #167](https://github.com/wmo-im/CCT/issues/167) -Simon - in validation 
-1. [Add new CCT 13 entry for radio occultation data from non-satellites #168](https://github.com/wmo-im/CCT/issues/168) - Jeff - validated
-1. [CCT 05 request to add entry to identify SWOT, CNES/NASA's Surface Water and Ocean Topography satellite #169](https://github.com/wmo-im/CCT/issues/169) - Simon - in progress
+1. [Add new CCT 13 entry for radio occultation data from non-satellites #168](https://github.com/wmo-im/CCT/issues/168) - Jeff - DONE
+1. [CCT 05 request to add entry to identify SWOT, CNES/NASA's Surface Water and Ocean Topography satellite #169](https://github.com/wmo-im/CCT/issues/169) - Simon - in validation
 1. [CCT-8 : EUMETSAT : EPS Sterna Radiometer (MWR) - AWS 1 new entry #172](https://github.com/wmo-im/CCT/issues/172) - Antoine - in validation
 1. [CCT-8 : EUMETSAT : Microwave Radiometer (MW radiometer) - SWOT new entry #173](https://github.com/wmo-im/CCT/issues/173) - Antoine - in validation
 
