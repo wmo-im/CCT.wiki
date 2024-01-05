@@ -34,7 +34,7 @@ _All notes are in the comment section of each issue._
 1. [Update BUFRCREX_TableB_en_04.csv: Lidar L2b classification type #181](https://github.com/wmo-im/BUFR4/issues/181) - Marijana - DONE
 1. [Update BUFRCREX_CodeFlag_en_01.csv Retrieval identifier #182](https://github.com/wmo-im/BUFR4/issues/182) - Marijana -DONE
 1. [New BUFR entries for representing ASCAT in BUFR #184](https://github.com/wmo-im/BUFR4/issues/184) - Marijana - DONE
-1. [Request for amendment to BUFR Table D, to create a new BUFR template suitable for the distribution of XCTD data #185](https://github.com/wmo-im/BUFR4/issues/185) - validated
+1. [Request for amendment to BUFR Table D, to create a new BUFR template suitable for the distribution of XCTD data #185](https://github.com/wmo-im/BUFR4/issues/185) - validated but proposal summary needs to be updated
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 1. [CCT-1 and CCT-11, new entry for AWI #158](https://github.com/wmo-im/CCT/issues/158) - Sibylle - validated
