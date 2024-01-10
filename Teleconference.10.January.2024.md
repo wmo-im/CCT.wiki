@@ -49,6 +49,8 @@ _All notes are in the comment section of each issue._
 1. [CCT 05 request to add entry to identify SWOT, CNES/NASA's Surface Water and Ocean Topography satellite #169](https://github.com/wmo-im/CCT/issues/169) - Simon - in validation
 1. [CCT-8 : EUMETSAT : EPS Sterna Radiometer (MWR) - AWS 1 new entry #172](https://github.com/wmo-im/CCT/issues/172) - Antoine - in validation
 1. [CCT-8 : EUMETSAT : Microwave Radiometer (MW radiometer) - SWOT new entry #173](https://github.com/wmo-im/CCT/issues/173) - Antoine - in validation
+1. [CCT-13, new entries for data category 2, upper-level temperature/humidity/wind reports with re-used radiosondes #174](https://github.com/wmo-im/CCT/issues/174)
+
 
 ## Other issues to discuss if time is available/as needed
 1. [Fix CSV notes for Table D Category 1](https://github.com/wmo-im/BUFR4/issues/183) - Anna - editorial update
@@ -87,23 +89,23 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 ## TT-TDCF Members
 |No.   |  Name |  Agency | 10 Jan|
 |---|---|---|---|
-| 1 | Jeffrey ATOR | NOAA  ||
-| 2 | Marijana CREPULJA (lead)|  ECMWF ||
-| 3 | Simon Stuart ELLIOTT |  EUMETSAT ||
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  ||
+| 1 | Jeffrey ATOR | NOAA  |x|
+| 2 | Marijana CREPULJA (lead)|  ECMWF |x|
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT |x|
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |x|
 | 5 | Tom KRALIDIS |  Environment and Climate Change Canada ||
-| 6 | Sibylle KREBBER |  DWD ||
+| 6 | Sibylle KREBBER |  DWD |x|
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  ||
 | 8 | Marian MAJAN | HMEI ||
-| 10 | XUE Lei | CMA ||
+| 10 | XUE Lei | CMA |x|
 
 ## Collaborators/Guests
 |  Name |  Agency | 10 Jan|
 |---|---|---|
-| Sébastien VILLAUME | ECMWF ||
+| Sébastien VILLAUME | ECMWF |x|
 | Antoine MERLE | EUMETSAT|X|
 | Jakub Beer | HMEI||
-| Lennart ROBERTSON |SMHI||
+| Lennart ROBERTSON |SMHI|x|
 | Chris Little| UK Met ||
 | Martin Desruisseaux | GEOMATYS/OGC ||
 | Sebastien HANS |Geosphere||
@@ -112,4 +114,4 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 ## WMO Secretariat
 |  Name | |
 |---|---|
-| Anna MILAN  |||
+| Anna MILAN  |x|
