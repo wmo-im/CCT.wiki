@@ -32,9 +32,8 @@ _All notes are in the comment section of each issue._
 ## Other issues to discuss if time is available/as needed
 1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - done- approved by INFCOM-3
 1. [Move CCT-06 into the GitHub repository (Units) #162](https://github.com/wmo-im/CCT/issues/162) - Anna
-1. [Fix CSV notes for Table D Category 1](https://github.com/wmo-im/BUFR4/issues/183) - Anna - editorial update
-1. [Divide CodeFlag_4_2.csv into multiple files #163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi - on pause until in between fast-tracks
-1. [map GRIB to ISO 19111 #187](https://github.com/wmo-im/GRIB2/issues/187) - dependant on codes registry publication
+1. [Divide CodeFlag_4_2.csv into multiple files #163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi
+1. [map GRIB to ISO 19111 #187](https://github.com/wmo-im/GRIB2/issues/187) - dependent on codes registry publication
 1. [Additional entry of length or number of octets in GRIB2_Template_ csv-files #219](https://github.com/wmo-im/GRIB2/issues/219) - Sybille - to discuss between fast-tracks
 1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175) - need help registering
 1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - need help registering
