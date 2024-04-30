@@ -22,12 +22,13 @@ _All notes are in the comment section of each issue._
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Marijana
-1. [New BUFR Template for Snow Surface Temperature #198](https://github.com/wmo-im/BUFR4/issues/198)
-1. [Change to reporting of radiosonde winds near the poles #200](https://github.com/wmo-im/BUFR4/issues/200)
+1. [New BUFR Template for Snow Surface Temperature #198](https://github.com/wmo-im/BUFR4/issues/198) - Charles Fierz
+1. [Change to reporting of radiosonde winds near the poles #200](https://github.com/wmo-im/BUFR4/issues/200) - Bruce Ingleby
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
-1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161)
-1. 
+1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161) - Marijana
+1. [new CCT C-13 entry for long-duration balloon observations #196](https://github.com/wmo-im/CCT/issues/196) - Jeff 
+1. [new CCT C-1/11, C-5 and C-8 entries for commercial providers of radio occultation data #195](https://github.com/wmo-im/CCT/issues/195) - Jeff
 
 ## Other issues to discuss if time is available/as needed
 1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - done- approved by INFCOM-3
