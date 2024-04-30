@@ -77,7 +77,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | 10 | XUE Lei | CMA ||
 
 ## Collaborators/Guests
-|  Name |  Agency | 10 Jan|
+|  Name |  Agency | 2 May|
 |---|---|---|
 | Sébastien VILLAUME | ECMWF ||
 | Antoine MERLE | EUMETSAT||
@@ -90,6 +90,6 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 |  Name | |
 |---|---|
 | Anna MILAN  ||
-| Ran ZHANG||
-|Pekka ROSSI||
-|Kruno PREMEC||
+| Ran ZHANG ||
+| Pekka ROSSI ||
+| Kruno PREMEC ||
