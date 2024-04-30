@@ -26,6 +26,8 @@ _All notes are in the comment section of each issue._
 1. [Change to reporting of radiosonde winds near the poles #200](https://github.com/wmo-im/BUFR4/issues/200)
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
+1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161)
+1. 
 
 ## Other issues to discuss if time is available/as needed
 1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - done- approved by INFCOM-3
@@ -37,6 +39,8 @@ _All notes are in the comment section of each issue._
 1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175) - need help registering
 1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - need help registering
 1. [Create GH actions to generate machine readable codes #242](https://github.com/wmo-im/GRIB2/issues/242)
+1. [Update GitHub actions #199](https://github.com/wmo-im/BUFR4/issues/199)
+1. [Update GitHub actions #197](https://github.com/wmo-im/CCT/issues/197)
 1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna
 1. [Publish BUFR, GRIB and CCT codes to the WMO Codes Registry #171](https://github.com/wmo-im/CCT/issues/171) - in progress, need help
 
