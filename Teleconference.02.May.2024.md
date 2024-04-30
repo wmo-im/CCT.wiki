@@ -26,16 +26,17 @@ _All notes are in the comment section of each issue._
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 
 ## Other issues to discuss if time is available/as needed
-1. [Fix CSV notes for Table D Category 1](https://github.com/wmo-im/BUFR4/issues/183) - Anna - editorial update
-1. [Use of GRIB and BUFR registers in codes.wmo.int #23](https://github.com/wmo-im/CCT/issues/23) - closed ==> [Publish BUFR, GRIB and CCT codes to the WMO Codes Registry #171](https://github.com/wmo-im/CCT/issues/171) - NEW
+1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - done- approved by INFCOM-3
 1. [Move CCT-06 into the GitHub repository (Units) #162](https://github.com/wmo-im/CCT/issues/162) - Anna
-1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna
+1. [Fix CSV notes for Table D Category 1](https://github.com/wmo-im/BUFR4/issues/183) - Anna - editorial update
 1. [Divide CodeFlag_4_2.csv into multiple files #163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi - on pause until in between fast-tracks
 1. [map GRIB to ISO 19111 #187](https://github.com/wmo-im/GRIB2/issues/187) - dependant on codes registry publication
 1. [Additional entry of length or number of octets in GRIB2_Template_ csv-files #219](https://github.com/wmo-im/GRIB2/issues/219) - Sybille - to discuss between fast-tracks
-1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - no work yet, to prepare for INFCOM-3
-1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175) - keep open until decision is made
-1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - keep open until decision is made
+1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175) - need help registering
+1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - need help registering
+1. [Create GH actions to generate machine readable codes #242](https://github.com/wmo-im/GRIB2/issues/242)
+1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna
+1. [Publish BUFR, GRIB and CCT codes to the WMO Codes Registry #171](https://github.com/wmo-im/CCT/issues/171) - in progress, need help
 
 ## Schedule for FT2024-2
 *   **26 June** - Complete validations of proposals
@@ -51,7 +52,6 @@ _All notes are in the comment section of each issue._
 
 see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
-
 ## Meeting schedule
 *  2 May 2024
 *  14 May 2024
@@ -61,7 +61,6 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 *  25 June 2024
 *  26 June 2024
 *  ? July 2024 (if needed)
-
 
 # List of participants
 ## TT-TDCF Members
