@@ -88,9 +88,9 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 |---|---|---|
 | Sébastien VILLAUME | ECMWF ||
 | Antoine MERLE | EUMETSAT||
-| Jakub Beer | HMEI||
-| Charles FIERZ | ||
-| Bruce INGLEBY | ||
+| Jakub Beer |HMEI||
+| Charles FIERZ |SLF||
+| Bruce INGLEBY | ECMWF||
 
 
 ## WMO Secretariat
