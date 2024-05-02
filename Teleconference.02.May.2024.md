@@ -24,7 +24,7 @@ _All notes are in the comment section of each issue._
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 1. [new precipitation type flag in Code Table 4.201 #238](https://github.com/wmo-im/GRIB2/issues/238)
-1. [new mixed layer depth parameter in Code Table 4.2, Discipline 10 #244](https://github.com/wmo-im/GRIB2/issues/244)
+1. [new mixed layer depth parameter in Code Table 4.2, Discipline 10 #244](https://github.com/wmo-im/GRIB2/issues/244) - agreed, Sibylle
 1. [Deprecate template 4.44, create rectified version as template 4.50 #245](https://github.com/wmo-im/GRIB2/issues/245)
 1. [ Additional Anomalies Templates #246](https://github.com/wmo-im/GRIB2/issues/246)
 1. [Code table 4.9: add an entry to encode a probability #247](https://github.com/wmo-im/GRIB2/issues/247)
@@ -35,8 +35,8 @@ _All notes are in the comment section of each issue._
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Sibylle/Marijana
 1. [new code figure for BUFR Table B 0-02-080 #197](https://github.com/wmo-im/BUFR4/issues/197) - Jeff
-1. [New BUFR Template for Snow Surface Temperature #198](https://github.com/wmo-im/BUFR4/issues/198) - Charles Fierz
-1. [Change to reporting of radiosonde winds near the poles #200](https://github.com/wmo-im/BUFR4/issues/200) - Bruce Ingleby
+1. [New BUFR Template for Snow Surface Temperature #198](https://github.com/wmo-im/BUFR4/issues/198) - Charles Fierz - in discussion
+1. [Change to reporting of radiosonde winds near the poles #200](https://github.com/wmo-im/BUFR4/issues/200) - Bruce Ingleby - agreed
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161) - Simon/Marijana
