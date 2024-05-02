@@ -80,30 +80,30 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 ## TT-TDCF Members
 |No.   |  Name |  Agency | 2 May|
 |---|---|---|---|
-| 1 | Jeffrey ATOR | NOAA  ||
-| 2 | Marijana CREPULJA (lead)|  ECMWF ||
-| 3 | Simon Stuart ELLIOTT |  EUMETSAT ||
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  ||
-| 5 | Sandrine EDOUARD |  Environment and Climate Change Canada ||
-| 6 | Sibylle KREBBER |  DWD ||
+| 1 | Jeffrey ATOR | NOAA  |X|
+| 2 | Marijana CREPULJA (lead)|  ECMWF |X|
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X|
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X|
+| 5 | Sandrine EDOUARD |  Environment and Climate Change Canada |X|
+| 6 | Sibylle KREBBER |  DWD |X|
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  ||
 | 8 | Marian MAJAN | HMEI ||
-| 10 | XUE Lei | CMA ||
+| 10 | XUE Lei | CMA |X|
 
 ## Collaborators/Guests
 |  Name |  Agency | 2 May|
 |---|---|---|
-| Sébastien VILLAUME | ECMWF ||
-| Antoine MERLE | EUMETSAT||
+| Sébastien VILLAUME | ECMWF |X|
+| Antoine MERLE | EUMETSAT|X|
 | Jakub Beer |HMEI||
 | Charles FIERZ |SLF||
-| Bruce INGLEBY | ECMWF||
+| Bruce INGLEBY | ECMWF|X|
 
 
 ## WMO Secretariat
 |  Name | |
 |---|---|
-| Anna MILAN  ||
-| Ran ZHANG ||
-| Pekka ROSSI ||
+| Anna MILAN  |X|
+| Ran ZHANG |X|
+| Pekka ROSSI |X|
 | Kruno PREMEC ||
