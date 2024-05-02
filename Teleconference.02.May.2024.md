@@ -23,7 +23,9 @@ _All notes are in the comment section of each issue._
 1. [Deprecate template 4.44, create rectified version as template 4.50 #245](https://github.com/wmo-im/GRIB2/issues/245)
 1. [ Additional Anomalies Templates #246](https://github.com/wmo-im/GRIB2/issues/246)
 1. [Code table 4.9: add an entry to encode a probability #247](https://github.com/wmo-im/GRIB2/issues/247)
-
+1. [Code table 4.101 #248](https://github.com/wmo-im/GRIB2/issues/248)
+1. [Code table 1.4, 4.3 and 4.6 #249](https://github.com/wmo-im/GRIB2/issues/249)
+1. [Code table 4.2 and 4.238 #250](https://github.com/wmo-im/GRIB2/issues/250)
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Marijana
