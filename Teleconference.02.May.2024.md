@@ -27,7 +27,7 @@ _All notes are in the comment section of each issue._
 1. [Change to reporting of radiosonde winds near the poles #200](https://github.com/wmo-im/BUFR4/issues/200) - Bruce Ingleby
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
-1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161) - Marijana
+1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161) - Simon/Marijana
 1. [new CCT C-1/11, C-5 and C-8 entries for commercial providers of radio occultation data #195](https://github.com/wmo-im/CCT/issues/195) - Jeff
 1. [new CCT C-13 entry for long-duration balloon observations #196](https://github.com/wmo-im/CCT/issues/196) - Jeff 
 
