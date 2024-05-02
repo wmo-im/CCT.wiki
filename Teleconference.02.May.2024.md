@@ -12,7 +12,9 @@
 1. AOB
 
 ## Notes
-
+- Marijana reviewed the upcoming schedule of meetings and fast-track amendment
+- Anna welcomed Sandrine to the team and there were round table introductions
+- 
 
 ## Fast-track 2024-2 proposals
 _All notes are in the comment section of each issue._
