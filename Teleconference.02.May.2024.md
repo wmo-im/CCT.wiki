@@ -20,6 +20,8 @@ _All notes are in the comment section of each issue._
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 1. [new precipitation type flag in Code Table 4.201 #238](https://github.com/wmo-im/GRIB2/issues/238)
 1. [ new mixed layer depth parameter in Code Table 4.2, Discipline 10 #244](https://github.com/wmo-im/GRIB2/issues/244)
+1. [Deprecate template 4.44, create rectified version as template 4.50 #245](https://github.com/wmo-im/GRIB2/issues/245)
+1. [ Additional Anomalies Templates 246](https://github.com/wmo-im/GRIB2/issues/246)
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Marijana
