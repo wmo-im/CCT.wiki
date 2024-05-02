@@ -102,7 +102,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | Sébastien VILLAUME | ECMWF |X|
 | Antoine MERLE | EUMETSAT|X|
 | Jakub Beer |HMEI||
-| Charles FIERZ |SLF||
+| Charles FIERZ |SLF|X|
 | Bruce INGLEBY | ECMWF|X|
 
 
