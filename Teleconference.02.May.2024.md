@@ -16,9 +16,8 @@
 - Anna welcomed Sandrine to the team and there were round table introductions
 - Team reviewed the following issues
    - 1. [Change to reporting of radiosonde winds near the poles #200](https://github.com/wmo-im/BUFR4/issues/200) - Bruce Ingleby
-   - 1. [new mixed layer depth parameter in Code Table 4.2, Discipline 10 #244](https://github.com/wmo-im/GRIB2/issues/244)
+   - 1. [new mixed layer depth parameter in Code Table 4.2, Discipline 10 #244](https://github.com/wmo-im/GRIB2/issues/244) - Sibylle
    - 1. [New BUFR Template for Snow Surface Temperature #198](https://github.com/wmo-im/BUFR4/issues/198) - Charles Fierz
-
 
 ## Fast-track 2024-2 proposals
 _All notes are in the comment section of each issue._
