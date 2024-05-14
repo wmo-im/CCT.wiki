@@ -27,7 +27,7 @@
 _All notes are in the comment section of each issue._
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
-1. [new precipitation type flag in Code Table 4.201 #238](https://github.com/wmo-im/GRIB2/issues/238)
+1. [new precipitation type flag in Code Table 4.201 #238](https://github.com/wmo-im/GRIB2/issues/238) - Francesca Eggleton
 1. [new mixed layer depth parameter in Code Table 4.2, Discipline 10 #244](https://github.com/wmo-im/GRIB2/issues/244) - agreed, Sibylle
 1. [Deprecate template 4.44, create rectified version as template 4.50 #245](https://github.com/wmo-im/GRIB2/issues/245) - Sebastien - in 
 discussion
