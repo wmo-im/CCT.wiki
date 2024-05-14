@@ -39,6 +39,8 @@ discussion
 1. [Code table 1.4, 4.3 and 4.6 #249](https://github.com/wmo-im/GRIB2/issues/249)
 1. [Code table 4.2 and 4.238 #250](https://github.com/wmo-im/GRIB2/issues/250)
 1. [new normal and tangential velocity components parameter for Code table 4.2, Discipline 10 #253](https://github.com/wmo-im/GRIB2/issues/253) - Sibylle
+1. [New section 4 templates and tables for verification scores #255](https://github.com/wmo-im/GRIB2/issues/255)[New section 4 templates and tables for verification scores #255](https://github.com/wmo-im/GRIB2/issues/255) - Sebastien
+
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
 1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Sibylle/Marijana
 1. [new code figure for BUFR Table B 0-02-080 #197](https://github.com/wmo-im/BUFR4/issues/197) - Jeff
