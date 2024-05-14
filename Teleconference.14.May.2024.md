@@ -13,8 +13,13 @@
 
 ## Notes
 - Secretariat updates
-  - 1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - done- approved by INFCOM-3
-  - 1. [Divide CodeFlag_4_2.csv into multiple files #163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi
+1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - done- approved by INFCOM-3
+1. [Divide CodeFlag_4_2.csv into multiple files #163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi
+1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175) - need help registering
+1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - need help registering
+1. [Create GH actions to generate machine readable codes #242](https://github.com/wmo-im/GRIB2/issues/242)
+1. [Update GitHub actions #199](https://github.com/wmo-im/BUFR4/issues/199)
+1. [Update GitHub actions #197](https://github.com/wmo-im/CCT/issues/197)
 
 - Proposals
 
@@ -71,7 +76,6 @@ _All notes are in the comment section of each issue._
 see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 ## Meeting schedule
-*  2 May 2024
 *  14 May 2024
 *  16 May 2024
 *  4 June 2024
@@ -82,32 +86,32 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 # List of participants
 ## TT-TDCF Members
-|No.   |  Name |  Agency | 2 May|
+|No.   |  Name |  Agency | 14 May|
 |---|---|---|---|
-| 1 | Jeffrey ATOR | NOAA  |X|
-| 2 | Marijana CREPULJA (lead)|  ECMWF |X|
-| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X|
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X|
-| 5 | Sandrine EDOUARD |  Environment and Climate Change Canada |X|
-| 6 | Sibylle KREBBER |  DWD |X|
+| 1 | Jeffrey ATOR | NOAA  ||
+| 2 | Marijana CREPULJA (lead)|  ECMWF ||
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT ||
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  ||
+| 5 | Sandrine EDOUARD |  Environment and Climate Change Canada ||
+| 6 | Sibylle KREBBER |  DWD ||
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  ||
 | 8 | Marian MAJAN | HMEI ||
-| 10 | XUE Lei | CMA |X|
+| 10 | XUE Lei | CMA ||
 
 ## Collaborators/Guests
-|  Name |  Agency | 2 May|
+|  Name |  Agency | 14 May|
 |---|---|---|
-| Sébastien VILLAUME | ECMWF |X|
-| Antoine MERLE | EUMETSAT|X|
+| Sébastien VILLAUME | ECMWF ||
+| Antoine MERLE | EUMETSAT||
 | Jakub Beer |HMEI||
-| Charles FIERZ |SLF|X|
-| Bruce INGLEBY | ECMWF|X|
+| Charles FIERZ |SLF||
+| Bruce INGLEBY | ECMWF||
 
 
 ## WMO Secretariat
 |  Name | |
 |---|---|
-| Anna MILAN  |X|
-| Ran ZHANG |X|
-| Pekka ROSSI |X|
+| Anna MILAN  ||
+| Ran ZHANG ||
+| Pekka ROSSI ||
 | Kruno PREMEC ||
