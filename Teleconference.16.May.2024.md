@@ -41,6 +41,7 @@ discussion
 1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161) - Simon/Marijana
 1. [new CCT C-1/11, C-5 and C-8 entries for commercial providers of radio occultation data #195](https://github.com/wmo-im/CCT/issues/195) - Jeff
 1. [new CCT C-13 entry for long-duration balloon observations #196](https://github.com/wmo-im/CCT/issues/196) - Jeff 
+1. [new CCT C-13 entry to identify tropical cyclone forecast from machine learning #198](https://github.com/wmo-im/CCT/issues/198) - Marijana 
 
 ## Other issues to discuss if time is available/as needed
 1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - done- approved by INFCOM-3
