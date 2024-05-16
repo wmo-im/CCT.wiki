@@ -13,6 +13,9 @@
    1. [new normal and tangential velocity components parameter for Code table 4.2, Discipline 10 #253](https://github.com/wmo-im/GRIB2/issues/253) - Sibylle
    1. [issue 254](https://github.com/wmo-im/GRIB2/issues/254) - Sebastien 
    1. [New section 4 templates and tables for verification scores #255](https://github.com/wmo-im/GRIB2/issues/255) - Sebastien
+   1. [new code figure for BUFR Table B 0-02-080 #197](https://github.com/wmo-im/BUFR4/issues/197) - Jeff
+   1. [new CCT C-13 entry for long-duration balloon observations #196](https://github.com/wmo-im/CCT/issues/196) - Jeff 
+   1. [BUFR Table D 16, New BUFR template for tropical cyclone tracks, wind radii and vortex #201](https://github.com/wmo-im/BUFR4/issues/201) - Marijana
 
 
 ## Fast-track 2024-2 proposals
