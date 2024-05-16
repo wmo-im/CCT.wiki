@@ -4,17 +4,16 @@
 
 # Agenda
 1. Opening and approval of agenda
-1. Secretariat updates
-1. Review of GRIB proposals
-1. Review of BUFR proposals
-1. Review of Common Code Tables proposals
-1. Review other proposals (if time permits)
+1. Continue reviewing proposals...
 1. AOB
 
 ## Notes
 - Secretariat updates
 - The team reviewed the following proposals (see notes in issue comments)
- -- 1. [new normal and tangential velocity components parameter for Code table 4.2, Discipline 10 #253](https://github.com/wmo-im/GRIB2/issues/253) - Sibylle
+   1. [new normal and tangential velocity components parameter for Code table 4.2, Discipline 10 #253](https://github.com/wmo-im/GRIB2/issues/253) - Sibylle
+   1. [issue 254](https://github.com/wmo-im/GRIB2/issues/254) - Sebastien 
+   1. [New section 4 templates and tables for verification scores #255](https://github.com/wmo-im/GRIB2/issues/255) - Sebastien
+
 
 ## Fast-track 2024-2 proposals
 _All notes are in the comment section of each issue._
