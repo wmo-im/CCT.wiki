@@ -17,7 +17,7 @@
    1. [new CCT C-13 entry for long-duration balloon observations #196](https://github.com/wmo-im/CCT/issues/196) - Jeff 
    1. [BUFR Table D 16, New BUFR template for tropical cyclone tracks, wind radii and vortex #201](https://github.com/wmo-im/BUFR4/issues/201) - Marijana
    1. [New entries to C13 sub category to identify tropical cyclone forecast from machine learning #198](https://github.com/wmo-im/CCT/issues/198) - Marijana
-   1. [Update C08.csv for CrIS #199](https://github.com/wmo-im/CCT/issues/199) -
+   1. [Update C08.csv for CrIS #199](https://github.com/wmo-im/CCT/issues/199) - Marijana
 
 
 ## Fast-track 2024-2 proposals
