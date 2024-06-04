@@ -75,8 +75,6 @@ discussion
 see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 ## Meeting schedule
-*  4 June 2024
-*  5 June 2024
 *  25 June 2024
 *  26 June 2024
 *  ? July 2024 (if needed)
