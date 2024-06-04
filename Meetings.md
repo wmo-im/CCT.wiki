@@ -1,5 +1,5 @@
 # ET-Data/TT-TDCF
-* [Teleconference.2024.June.4and5](https://github.com/wmo-im/CCT/wiki/Teleconference.2024.June.4and5)
+* [2024 June 4 and 5](https://github.com/wmo-im/CCT/wiki/Teleconference.2024.June.4and5)
 * [16 May 2024](https://github.com/wmo-im/CCT/wiki/Teleconference.16.May.2024)
 * [14 May 2024](https://github.com/wmo-im/CCT/wiki/Teleconference.14.May.2024)
 * [02 May 2024](https://github.com/wmo-im/CCT/wiki/Teleconference.02.May.2024)
