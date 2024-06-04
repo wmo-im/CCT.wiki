@@ -4,7 +4,8 @@
 
 # Agenda
 1. Opening and approval of agenda
-1. Continue reviewing BUFR and CCT proposals...
+1. (Tuesday) Continue reviewing BUFR and CCT proposals...
+1. (Wednesday) Continue reviwing GRIB and other proposals as needed
 1. AOB
 
 ## Notes
