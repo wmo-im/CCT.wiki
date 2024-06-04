@@ -9,12 +9,15 @@
 1. AOB
 
 ## Notes
+### Tuesday
 - Secretariat updates: 
   - [Update GitHub actions #199](https://github.com/wmo-im/BUFR4/issues/199)
   - [Update GitHub actions #197](https://github.com/wmo-im/CCT/issues/197)
   - [Publish BUFR, GRIB and CCT codes to the WMO Codes Registry #171](https://github.com/wmo-im/CCT/issues/171) - in progress, need help
 - The team reviewed the following issues: 
- - 
+  - [new CCT C-13 entry to identify tropical cyclone forecast from machine learning #198](https://github.com/wmo-im/CCT/issues/198) - Marijana - in discussion
+  - [CCT 08, new codes for WindRAD on FY-3E and FY-3J #200](https://github.com/wmo-im/CCT/issues/200) - Lei - in validation
+
 
 ## Fast-track 2024-2 proposals
 _All notes are in the comment section of each issue._
@@ -41,12 +44,12 @@ discussion
 1. [BUFR Table D 16, New BUFR template for tropical cyclone tracks, wind radii and vortex #201](https://github.com/wmo-im/BUFR4/issues/201) - Marijana
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
-1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161) - Simon/Marijana
-1. [new CCT C-1/11, C-5 and C-8 entries for commercial providers of radio occultation data #195](https://github.com/wmo-im/CCT/issues/195) - Jeff
-1. [new CCT C-13 entry for long-duration balloon observations #196](https://github.com/wmo-im/CCT/issues/196) - Jeff 
-1. [new CCT C-13 entry to identify tropical cyclone forecast from machine learning #198](https://github.com/wmo-im/CCT/issues/198) - Marijana 
-1. [Update CCT C-08 entry to for CrIS #199](https://github.com/wmo-im/CCT/issues/199) - Marijana/Simon
-[CCT 08, new codes for WindRAD on FY-3E and FY-3J #200](https://github.com/wmo-im/CCT/issues/200) - Lei - NEW
+1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161) - Simon/Marijana - in validation
+1. [new CCT C-1/11, C-5 and C-8 entries for commercial providers of radio occultation data #195](https://github.com/wmo-im/CCT/issues/195) - Jeff - in validation
+1. [new CCT C-13 entry for long-duration balloon observations #196](https://github.com/wmo-im/CCT/issues/196) - Jeff - in validation
+1. [new CCT C-13 entry to identify tropical cyclone forecast from machine learning #198](https://github.com/wmo-im/CCT/issues/198) - Marijana - in validation
+1. [Update CCT C-08 entry to for CrIS #199](https://github.com/wmo-im/CCT/issues/199) - Marijana/Simon - in validation
+1. [CCT 08, new codes for WindRAD on FY-3E and FY-3J #200](https://github.com/wmo-im/CCT/issues/200) - Lei - in validation
 
 ## Other issues to discuss if time is available/as needed
 1. [Move CCT-06 into the GitHub repository (Units) #162](https://github.com/wmo-im/CCT/issues/162) - Anna
