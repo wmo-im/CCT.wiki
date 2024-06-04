@@ -1,6 +1,6 @@
 # Task Team on Table Driven Code Forms (TT-TDCF)
 ## Teleconference 
-* 16 May 12-14 UTC
+* 4 and 5 June 12-14 UTC
 
 # Agenda
 1. Opening and approval of agenda
@@ -8,17 +8,6 @@
 1. AOB
 
 ## Notes
-- Secretariat updates
-- The team reviewed the following proposals (see notes in issue comments)
-   1. [new normal and tangential velocity components parameter for Code table 4.2, Discipline 10 #253](https://github.com/wmo-im/GRIB2/issues/253) - Sibylle
-   1. [issue 254](https://github.com/wmo-im/GRIB2/issues/254) - Sebastien 
-   1. [New section 4 templates and tables for verification scores #255](https://github.com/wmo-im/GRIB2/issues/255) - Sebastien
-   1. [new code figure for BUFR Table B 0-02-080 #197](https://github.com/wmo-im/BUFR4/issues/197) - Jeff
-   1. [new CCT C-13 entry for long-duration balloon observations #196](https://github.com/wmo-im/CCT/issues/196) - Jeff 
-   1. [BUFR Table D 16, New BUFR template for tropical cyclone tracks, wind radii and vortex #201](https://github.com/wmo-im/BUFR4/issues/201) - Marijana
-   1. [New entries to C13 sub category to identify tropical cyclone forecast from machine learning #198](https://github.com/wmo-im/CCT/issues/198) - Marijana
-   1. [Update C08.csv for CrIS #199](https://github.com/wmo-im/CCT/issues/199) - Marijana
-
 
 ## Fast-track 2024-2 proposals
 _All notes are in the comment section of each issue._
@@ -88,22 +77,22 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 # List of participants
 ## TT-TDCF Members
-|No.   |  Name |  Agency | 14 May|
+|No.   |  Name |  Agency | 4 June| 5 June|
 |---|---|---|---|
-| 1 | Jeffrey ATOR | NOAA  |X|
-| 2 | Marijana CREPULJA (lead)|  ECMWF |X|
-| 3 | Simon Stuart ELLIOTT |  EUMETSAT |X|
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X|
-| 5 | Sandrine EDOUARD |  Environment and Climate Change Canada |X|
-| 6 | Sibylle KREBBER |  DWD |X|
-| 7 | Abderrazak LEMKHENTER| Météo Maroc  |X|
+| 1 | Jeffrey ATOR | NOAA  |||
+| 2 | Marijana CREPULJA (lead)|  ECMWF |||
+| 3 | Simon Stuart ELLIOTT |  EUMETSAT |||
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |||
+| 5 | Sandrine EDOUARD |  Environment and Climate Change Canada |||
+| 6 | Sibylle KREBBER |  DWD |||
+| 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
 | 8 | Marian MAJAN | HMEI ||
 | 10 | XUE Lei | CMA ||
 
 ## Collaborators/Guests
 |  Name |  Agency | 14 May|
 |---|---|---|
-| Sébastien VILLAUME | ECMWF |X|
+| Sébastien VILLAUME | ECMWF |||
 | Antoine MERLE | EUMETSAT||
 | Jakub Beer |HMEI||
 | Charles FIERZ |SLF||
@@ -113,7 +102,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 ## WMO Secretariat
 |  Name | |
 |---|---|
-| Anna MILAN  |X|
+| Anna MILAN  |||
 | Ran ZHANG ||
 | Pekka ROSSI ||
 | Kruno PREMEC ||
