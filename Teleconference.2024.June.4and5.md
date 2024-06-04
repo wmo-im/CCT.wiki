@@ -10,9 +10,9 @@
 
 ## Notes
 - Secretariat updates: 
- - [Update GitHub actions #199](https://github.com/wmo-im/BUFR4/issues/199)
- - [Update GitHub actions #197](https://github.com/wmo-im/CCT/issues/197)
- - [Publish BUFR, GRIB and CCT codes to the WMO Codes Registry #171](https://github.com/wmo-im/CCT/issues/171) - in progress, need help
+  - [Update GitHub actions #199](https://github.com/wmo-im/BUFR4/issues/199)
+  - [Update GitHub actions #197](https://github.com/wmo-im/CCT/issues/197)
+  - [Publish BUFR, GRIB and CCT codes to the WMO Codes Registry #171](https://github.com/wmo-im/CCT/issues/171) - in progress, need help
 - The team reviewed the following issues: 
  - 
 
