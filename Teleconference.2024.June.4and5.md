@@ -30,7 +30,7 @@ discussion
 1. [Code table 1.4, 4.3 and 4.6 #249](https://github.com/wmo-im/GRIB2/issues/249) - Sebastien - in validation
 1. [Code table 4.2 and 4.238 #250](https://github.com/wmo-im/GRIB2/issues/250) - Sebastien - in validation
 1. [new normal and tangential velocity components parameter for Code table 4.2, Discipline 10 #253](https://github.com/wmo-im/GRIB2/issues/253) - Sibylle - in discussion
-1. [issue 254](https://github.com/wmo-im/GRIB2/issues/254) - Sebastien 
+1. [Meteorological and hydrological hazards #254](https://github.com/wmo-im/GRIB2/issues/254) - Sebastien 
 1. [New section 4 templates and tables for verification scores #255](https://github.com/wmo-im/GRIB2/issues/255) - Sebastien
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
