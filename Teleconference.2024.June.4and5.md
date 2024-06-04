@@ -4,7 +4,7 @@
 
 # Agenda
 1. Opening and approval of agenda
-1. Continue reviewing proposals...
+1. Continue reviewing BUFR and CCT proposals...
 1. AOB
 
 ## Notes
