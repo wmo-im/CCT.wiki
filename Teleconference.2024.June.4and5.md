@@ -37,7 +37,7 @@ discussion
 1. [New section 4 templates and tables for verification scores #255](https://github.com/wmo-im/GRIB2/issues/255) - Sebastien
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
-1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Sibylle/Marijana
+1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Sibylle/Marijana - in discussion - NOT for FT2024-2
 1. [new code figure for BUFR Table B 0-02-080 #197](https://github.com/wmo-im/BUFR4/issues/197) - Jeff
 1. [New BUFR Template for Snow Surface Temperature #198](https://github.com/wmo-im/BUFR4/issues/198) - Charles Fierz - in discussion
 1. [Change to reporting of radiosonde winds near the poles #200](https://github.com/wmo-im/BUFR4/issues/200) - Bruce Ingleby/Anna - agreed
