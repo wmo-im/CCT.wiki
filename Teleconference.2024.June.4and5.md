@@ -95,7 +95,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 ## Collaborators/Guests
 |  Name |  Agency | 4 June| 5 June|
-|---|---|---|
+|---|---|---|---|
 | Sébastien VILLAUME | ECMWF ||||
 | Antoine MERLE | EUMETSAT|||
 | Jakub Beer |HMEI|||
