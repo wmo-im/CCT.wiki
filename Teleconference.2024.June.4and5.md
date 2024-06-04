@@ -8,6 +8,12 @@
 1. AOB
 
 ## Notes
+- Secretariat updates: 
+ - [Update GitHub actions #199](https://github.com/wmo-im/BUFR4/issues/199)
+ - [Update GitHub actions #197](https://github.com/wmo-im/CCT/issues/197)
+ - [Publish BUFR, GRIB and CCT codes to the WMO Codes Registry #171](https://github.com/wmo-im/CCT/issues/171) - in progress, need help
+- The team reviewed the following issues: 
+ - 
 
 ## Fast-track 2024-2 proposals
 _All notes are in the comment section of each issue._
@@ -39,9 +45,9 @@ discussion
 1. [new CCT C-13 entry for long-duration balloon observations #196](https://github.com/wmo-im/CCT/issues/196) - Jeff 
 1. [new CCT C-13 entry to identify tropical cyclone forecast from machine learning #198](https://github.com/wmo-im/CCT/issues/198) - Marijana 
 1. [Update CCT C-08 entry to for CrIS #199](https://github.com/wmo-im/CCT/issues/199) - Marijana/Simon
+[CCT 08, new codes for WindRAD on FY-3E and FY-3J #200](https://github.com/wmo-im/CCT/issues/200) - Lei - NEW
 
 ## Other issues to discuss if time is available/as needed
-1. [Retirement of CREX #180](https://github.com/wmo-im/BUFR4/issues/180) - Anna - done- approved by INFCOM-3
 1. [Move CCT-06 into the GitHub repository (Units) #162](https://github.com/wmo-im/CCT/issues/162) - Anna
 1. [Divide CodeFlag_4_2.csv into multiple files #163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi
 1. [map GRIB to ISO 19111 #187](https://github.com/wmo-im/GRIB2/issues/187) - dependent on codes registry publication
@@ -78,7 +84,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 # List of participants
 ## TT-TDCF Members
 |No.   |  Name |  Agency | 4 June| 5 June|
-|---|---|---|---|
+|---|---|---|---|---|
 | 1 | Jeffrey ATOR | NOAA  |||
 | 2 | Marijana CREPULJA (lead)|  ECMWF |||
 | 3 | Simon Stuart ELLIOTT |  EUMETSAT |||
@@ -90,13 +96,13 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | 10 | XUE Lei | CMA ||
 
 ## Collaborators/Guests
-|  Name |  Agency | 14 May|
+|  Name |  Agency | 4 June| 5 June|
 |---|---|---|
-| Sébastien VILLAUME | ECMWF |||
-| Antoine MERLE | EUMETSAT||
-| Jakub Beer |HMEI||
-| Charles FIERZ |SLF||
-| Bruce INGLEBY | ECMWF||
+| Sébastien VILLAUME | ECMWF ||||
+| Antoine MERLE | EUMETSAT|||
+| Jakub Beer |HMEI|||
+| Charles FIERZ |SLF|||
+| Bruce INGLEBY | ECMWF|||
 
 
 ## WMO Secretariat
