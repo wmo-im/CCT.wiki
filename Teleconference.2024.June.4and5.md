@@ -11,12 +11,10 @@
 ## Notes
 ### Tuesday
 - Secretariat updates: 
-  - [Update GitHub actions #199](https://github.com/wmo-im/BUFR4/issues/199)
-  - [Update GitHub actions #197](https://github.com/wmo-im/CCT/issues/197)
   - [Publish BUFR, GRIB and CCT codes to the WMO Codes Registry #171](https://github.com/wmo-im/CCT/issues/171) - in progress, need help
 - The team reviewed the following issues: 
-  - [new CCT C-13 entry to identify tropical cyclone forecast from machine learning #198](https://github.com/wmo-im/CCT/issues/198) - Marijana - in discussion
-  - [CCT 08, new codes for WindRAD on FY-3E and FY-3J #200](https://github.com/wmo-im/CCT/issues/200) - Lei - in validation
+  - [new CCT C-13 entry to identify tropical cyclone forecast from machine learning #198](https://github.com/wmo-im/CCT/issues/198) 
+  - [CCT 08, new codes for WindRAD on FY-3E and FY-3J #200](https://github.com/wmo-im/CCT/issues/200)
 ### Wednesday
 - the team reviewed the following proposals: 
    - [New BUFR Template for Snow Surface Temperature #198](https://github.com/wmo-im/BUFR4/issues/198)
@@ -35,7 +33,7 @@ _All notes are in the comment section of each issue._
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
 1. [new precipitation type flag in Code Table 4.201 #238](https://github.com/wmo-im/GRIB2/issues/238) - Francesca Eggleton - in discussion
-1. [new mixed layer depth parameter in Code Table 4.2, Discipline 10 #244](https://github.com/wmo-im/GRIB2/issues/244) - agreed, Sibylle
+1. [new mixed layer depth parameter in Code Table 4.2, Discipline 10 #244](https://github.com/wmo-im/GRIB2/issues/244) - Sibylle - in validation
 1. [Deprecate template 4.44, create rectified version as template 4.50 #245](https://github.com/wmo-im/GRIB2/issues/245) - Sebastien - in validation
 1. [Additional Anomalies Templates #246](https://github.com/wmo-im/GRIB2/issues/246) - Sebastien - in validation
 1. [Code table 4.9: add an entry to encode a probability #247](https://github.com/wmo-im/GRIB2/issues/247) - Sebastien - in validation
