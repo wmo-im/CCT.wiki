@@ -20,37 +20,34 @@
 ### Wednesday
 - the team reviewed the following proposals: 
    - [New BUFR Template for Snow Surface Temperature #198](https://github.com/wmo-im/BUFR4/issues/198)
-... 
-   -  [Deprecate template 4.44, create rectified version as template 4.50 #245](https://github.com/wmo-im/GRIB2/issues/245) - Sebastien - in 
-discussion
-1. [Additional Anomalies Templates #246](https://github.com/wmo-im/GRIB2/issues/246) - Sebastien - in discussion
-1. [Code table 4.9: add an entry to encode a probability #247](https://github.com/wmo-im/GRIB2/issues/247) - Sebastien - in validation
-1. [Code table 4.101 #248](https://github.com/wmo-im/GRIB2/issues/248) - Sebastien - in validation - Sebastien - in validation
-1. [Code table 1.4, 4.3 and 4.6 #249](https://github.com/wmo-im/GRIB2/issues/249) - Sebastien - in validation
-1. [Code table 4.2 and 4.238 #250](https://github.com/wmo-im/GRIB2/issues/250) - Sebastien - in validation
-1. [new normal and tangential velocity components parameter for Code table 4.2, Discipline 10 #253](https://github.com/wmo-im/GRIB2/issues/253) - Sibylle - in discussion
-1. [Meteorological and hydrological hazards #254](https://github.com/wmo-im/GRIB2/issues/254) - Sebastien 
-1. [New section 4 templates and tables for verification scores #255](https://github.com/wmo-im/GRIB2/issues/255) - Sebastien
+   -  [Deprecate template 4.44, create rectified version as template 4.50 #245](https://github.com/wmo-im/GRIB2/issues/245)
+   -  [Additional Anomalies Templates #246](https://github.com/wmo-im/GRIB2/issues/246)
+   -  [Code table 4.9: add an entry to encode a probability #247](https://github.com/wmo-im/GRIB2/issues/247)
+   -  [Code table 4.101 #248](https://github.com/wmo-im/GRIB2/issues/248)
+   -  [Code table 1.4, 4.3 and 4.6 #249](https://github.com/wmo-im/GRIB2/issues/249) 
+   -  [Code table 4.2 and 4.238 #250](https://github.com/wmo-im/GRIB2/issues/250)
+   -  [new normal and tangential velocity components parameter for Code table 4.2, Discipline 10 #253](https://github.com/wmo-im/GRIB2/issues/253) 
+   -  [Meteorological and hydrological hazards #254](https://github.com/wmo-im/GRIB2/issues/254)
+   -  [New section 4 templates and tables for verification scores #255](https://github.com/wmo-im/GRIB2/issues/255)
 
 ## Fast-track 2024-2 proposals
 _All notes are in the comment section of each issue._
 
 ### [GRIB2](https://github.com/wmo-im/GRIB2/projects/2)
-1. [new precipitation type flag in Code Table 4.201 #238](https://github.com/wmo-im/GRIB2/issues/238) - Francesca Eggleton
+1. [new precipitation type flag in Code Table 4.201 #238](https://github.com/wmo-im/GRIB2/issues/238) - Francesca Eggleton - in discussion
 1. [new mixed layer depth parameter in Code Table 4.2, Discipline 10 #244](https://github.com/wmo-im/GRIB2/issues/244) - agreed, Sibylle
-1. [Deprecate template 4.44, create rectified version as template 4.50 #245](https://github.com/wmo-im/GRIB2/issues/245) - Sebastien - in 
-discussion
-1. [Additional Anomalies Templates #246](https://github.com/wmo-im/GRIB2/issues/246) - Sebastien - in discussion
+1. [Deprecate template 4.44, create rectified version as template 4.50 #245](https://github.com/wmo-im/GRIB2/issues/245) - Sebastien - in validation
+1. [Additional Anomalies Templates #246](https://github.com/wmo-im/GRIB2/issues/246) - Sebastien - in validation
 1. [Code table 4.9: add an entry to encode a probability #247](https://github.com/wmo-im/GRIB2/issues/247) - Sebastien - in validation
 1. [Code table 4.101 #248](https://github.com/wmo-im/GRIB2/issues/248) - Sebastien - in validation - Sebastien - in validation
 1. [Code table 1.4, 4.3 and 4.6 #249](https://github.com/wmo-im/GRIB2/issues/249) - Sebastien - in validation
 1. [Code table 4.2 and 4.238 #250](https://github.com/wmo-im/GRIB2/issues/250) - Sebastien - in validation
 1. [new normal and tangential velocity components parameter for Code table 4.2, Discipline 10 #253](https://github.com/wmo-im/GRIB2/issues/253) - Sibylle - in discussion
-1. [Meteorological and hydrological hazards #254](https://github.com/wmo-im/GRIB2/issues/254) - Sebastien 
-1. [New section 4 templates and tables for verification scores #255](https://github.com/wmo-im/GRIB2/issues/255) - Sebastien
+1. [Meteorological and hydrological hazards #254](https://github.com/wmo-im/GRIB2/issues/254) - Sebastien  - in discussion - NOT for FT2024-2
+1. [New section 4 templates and tables for verification scores #255](https://github.com/wmo-im/GRIB2/issues/255) - Sebastien - in discussion - NOT for FT2024-2
 
 ### [BUFR4](https://github.com/wmo-im/BUFR4/projects/2)
-1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Sibylle/Marijana - in discussion - NOT for FT2024-2
+1. [BUFR Table D 10, New BUFR template for satellite reflectance #158](https://github.com/wmo-im/BUFR4/issues/158) - Sibylle/Marijana - in discussion -NOT for FT2024-2
 1. [new code figure for BUFR Table B 0-02-080 #197](https://github.com/wmo-im/BUFR4/issues/197) - Jeff
 1. [New BUFR Template for Snow Surface Temperature #198](https://github.com/wmo-im/BUFR4/issues/198) - Charles Fierz - in discussion
 1. [Change to reporting of radiosonde winds near the poles #200](https://github.com/wmo-im/BUFR4/issues/200) - Bruce Ingleby/Anna - agreed
@@ -69,11 +66,9 @@ discussion
 1. [Divide CodeFlag_4_2.csv into multiple files #163](https://github.com/wmo-im/GRIB2/issues/163) - Anna/Sebvi
 1. [map GRIB to ISO 19111 #187](https://github.com/wmo-im/GRIB2/issues/187) - dependent on codes registry publication
 1. [Additional entry of length or number of octets in GRIB2_Template_ csv-files #219](https://github.com/wmo-im/GRIB2/issues/219) - Sybille - to discuss between fast-tracks
-1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175) - need help registering
-1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140) - need help registering
+1. [Register GRIB with IANA #175](https://github.com/wmo-im/GRIB2/issues/175)
+1. [Register BUFR with IANA #140](https://github.com/wmo-im/BUFR4/issues/140)
 1. [Create GH actions to generate machine readable codes #242](https://github.com/wmo-im/GRIB2/issues/242)
-1. [Update GitHub actions #199](https://github.com/wmo-im/BUFR4/issues/199)
-1. [Update GitHub actions #197](https://github.com/wmo-im/CCT/issues/197)
 1. [Update broken links on WMO Community website #165](https://github.com/wmo-im/CCT/issues/165) - Anna
 1. [Publish BUFR, GRIB and CCT codes to the WMO Codes Registry #171](https://github.com/wmo-im/CCT/issues/171) - in progress, need help
 
