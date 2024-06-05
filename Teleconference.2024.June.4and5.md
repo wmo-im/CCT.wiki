@@ -17,6 +17,8 @@
 - The team reviewed the following issues: 
   - [new CCT C-13 entry to identify tropical cyclone forecast from machine learning #198](https://github.com/wmo-im/CCT/issues/198) - Marijana - in discussion
   - [CCT 08, new codes for WindRAD on FY-3E and FY-3J #200](https://github.com/wmo-im/CCT/issues/200) - Lei - in validation
+### Wednesday
+
 
 
 ## Fast-track 2024-2 proposals
@@ -87,30 +89,30 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 ## TT-TDCF Members
 |No.   |  Name |  Agency | 4 June| 5 June|
 |---|---|---|---|---|
-| 1 | Jeffrey ATOR | NOAA  |X||
-| 2 | Marijana CREPULJA (lead)|  ECMWF |X||
+| 1 | Jeffrey ATOR | NOAA  |X|X|
+| 2 | Marijana CREPULJA (lead)|  ECMWF |X|X|
 | 3 | Simon Stuart ELLIOTT |  EUMETSAT |||
-| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X||
-| 5 | Sandrine EDOUARD |  Environment and Climate Change Canada |X||
-| 6 | Sibylle KREBBER |  DWD |X||
+| 4 | Sergio Henrique Soares FERREIRA | National Institute for Space Research, Brazil  |X|X|
+| 5 | Sandrine EDOUARD |  Environment and Climate Change Canada |X|X|
+| 6 | Sibylle KREBBER |  DWD |X|X|
 | 7 | Abderrazak LEMKHENTER| Météo Maroc  |||
 | 8 | Marian MAJAN | HMEI ||
-| 10 | XUE Lei | CMA |X||
+| 10 | XUE Lei | CMA |X|X|
 
 ## Collaborators/Guests
 |  Name |  Agency | 4 June| 5 June|
 |---|---|---|---|
-| Sébastien VILLAUME | ECMWF ||||
+| Sébastien VILLAUME | ECMWF |X|X||
 | Antoine MERLE | EUMETSAT|X||
-| Jakub Beer |HMEI|X||
-| Charles FIERZ |SLF|||
+| Jakub Beer |HMEI|X|X|
+| Charles FIERZ |SLF||X|
 | Bruce INGLEBY | ECMWF|||
 
 
 ## WMO Secretariat
-|  Name | |
-|---|---|
-| Anna MILAN  |X||
-| Ran ZHANG ||
-| Pekka ROSSI ||
-| Kruno PREMEC ||
+|  Name | ||
+|---|---|---|
+| Anna MILAN  |X|X|
+| Ran ZHANG ||X|
+| Pekka ROSSI |||
+| Kruno PREMEC |||
