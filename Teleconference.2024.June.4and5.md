@@ -18,8 +18,8 @@
   - [new CCT C-13 entry to identify tropical cyclone forecast from machine learning #198](https://github.com/wmo-im/CCT/issues/198) - Marijana - in discussion
   - [CCT 08, new codes for WindRAD on FY-3E and FY-3J #200](https://github.com/wmo-im/CCT/issues/200) - Lei - in validation
 ### Wednesday
-
-
+- the team reviewed the following proposals: 
+   - [New BUFR Template for Snow Surface Temperature #198](https://github.com/wmo-im/BUFR4/issues/198)
 
 ## Fast-track 2024-2 proposals
 _All notes are in the comment section of each issue._
