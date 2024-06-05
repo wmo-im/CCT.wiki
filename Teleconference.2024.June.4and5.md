@@ -87,7 +87,8 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 ## Meeting schedule
 *  25 June 2024
 *  26 June 2024
-*  ? July 2024 (if needed)
+*  2 July 2024
+*  9 July 2024
 
 # List of participants
 ## TT-TDCF Members
