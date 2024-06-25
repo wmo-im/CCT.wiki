@@ -38,6 +38,7 @@ _All notes are in the comment section of each issue._
 1. [new CCT C-13 entry to identify tropical cyclone forecast from machine learning #198](https://github.com/wmo-im/CCT/issues/198) - Marijana - in validation
 1. [Update CCT C-08 entry to for CrIS #199](https://github.com/wmo-im/CCT/issues/199) - Marijana/Simon - in validation
 1. [CCT 08, new codes for WindRAD on FY-3E and FY-3J #200](https://github.com/wmo-im/CCT/issues/200) - Lei - in validation
+1. [CCT C-6, List of units for TDCFs: addition of missing compound units #202](https://github.com/wmo-im/CCT/issues/202) - NEW
 
 ## Other issues to discuss if time is available/as needed
 1. [Move CCT-06 into the GitHub repository (Units) #162](https://github.com/wmo-im/CCT/issues/162) - Anna
