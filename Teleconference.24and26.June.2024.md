@@ -8,6 +8,8 @@
 1. AOB
 
 ## Notes
+The team reviewed all of the proposals. Tomorrow's meeting is canceled. 
+
 ## Fast-track 2024-2 proposals
 _All notes are in the comment section of each issue._
 
