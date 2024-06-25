@@ -72,7 +72,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 # List of participants
 ## TT-TDCF Members
-|No.   |  Name |  Agency | 4 June| 5 June|
+|No.   |  Name |  Agency | 25 June| 26 June|
 |---|---|---|---|---|
 | 1 | Jeffrey ATOR | NOAA  |||
 | 2 | Marijana CREPULJA (lead)|  ECMWF |||
@@ -85,7 +85,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 | 10 | XUE Lei | CMA |||
 
 ## Collaborators/Guests
-|  Name |  Agency | 4 June| 5 June|
+|  Name |  Agency | 25 June| 26 June|
 |---|---|---|---|
 | Sébastien VILLAUME | ECMWF ||||
 | Antoine MERLE | EUMETSAT|||
