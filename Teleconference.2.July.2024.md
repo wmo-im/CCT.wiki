@@ -10,7 +10,8 @@
 
 ## Notes
 - Dave Berry present work on posting BUFR codes to the WMO Codes Registry; 
--  the team reviewed the BUFR, GRIB and CCT proposals for FT2024-2
+- the team reviewed the BUFR, GRIB and CCT proposals for FT2024-2
+- the meeting on 9 July is cancelled
    
 ## Fast-track 2024-2 proposals
 _All notes are in the comment section of each issue._
@@ -70,7 +71,7 @@ _All notes are in the comment section of each issue._
 see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 
 ## Meeting schedule
-*  9 July 2024
+*  ~9 July 2024~
 
 # List of participants
 ## TT-TDCF Members
