@@ -9,6 +9,8 @@
 1. AOB
 
 ## Notes
+- Dave Berry present work on posting BUFR codes to the WMO Codes Registry; 
+- 
 
 ## Fast-track 2024-2 proposals
 _All notes are in the comment section of each issue._
