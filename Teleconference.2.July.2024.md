@@ -25,7 +25,7 @@ _All notes are in the comment section of each issue._
 1. [Code table 4.101 #248](https://github.com/wmo-im/GRIB2/issues/248) - Sebastien - in validation - Sebastien - in validation
 1. [Code table 1.4, 4.3 and 4.6 #249](https://github.com/wmo-im/GRIB2/issues/249) - Sebastien - in validation
 1. [Code table 4.2 and 4.238 #250](https://github.com/wmo-im/GRIB2/issues/250) - Sebastien - in validation
-1. [https://github.com/wmo-im/GRIB2/issues/251](https://github.com/wmo-im/GRIB2/issues/251)
+1. [Code Table 4.1 and 4.2: new category for thermodynamical properties in discipline "land surface" and associated parameters #251](https://github.com/wmo-im/GRIB2/issues/251)
 1. [new normal and tangential velocity components parameter for Code table 4.2, Discipline 10 #253](https://github.com/wmo-im/GRIB2/issues/253) - Sibylle - in discussion
 1. [Meteorological and hydrological hazards #254](https://github.com/wmo-im/GRIB2/issues/254) - Sebastien  - in discussion - NOT for FT2024-2
 1. [New section 4 templates and tables for verification scores #255](https://github.com/wmo-im/GRIB2/issues/255) - Sebastien - in discussion - NOT for FT2024-2
