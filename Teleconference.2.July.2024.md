@@ -90,7 +90,7 @@ see: https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules
 |  Name |  Agency | 2 July|
 |---|---|---|
 | Sébastien VILLAUME | ECMWF |X|
-| Antoine MERLE | EUMETSAT||
+| Antoine MERLE | EUMETSAT|X|
 | Jakub Beer |HMEI|X|
 | Charles FIERZ |SLF||
 | Bruce INGLEBY | ECMWF||
