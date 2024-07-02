@@ -10,7 +10,7 @@
 
 ## Notes
 - Dave Berry present work on posting BUFR codes to the WMO Codes Registry; 
--  the team reviewed the following proposals 
+-  the team reviewed the BUFR, GRIB and CCT proposals for FT2024-2
    
 ## Fast-track 2024-2 proposals
 _All notes are in the comment section of each issue._
