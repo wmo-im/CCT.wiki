@@ -5,14 +5,13 @@
 # Agenda
 1. Opening and approval of agenda
 1. Dave Berry present work on posting BUFR codes to the WMO Codes Registry
-1. Continue reviewing open proposals...
+1. Continue reviewing open proposals
 1. AOB
 
 ## Notes
 - Dave Berry present work on posting BUFR codes to the WMO Codes Registry; 
--  the team reviewed the following proposals
-   - [new normal and tangential velocity components parameter for Code table 4.2, Discipline 10 #253](https://github.com/wmo-im/GRIB2/issues/253)
-
+-  the team reviewed the following proposals 
+   
 ## Fast-track 2024-2 proposals
 _All notes are in the comment section of each issue._
 
