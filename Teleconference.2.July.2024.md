@@ -30,7 +30,7 @@ _All notes are in the comment section of each issue._
 1. [new code figure for BUFR Table B 0-02-080 #197](https://github.com/wmo-im/BUFR4/issues/197) - Jeff - in validation
 1. [New BUFR Template for Snow Surface Temperature #198](https://github.com/wmo-im/BUFR4/issues/198) - Charles Fierz - in discussion
 1. [Change to reporting of radiosonde winds near the poles #200](https://github.com/wmo-im/BUFR4/issues/200) - Bruce Ingleby/Anna - agreed
-1. [BUFR Table D 16, New BUFR template for tropical cyclone tracks, wind radii and vortex #201](https://github.com/wmo-im/BUFR4/issues/201) - Marijana - in discussion
+1. [BUFR Table D 16, New BUFR template for tropical cyclone tracks, wind radii and vortex #201](https://github.com/wmo-im/BUFR4/issues/201) - Marijana - in validation
 
 ### [CCT](https://github.com/wmo-im/CCT/projects/2)
 1. [CCT 05 request to EUMETSAT, ESA, EC to identify CO2M-A satellite #161](https://github.com/wmo-im/CCT/issues/161) - Simon/Marijana - in validation
@@ -39,7 +39,7 @@ _All notes are in the comment section of each issue._
 1. [new CCT C-13 entry to identify tropical cyclone forecast from machine learning #198](https://github.com/wmo-im/CCT/issues/198) - Marijana - in validation
 1. [Update CCT C-08 entry to for CrIS #199](https://github.com/wmo-im/CCT/issues/199) - Marijana/Simon - in validation
 1. [CCT 08, new codes for WindRAD on FY-3E and FY-3J #200](https://github.com/wmo-im/CCT/issues/200) - Lei - in validation
-1. [CCT C-6, List of units for TDCFs: addition of missing compound units #202](https://github.com/wmo-im/CCT/issues/202) - NEW
+1. [CCT C-6, List of units for TDCFs: addition of missing compound units #202](https://github.com/wmo-im/CCT/issues/202) - in validation
 
 ## Other issues to discuss if time is available/as needed
 1. [Move CCT-06 into the GitHub repository (Units) #162](https://github.com/wmo-im/CCT/issues/162) - Anna
