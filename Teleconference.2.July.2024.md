@@ -4,6 +4,7 @@
 
 # Agenda
 1. Opening and approval of agenda
+1. Dave Berry present work on posting BUFR codes to the WMO Codes Registry
 1. Continue reviewing open proposals...
 1. AOB
 
