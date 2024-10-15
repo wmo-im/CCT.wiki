@@ -1,10 +1,1 @@
-# ET-Data/TT-TDCF
- - 2024-10-14 13-15 UTC
- - 2024-10-15 13-15 UTC
- - 2024-11-12 13-15 UTC
- - 2024-10-13 13-15 UTC
- - 2024-12-03 13-15 UTC
- - 2024-12-04 13-15 UTC
- - 2024-10-14 13-15 UTC
- - 2024-10-15 13-15 UTC
-
+meetings have moved to: https://github.com/wmo-im/tt-tdcf/wiki/Meetings
